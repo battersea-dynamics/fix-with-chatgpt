@@ -1,0 +1,1287 @@
+{
+  "date": "2026-12-01",
+  "events": [
+    {
+      "at_et": "2026-12-01T07:46:15-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-01T08:51:39-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 1
+      }
+    },
+    {
+      "at_et": "2026-12-01T09:31:40-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CPRT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INFQ",
+            "reason": "live ask fell 4.47% from delayed scan price $8.27; 2% max downside"
+          },
+          {
+            "symbol": "OCUL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RELY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SVRA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TARA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T10:21:22-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1016.json",
+        "shortlist": [
+          "DSGR",
+          "ABTC",
+          "PCVX",
+          "RETO",
+          "BNAI",
+          "MPU",
+          "CBRS",
+          "FCUV",
+          "RBRK",
+          "BE",
+          "SMMT",
+          "EDHL",
+          "APUS",
+          "SLS",
+          "FISN"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "bid/ask spread too wide: 2.43% (bid $123.08, ask $126.11); 1% max"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "position size cap exceeded, skipped: 1 share at $221.90 > current cash-based budget ($200.00)"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FISN",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T10:51:22-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1046.json",
+        "shortlist": [
+          "DSGR",
+          "ABTC",
+          "PCVX",
+          "BNAI",
+          "RETO",
+          "MPU",
+          "CBRS",
+          "SMMT",
+          "FCUV",
+          "RBRK",
+          "APUS",
+          "BE",
+          "EDHL",
+          "SLS",
+          "SHAZ"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "bid/ask spread too wide: 2.54% (bid $217.60, ask $223.20); 1% max"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SHAZ",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T11:21:22-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1116.json",
+        "shortlist": [
+          "DSGR",
+          "ABTC",
+          "PCVX",
+          "RETO",
+          "BNAI",
+          "MPU",
+          "CBRS",
+          "RBRK",
+          "SMMT",
+          "FCUV",
+          "APUS",
+          "CUE",
+          "BE",
+          "EDHL",
+          "SHAZ"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CUE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SHAZ",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T11:51:32-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1146.json",
+        "shortlist": [
+          "ABTC",
+          "DSGR",
+          "PCVX",
+          "BNAI",
+          "RETO",
+          "MPU",
+          "RBRK",
+          "CBRS",
+          "FCUV",
+          "SMMT",
+          "BE",
+          "CUE",
+          "APUS",
+          "EDHL",
+          "TARA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "TARA",
+            "action": "submitted",
+            "order": {
+              "symbol": "TARA",
+              "qty": 58,
+              "est_cost": 197.2,
+              "entry_ref": 3.4,
+              "take_profit": 3.66,
+              "remaining_take_profit_pct": 7.65,
+              "stop_loss": 3.27,
+              "confidence": 0.65,
+              "client_order_id": "ta-20261201-115132-TARA",
+              "analysis_price": 3.3537,
+              "live_price_change_pct": 1.38
+            },
+            "broker": {
+              "id": "1e31c736-0858-4b32-93c8-2d8d14d6fea9",
+              "client_order_id": "ta-20261201-115132-TARA",
+              "symbol": "TARA",
+              "qty": "58",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 3.66,
+              "stop_loss": 3.27,
+              "legs": [
+                "d52bd013-b375-4845-a9a9-55958610f418",
+                "fa9b9c16-d3c7-4863-a85f-a893f98d620c"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "CUE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T12:21:35-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1216.json",
+        "shortlist": [
+          "ABTC",
+          "DSGR",
+          "PCVX",
+          "BNAI",
+          "RETO",
+          "MPU",
+          "RBRK",
+          "CBRS",
+          "SMMT",
+          "FCUV",
+          "BE",
+          "EDHL",
+          "CUE",
+          "SHAZ",
+          "APUS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "bid/ask spread too wide: 2.26% (bid $224.86, ask $230.00); 1% max"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CUE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SHAZ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T12:51:31-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1246.json",
+        "shortlist": [
+          "ABTC",
+          "DSGR",
+          "PCVX",
+          "BNAI",
+          "RETO",
+          "MPU",
+          "RBRK",
+          "SMMT",
+          "CBRS",
+          "BE",
+          "FCUV",
+          "CUE",
+          "SIG",
+          "SHAZ",
+          "GRML"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CUE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SIG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SHAZ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T13:21:31-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1316.json",
+        "shortlist": [
+          "ABTC",
+          "PCVX",
+          "DSGR",
+          "BNAI",
+          "RETO",
+          "MPU",
+          "RBRK",
+          "SMMT",
+          "CBRS",
+          "FCUV",
+          "BE",
+          "GRFS",
+          "SIG",
+          "CUE",
+          "GRML"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SIG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CUE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T13:51:21-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1346.json",
+        "shortlist": [
+          "BNAI",
+          "PCVX",
+          "ABTC",
+          "DSGR",
+          "MPU",
+          "RBRK",
+          "RETO",
+          "SMMT",
+          "CBRS",
+          "BE",
+          "GRFS",
+          "FCUV",
+          "SIG",
+          "CUE",
+          "CNR"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "position size cap exceeded, skipped: 1 share at $230.00 > current cash-based budget ($200.00)"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SIG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CUE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CNR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T14:21:31-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1416.json",
+        "shortlist": [
+          "BNAI",
+          "PCVX",
+          "ABTC",
+          "DSGR",
+          "MPU",
+          "RBRK",
+          "RETO",
+          "SMMT",
+          "CBRS",
+          "BE",
+          "GRFS",
+          "SIG",
+          "FCUV",
+          "FCEL",
+          "CUE"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SIG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCEL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CUE",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T14:51:28-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1446.json",
+        "shortlist": [
+          "PCVX",
+          "BNAI",
+          "ABTC",
+          "DSGR",
+          "MPU",
+          "RBRK",
+          "RETO",
+          "SMMT",
+          "GRFS",
+          "CBRS",
+          "BE",
+          "KNTK",
+          "SIG",
+          "FCUV",
+          "CNR"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KNTK",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "SIG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CNR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T15:21:19-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1516.json",
+        "shortlist": [
+          "PCVX",
+          "ABTC",
+          "BNAI",
+          "DSGR",
+          "MPU",
+          "RBRK",
+          "RETO",
+          "SMMT",
+          "GRFS",
+          "CBRS",
+          "BE",
+          "KNTK",
+          "FCUV",
+          "CNR",
+          "FCEL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KNTK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCUV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CNR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCEL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T15:51:31-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-01/shortlist_1546.json",
+        "shortlist": [
+          "PCVX",
+          "ABTC",
+          "BNAI",
+          "DSGR",
+          "MPU",
+          "RBRK",
+          "RETO",
+          "SMMT",
+          "GRFS",
+          "KNTK",
+          "FCEL",
+          "CBRS",
+          "BE",
+          "CNR",
+          "MGN"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "PCVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DSGR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KNTK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FCEL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBRS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CNR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MGN",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-01T15:51:31-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}
