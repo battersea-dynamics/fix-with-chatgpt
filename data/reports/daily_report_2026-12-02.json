@@ -1,0 +1,1397 @@
+{
+  "date": "2026-12-02",
+  "events": [
+    {
+      "at_et": "2026-12-02T07:46:25-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-02T08:51:27-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 1
+      }
+    },
+    {
+      "at_et": "2026-12-02T09:31:36-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [
+          {
+            "symbol": "RKT",
+            "action": "submitted",
+            "order": {
+              "symbol": "RKT",
+              "qty": 12,
+              "est_cost": 192.0,
+              "entry_ref": 16.0,
+              "take_profit": 16.57,
+              "remaining_take_profit_pct": 3.56,
+              "stop_loss": 15.72,
+              "confidence": 0.61,
+              "client_order_id": "ta-20261202-093135-RKT",
+              "analysis_price": 16.02,
+              "live_price_change_pct": -0.12
+            },
+            "broker": {
+              "id": "c8435d33-770c-48b1-ab6a-5dc75c3eb363",
+              "client_order_id": "ta-20261202-093135-RKT",
+              "symbol": "RKT",
+              "qty": "12",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 16.57,
+              "stop_loss": 15.72,
+              "legs": [
+                "1422340b-fd54-435a-82c9-3ada035ce917",
+                "a364a257-55fd-4d04-9d3b-09cc58b8abf5"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "ADT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRNC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CXM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GTLB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SIG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SUPX",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 11
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T10:21:19-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1016.json",
+        "shortlist": [
+          "JEM",
+          "INN",
+          "LFTO",
+          "MDB",
+          "RETO",
+          "GTLB",
+          "MPU",
+          "M",
+          "BNAI",
+          "TECH",
+          "NWL",
+          "SMMT",
+          "IRWD",
+          "DNTH",
+          "CRML"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "NWL",
+            "action": "submitted",
+            "order": {
+              "symbol": "NWL",
+              "qty": 29,
+              "est_cost": 198.65,
+              "entry_ref": 6.85,
+              "take_profit": 7.44,
+              "remaining_take_profit_pct": 8.61,
+              "stop_loss": 6.59,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261202-102118-NWL",
+              "analysis_price": 6.825,
+              "live_price_change_pct": 0.37
+            },
+            "broker": {
+              "id": "fb4ffbde-7eeb-4901-a458-5db5b7c51081",
+              "client_order_id": "ta-20261202-102118-NWL",
+              "symbol": "NWL",
+              "qty": "29",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 7.44,
+              "stop_loss": 6.59,
+              "legs": [
+                "eaa4c3ca-5872-4087-8616-77627ea91641",
+                "6747f203-abac-42cb-9fbb-34d55dd95c55"
+              ]
+            }
+          },
+          {
+            "symbol": "SMMT",
+            "action": "submitted",
+            "order": {
+              "symbol": "SMMT",
+              "qty": 7,
+              "est_cost": 180.04,
+              "entry_ref": 25.72,
+              "take_profit": 28.51,
+              "remaining_take_profit_pct": 10.85,
+              "stop_loss": 24.72,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261202-102118-SMMT",
+              "analysis_price": 25.63,
+              "live_price_change_pct": 0.35
+            },
+            "broker": {
+              "id": "f6258233-429c-45ae-9aef-822d06936d9b",
+              "client_order_id": "ta-20261202-102118-SMMT",
+              "symbol": "SMMT",
+              "qty": "7",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 28.51,
+              "stop_loss": 24.72,
+              "legs": [
+                "e490857e-01ad-4f12-aab6-001ecbefb301",
+                "b00330cd-91b5-48e7-9ee8-94560fdf3ba2"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GTLB",
+            "reason": "bid/ask spread too wide: 1.73% (bid $49.79, ask $50.66); 1% max"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TECH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IRWD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 2,
+          "skipped": 13
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T10:51:28-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1046.json",
+        "shortlist": [
+          "JEM",
+          "INN",
+          "GTLB",
+          "MDB",
+          "LFTO",
+          "MPU",
+          "M",
+          "RETO",
+          "BNAI",
+          "TECH",
+          "IRWD",
+          "CRDO",
+          "CXM",
+          "DNTH",
+          "CRML"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "GTLB",
+            "action": "submitted",
+            "order": {
+              "symbol": "GTLB",
+              "qty": 3,
+              "est_cost": 158.25,
+              "entry_ref": 52.75,
+              "take_profit": 56.45,
+              "remaining_take_profit_pct": 7.01,
+              "stop_loss": 50.74,
+              "confidence": 0.675,
+              "client_order_id": "ta-20261202-105128-GTLB",
+              "analysis_price": 51.605,
+              "live_price_change_pct": 2.22
+            },
+            "broker": {
+              "id": "70c3ae50-4933-4f10-a7ad-af12b93cc50b",
+              "client_order_id": "ta-20261202-105128-GTLB",
+              "symbol": "GTLB",
+              "qty": "3",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 56.45,
+              "stop_loss": 50.74,
+              "legs": [
+                "2470fd4c-cadb-47db-98cc-138a28b1513a",
+                "fea711dc-8431-4775-922e-b9d338d1642f"
+              ]
+            }
+          },
+          {
+            "symbol": "IRWD",
+            "action": "submitted",
+            "order": {
+              "symbol": "IRWD",
+              "qty": 30,
+              "est_cost": 188.1,
+              "entry_ref": 6.27,
+              "take_profit": 6.81,
+              "remaining_take_profit_pct": 8.61,
+              "stop_loss": 6.03,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261202-105128-IRWD",
+              "analysis_price": 6.25,
+              "live_price_change_pct": 0.32
+            },
+            "broker": {
+              "id": "af097d0b-0087-4302-9874-e50bebb751a8",
+              "client_order_id": "ta-20261202-105128-IRWD",
+              "symbol": "IRWD",
+              "qty": "30",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 6.81,
+              "stop_loss": 6.03,
+              "legs": [
+                "5faf7935-d2ac-4c17-9586-448496e46a69",
+                "a1fc69d0-21fb-44d0-ac16-9040c5fa5c9c"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TECH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRDO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CXM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 2,
+          "skipped": 13
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T11:21:37-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1116.json",
+        "shortlist": [
+          "JEM",
+          "INN",
+          "MDB",
+          "NWAX",
+          "LFTO",
+          "M",
+          "MPU",
+          "RETO",
+          "BNAI",
+          "MGN",
+          "DNTH",
+          "HELP",
+          "APUS",
+          "CRDO",
+          "CAMP"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWAX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HELP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRDO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CAMP",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T11:51:36-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1146.json",
+        "shortlist": [
+          "JEM",
+          "INN",
+          "NWAX",
+          "MDB",
+          "LFTO",
+          "M",
+          "MPU",
+          "BNAI",
+          "BYND",
+          "RETO",
+          "SU",
+          "DNTH",
+          "MGN",
+          "HELP",
+          "APUS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWAX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HELP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T12:21:21-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1216.json",
+        "shortlist": [
+          "JEM",
+          "INN",
+          "MDB",
+          "NWAX",
+          "M",
+          "MPU",
+          "LFTO",
+          "RETO",
+          "BNAI",
+          "BYND",
+          "SU",
+          "DNTH",
+          "MGN",
+          "STFS",
+          "CBIO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWAX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SU",
+            "reason": "bid/ask spread too wide: 4.03% (bid $65.23, ask $67.91); 1% max"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "STFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T12:51:34-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1246.json",
+        "shortlist": [
+          "JEM",
+          "INN",
+          "MDB",
+          "M",
+          "NWAX",
+          "LFTO",
+          "MPU",
+          "BYND",
+          "DNTH",
+          "MGN",
+          "BNAI",
+          "RETO",
+          "SU",
+          "SMX",
+          "HELP"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWAX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HELP",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T13:21:24-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1316.json",
+        "shortlist": [
+          "JEM",
+          "INN",
+          "MDB",
+          "M",
+          "LFTO",
+          "MPU",
+          "NWAX",
+          "RETO",
+          "MGN",
+          "BNAI",
+          "BYND",
+          "DNTH",
+          "SU",
+          "CBIO",
+          "HELP"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWAX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HELP",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T13:51:20-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1346.json",
+        "shortlist": [
+          "JEM",
+          "INN",
+          "NWAX",
+          "MDB",
+          "M",
+          "LFTO",
+          "MPU",
+          "BNAI",
+          "CBIO",
+          "MGN",
+          "DNTH",
+          "BYND",
+          "SU",
+          "HELP",
+          "SIG"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWAX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "bid/ask spread too wide: 28.55% (bid $22.64, ask $30.18); 1% max"
+          },
+          {
+            "symbol": "MGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SU",
+            "reason": "bid/ask spread too wide: 4.19% (bid $65.24, ask $68.03); 1% max"
+          },
+          {
+            "symbol": "HELP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SIG",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T14:21:57-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1417",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1417.json",
+        "shortlist": [
+          "JEM",
+          "INN",
+          "NWAX",
+          "MDB",
+          "M",
+          "MPU",
+          "LFTO",
+          "CBIO",
+          "BNAI",
+          "MGN",
+          "DNTH",
+          "BYND",
+          "SU",
+          "ARE",
+          "SIG"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWAX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SU",
+            "reason": "bid/ask spread too wide: 3.69% (bid $68.14, ask $70.70); 1% max"
+          },
+          {
+            "symbol": "ARE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SIG",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T14:51:33-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1446.json",
+        "shortlist": [
+          "JEM",
+          "RETO",
+          "INN",
+          "MDB",
+          "NWAX",
+          "M",
+          "MPU",
+          "LFTO",
+          "DNTH",
+          "MGN",
+          "BNAI",
+          "CBIO",
+          "BYND",
+          "SU",
+          "ARE"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWAX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARE",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T15:21:32-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1516.json",
+        "shortlist": [
+          "JEM",
+          "RETO",
+          "INN",
+          "MPU",
+          "MDB",
+          "NWAX",
+          "M",
+          "LFTO",
+          "DNTH",
+          "MGN",
+          "CBIO",
+          "BNAI",
+          "BYND",
+          "SU",
+          "ARE"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWAX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SU",
+            "reason": "bid/ask spread too wide: 3.64% (bid $68.21, ask $70.74); 1% max"
+          },
+          {
+            "symbol": "ARE",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T15:51:40-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-02/shortlist_1546.json",
+        "shortlist": [
+          "JEM",
+          "RETO",
+          "INN",
+          "MDB",
+          "NWAX",
+          "M",
+          "MPU",
+          "LFTO",
+          "ARQQ",
+          "DNTH",
+          "MGN",
+          "CBIO",
+          "ARE",
+          "SU",
+          "BNAI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWAX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "M",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MPU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LFTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SU",
+            "reason": "bid/ask spread too wide: 3.80% (bid $68.17, ask $70.81); 1% max"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-02T15:51:40-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}

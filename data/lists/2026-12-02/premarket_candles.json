@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-02T08:48:15-05:00",
+  "session_date": "2026-12-02",
+  "reads": {
+    "INN": {
+      "symbol": "INN",
+      "pattern": "reversal",
+      "bias": "bearish",
+      "conviction": 0.9
+    },
+    "ADT": {
+      "symbol": "ADT",
+      "pattern": "indecision",
+      "bias": "neutral",
+      "conviction": 0.5
+    },
+    "JEM": {
+      "symbol": "JEM",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.85
+    },
+    "GTLB": {
+      "symbol": "GTLB",
+      "pattern": "exhaustion gap",
+      "bias": "bearish",
+      "conviction": 0.7
+    },
+    "SIG": {
+      "symbol": "SIG",
+      "pattern": "continuation",
+      "bias": "bearish",
+      "conviction": 0.85
+    },
+    "CXM": {
+      "symbol": "CXM",
+      "pattern": "reversal",
+      "bias": "bearish",
+      "conviction": 0.9
+    },
+    "DNTH": {
+      "symbol": "DNTH",
+      "pattern": "reversal",
+      "bias": "bullish",
+      "conviction": 0.7
+    },
+    "CRNC": {
+      "symbol": "CRNC",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.85
+    },
+    "MDB": {
+      "symbol": "MDB",
+      "pattern": "gap down reversal",
+      "bias": "bearish",
+      "conviction": 0.95
+    },
+    "SUPX": {
+      "symbol": "SUPX",
+      "pattern": "exhaustion",
+      "bias": "bearish",
+      "conviction": 0.7
+    },
+    "RKT": {
+      "symbol": "RKT",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.9
+    },
+    "SMX": {
+      "symbol": "SMX",
+      "pattern": "exhaustion",
+      "bias": "bearish",
+      "conviction": 0.9
+    }
+  }
+}

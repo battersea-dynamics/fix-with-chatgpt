@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-02T08:51:27-05:00",
+  "decisions": [
+    {
+      "symbol": "ADT",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: ADT prints an extraordinary volume footprint with 6,690,295 shares traded, representing a massive 694.58x multiple over its baseline average despite a flat price change of -0.10% near $9.93. The recent corporate actions, specifically Abode Parent, LLC's Consent Solicitations announced on 2026-11-30 regarding multiple series of senior secured notes, provide a fundamental backdrop for heavy institutional repositioning. While the candle structure indicates a neutral indecision pattern at conviction 0.5, the sheer scale of liquidity absorption points to strong hidden accumulation beneath the flat surface. A long entry at the open plays the resolution of this massive volume node as institutional blocks finish clearing. BEAR: ADT is showing a flat 0.10% pre-market gap at $9.93 despite massive relative volume of nearly 7 million shares, pointing straight to an opening-auction reversal and thin-tape pricing trap as institutional distribution dominates. The recent Nov 30 Yahoo headline regarding Abode Parent's consent solicitations on multiple senior secured notes highlights complex capital structure maneuvers that fail to provide a consumer-facing growth catalyst. Combined with persistent selling pressure from ETFs noted on Nov 24 and Nov 25, plus a neutral indecision candle structure, this heavy volume without upward price progress signals that the open will serve merely as exit liquidity for trapped holders.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CRNC",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.27,
+      "reasoning": "net +0.15 = bull 0.85 - bear 0.70 (buy at >= +0.20). BULL: Cerence Inc (CRNC) is gapping up +11.94% to $8.02 on heavy pre-market volume of 18,232 shares, representing a significant 16.15x multiple over its baseline average. This buying interest is directly anchored by the December 1, 2026 Yahoo headline citing record fiscal 2026 revenue and AI growth alongside forward guidance for GAAP profitability and net cash in FY27. The candle structure confirms a bullish continuation pattern with a high conviction score of 0.85, showing that buyers are absorbing supply and sustaining momentum rather than fading away. This fundamental catalyst combined with robust pre-market participation provides a strong foundation for a continued upward push at the open. BEAR: The +11.94% gap in CRNC to $8.02 is undermined by conflicting December 1 earnings reports, where headlines flag both a Q4 revenue lag and record fiscal 2026 revenue, creating a fundamentally confused narrative. With a thin pre-market volume of only 18,232 shares traded, the price is vulnerable to thin-tape pricing that real opening liquidity at 9:30 will routinely overrule. Furthermore, the tape shows 16.15x baseline volume which is still quantitatively weak in absolute share terms, suggesting the move has stopped building and the open will act as exit liquidity. This setup exhibits classic gap fade and opening-auction reversal failure modes.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CXM",
+      "signal": "hold",
+      "confidence": 0.225,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.55 = bull 0.30 - bear 0.85 (buy at >= +0.20). BULL: Sprinklr shares are down 17.65% to $5.46 following the 2026-12-02 headline regarding soft Q4 guidance overshadowing in-line revenue. Despite the bearish 0.9 conviction candle structure, the pre-market volume has surged to 73,861 shares\u2014representing over 23 times the baseline average\u2014indicating heavy participation rather than a dead tape. This severe overreaction to forward-looking guidance provides an extreme value entry for mean reversion as panic selling absorbs into the open. BEAR: Buying CXM at the open is a classic trap because the -17.65% gap is directly driven by fresh, fundamental damage outlined in the December 2, 2026 ChartMill headline regarding soft Q4 guidance overshadowing in-line revenue. This is an exhaustion structure with a bearish conviction of 0.9, where pre-market volume of 73,861 shares is heavily depressed relative to the steep downward repricing from yesterday's close of $6.63 to $5.46. With the gap already fully formed and driven by forward-looking structural revenue concerns noted ahead of the bell, real opening liquidity at 9:30 will likely use any early relief bounce as exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "DNTH",
+      "signal": "hold",
+      "confidence": 0.45,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.10 = bull 0.75 - bear 0.85 (buy at >= +0.20). BULL: DNTH displays a massive volume signature with 57,773 pre-market shares traded, representing 152.57x its baseline average, driving a 4.75% gap to $103.00. While no fresh catalyst headline appears in the immediate session news, the ongoing momentum builds on conference participation announcements from November 30 and a strong 26% monthly gain. The candle agent confirms a bullish reversal pattern with a solid 0.7 conviction score, supporting immediate continuation at the open. This heavy, sustained volume footprint separates the move from a dead-tape fakeout, offering a high-probability continuation setup. BEAR: Buying DNTH at the open walks directly into an already priced-in exhaustion structure following a massive 7x run, compounded by stale conference catalysts. The November 30 headline regarding December investor conferences is old news by today's open on December 2, mirroring previous warnings that the stock may already be fully priced. Furthermore, with the pre-market gap stalling at +4.75% on a modest 57,773 shares, thin-tape pricing is in full effect before real opening liquidity arrives to reverse the move.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "GTLB",
+      "signal": "hold",
+      "confidence": 0.425,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net -0.15 = bull 0.70 - bear 0.85 (buy at >= +0.20). BULL: GitLab shares are surging 25.90% to $59.89 backed by an overwhelming volume of 418,463 shares, representing a massive 50.15x relative volume expansion against its baseline. This institutional buying pressure is fully validated by the December 2, 2026 Yahoo headline 'GitLab Shares Jump 27.6% as Third-Quarter Results Beat Expectations and Full-Year Guidance Rises', confirming a fundamental earnings beat and guidance raise. Although the candle structure reads as an exhaustion gap with a bearish bias at 0.7 conviction, the sheer magnitude of fundamental acceleration and volume demand provides enough residual momentum to test higher post-open. We can target a continuation trade while respecting opening volatility with a wide stop. BEAR: GTLB is facing an immediate exhaustion structure and gap-fade failure mode following its third-quarter earnings beat and raised full-year guidance reported on December 2, 2026. Despite headlines like 'GitLab Shares Jump 27.6% as Third-Quarter Results Beat Expectations' showing massive pre-market enthusiasm, the candle agent classifies this specific setup as an exhaustion gap with a bearish conviction of 0.7. With pre-market volume of 418,463 shares failing to build further momentum against a macro backdrop where techs are falling as lawmakers rip Nvidia CEO Jensen Huang, the current $59.89 print represents complete pricing-in of the good news. Buyers stepping in at the open are acting as immediate exit liquidity for thin-tape pre-market sellers before the opening-auction reversal takes hold.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "INN",
+      "signal": "hold",
+      "confidence": 0.225,
+      "take_profit_pct": 1.93,
+      "stop_loss_pct": 1.1,
+      "reasoning": "net -0.55 = bull 0.35 - bear 0.90 (buy at >= +0.20). BULL: The 24,000,000 share common stock offering announced on 2026-12-01 explains the 10.30% pre-market gap down to $6.62. While the candle structure reads bearish with high conviction, the pre-market volume has exploded to 428,080 shares, representing over 719x the baseline average. This massive volume footprint signals heavy institutional repositioning or digestion of the secondary offering shares right at the open. Buying into this liquidity spike offers a potential mean-reversion bounce if the dilution has been fully priced in by the pre-market low. BEAR: Summit Hotel Properties announced a massive 24,000,000 share common stock offering on December 1, 2026, directly triggering a severe 10.30% gap down to $6.62 on heavy pre-market volume of 428,080 shares. This massive equity dilution is an active, structural anchor that guarantees heavy secondary supply will continue to cap any relief rally at the open. The candle agent highlights a bearish reversal pattern with a high 0.9 conviction, confirming that the opening auction will likely act as exit liquidity for trapped holders facing immediate share dilution. Buying this gap down at the open invites an immediate opening-auction reversal where real liquidity overwhelms the thin pre-market tape and drives shares even lower.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "JEM",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 6.9,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: JEM is gapping up +53.74% to $21.57 on robust pre-market volume of 7.32 million shares, which is 3.06x its baseline average. This massive move is backed by the December 1, 2026 headline regarding 707 Cayman Holdings signing an MOU with Precious Choice Global to explore AI and cryptocurrency computing infrastructure. The candle agent rates this continuation structure with a high bullish conviction of 0.85, confirming heavy accumulation. The strong volume footprint and fundamental catalyst suggest sustained buying pressure into the open. BEAR: JEM is gapping up 53.74% to $21.57 on the strength of a December 1, 2026 MOU release regarding AI and cryptocurrency computing infrastructure with Precious Choice Global. However, this catalyst is nothing more than an early-stage, non-binding memorandum of understanding dressed up in today's hottest buzzwords, making it a classic already-priced-in trap where the pre-market high serves as exit liquidity. With pre-market volume at just 7.32 million shares against a thin tape, real opening institutional liquidity will reject these speculative heights at 9:30. This setup triggers both a gap fade and an opening-auction reversal as the market realizes a vague MOU carries zero immediate revenue.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MDB",
+      "signal": "hold",
+      "confidence": 0.35,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.30 = bull 0.55 - bear 0.85 (buy at >= +0.20). BULL: MongoDB dropped 11.50% despite reporting a Q3 beat and raise, as highlighted by Yahoo on 2026-12-02, creating an overdone sell-the-news reaction where retail is stepping in to buy the dip. Pre-market volume is exceptionally heavy at 125,146 shares, representing 23.70x the baseline average, proving massive institutional participation rather than thin fading liquidity. Although the candle structure reads bearish with a 0.95 conviction gap down reversal, this heavy volume footprint coupled with accelerated revenue growth of 24% sets up a classic mean-reversion opportunity at the open. The extreme downside dislocation offers a compelling reward-to-risk entry for a multi-day recovery bounce once early panic selling exhausts itself. BEAR: MDB is suffering from an exhaustion structure and gap fade failure mode following its December 2, 2026 earnings release. Despite headlines like 'MongoDB Delivers a Beat and Raise\u2014and the Stock Gets Punished Anyway', the stock has been driven down 11.50% to $297.37 on heavy pre-market volume of 125,146 shares. With the candle agent flagging a 'gap down reversal' and 0.95 conviction, retail dip-buyers are walking directly into a fully priced-in post-earnings flush where opening liquidity will likely cement the lows rather than spark a recovery.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "RKT",
+      "signal": "buy",
+      "confidence": 0.61,
+      "take_profit_pct": 3.58,
+      "stop_loss_pct": 1.62,
+      "reasoning": "net +0.22 = bull 0.92 - bear 0.70 (buy at >= +0.20). BULL: Rocket Companies is printing an extraordinary volume signature with 2,161,266 pre-market shares traded, representing a massive 38.38x multiple over its baseline average, while holding a 6.30% gap at $16.02. This exceptional activity is directly backed by a hard fundamental catalyst: headlines from December 2, 2026, confirm the stock's impending S&P 500 inclusion, which forces mandatory index fund buying ahead of the December 4 effective date. The candle agent reads a high-conviction 0.9 bullish continuation pattern, indicating that institutional accumulation is absorbing supply and providing a solid foundation for the open. Buying this gap at the open leverages both the structural buying pressure of index reconstitution and a verified, heavy volume footprint. BEAR: The 6.30% pre-market gap in RKT to $16.02 is classic already-priced-in exhaustion running on the S&P 500 inclusion catalyst. Multiple fresh 2026-12-02 headlines explicitly state that Rocket Companies stock looks 'fully valued even with excess returns,' signaling that the index inclusion event is already baked into the valuation. While pre-market volume of 2.16 million shares is elevated, the move relies on front-running passive index funds rather than organic operational outperformance. Buying this gap at the open provides immediate exit liquidity for early participants before the opening-auction reversal takes hold.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SIG",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.59,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: Signet Jewelers is gapping down 10.16% to $97.00 following the December 2, 2026 headline regarding its Q3 earnings beat alongside a revenue miss and soft guidance. Despite the bearish catalyst and heavy volume of 251,805 shares\u2014representing a massive 230.45x multiple over the baseline average\u2014the sheer magnitude of the flush creates an immediate exhaustion-reversal setup for a morning bounce. The pre-market sell-off has likely overcorrected on the soft guidance, offering a classic capitulation entry for intraday mean reversion. While the candle structure points to bearish continuation, the extreme volume signature indicates complete distribution of weak hands right at the open. BEAR: Signet Jewelers is opening down 10.16% at $97.00 following the December 2, 2026 ChartMill headline reporting a Q3 earnings beat alongside a revenue miss and soft guidance. Buying this gap at the open acts as exit liquidity because the bearish continuation pattern with a 0.85 conviction confirms that the downward trajectory is locked in. Furthermore, the pre-market volume of 251,805 shares, while elevated, reflects panicked liquidation into thin tape rather than a durable accumulation structure, leaving the gap vulnerable to an opening-auction reversal as real institutional liquidity hits the tape.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SMX",
+      "signal": "hold",
+      "confidence": 0.125,
+      "take_profit_pct": 0.5,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.75 = bull 0.10 - bear 0.85 (buy at >= +0.20). BULL: SMX is experiencing a gap down of 8.36% to $2.85 alongside heavy pre-market volume of 2,623,736 shares, representing 5.70x its baseline average. None of the recent Yahoo headlines from November 27 regarding recycling or artificial intelligence explain this specific downward price action or gap. The candle agent explicitly identifies the structure as exhaustion with a bearish conviction of 0.9. Therefore, there is no genuine bull case to be made for a long position on this setup, as the high volume directly supports the bearish exhaustion pattern rather than accumulation. BEAR: SMX is printing a severe -8.36% gap down to $2.85 alongside an exhaustion candle pattern at 0.9 conviction, signaling that the downward pressure is already fully realized before the bell. The recent November 27 headlines regarding artificial intelligence and plastic recycling are completely stale promotional noise that failed to prevent this collapse or provide any durable fundamental support. With pre-market volume elevated to 2.62 million shares, the heavy selling combined with an exhaustion structure points directly to an opening-auction reversal and gap fade where the pre-market low acts as immediate exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SUPX",
+      "signal": "hold",
+      "confidence": 0.175,
+      "take_profit_pct": 1.72,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.65 = bull 0.20 - bear 0.85 (buy at >= +0.20). BULL: SUPX is gapping down 9.82% to $3.01 on heavy pre-market volume of 39,636 shares, which is 15.45x its baseline average. No recent headlines were found to explain this downward move, meaning the price action is purely technical or driven by unreported news. Furthermore, the candle structure reads as an exhaustion pattern with a bearish bias at 0.7 conviction. There is no genuine bull footprint here to justify buying this gap down, making this a forced narrative. Nothing here, low confidence. BEAR: SUPX is gapping down 9.82% to $3.01 on 39,636 shares with zero news headlines in the last 7 days to justify the move, leaving the gap entirely without a fundamental catalyst. The candle agent reads an exhaustion pattern with a bearish bias and 0.7 conviction, signaling that the downward momentum is already spent rather than expanding. With pre-market volume at a modest 15.45x baseline on a $3 stock, the thin-tape pricing is vulnerable to an opening-auction reversal when real 9:30 liquidity enters and buys the unanchored dip. Buying this gap risks catching a falling knife on an exhausted move that lacks any underlying news to sustain a directional trend.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ]
+}
