@@ -1,0 +1,1259 @@
+{
+  "date": "2026-12-03",
+  "events": [
+    {
+      "at_et": "2026-12-03T07:46:32-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-03T08:51:32-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 0
+      }
+    },
+    {
+      "at_et": "2026-12-03T09:31:37-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASST",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DXCM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GLXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LSCC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MSTR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SGHC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T10:22:56-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1016.json",
+        "shortlist": [
+          "RETO",
+          "LAES",
+          "ARQQ",
+          "JEM",
+          "BLBD",
+          "CHSN",
+          "GRFS",
+          "VSXY",
+          "REF",
+          "NTSK",
+          "AI",
+          "JMKE",
+          "EZGO",
+          "BNAI",
+          "CBIO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JMKE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T10:52:45-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1046.json",
+        "shortlist": [
+          "RETO",
+          "ARQQ",
+          "LAES",
+          "BLBD",
+          "JEM",
+          "GRFS",
+          "VSXY",
+          "REF",
+          "NTSK",
+          "EZGO",
+          "AI",
+          "COLL",
+          "QNT",
+          "JMKE",
+          "LSCC"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COLL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JMKE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LSCC",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T11:22:00-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1116.json",
+        "shortlist": [
+          "RETO",
+          "ARQQ",
+          "LAES",
+          "BLBD",
+          "JEM",
+          "VSXY",
+          "GRFS",
+          "REF",
+          "NTSK",
+          "AI",
+          "COLL",
+          "LSCC",
+          "CBIO",
+          "QNT",
+          "HRL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COLL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LSCC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HRL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T11:53:25-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1146.json",
+        "shortlist": [
+          "RETO",
+          "ARQQ",
+          "LAES",
+          "BLBD",
+          "VSXY",
+          "JEM",
+          "REF",
+          "AI",
+          "NTSK",
+          "GRFS",
+          "CHSN",
+          "QNT",
+          "COLL",
+          "CBIO",
+          "HRL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COLL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HRL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T12:21:57-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1216.json",
+        "shortlist": [
+          "RETO",
+          "ARQQ",
+          "LAES",
+          "BLBD",
+          "JEM",
+          "VSXY",
+          "AI",
+          "NTSK",
+          "REF",
+          "CHSN",
+          "GRFS",
+          "QNT",
+          "CBIO",
+          "COLL",
+          "HRL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COLL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HRL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T12:51:50-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1246.json",
+        "shortlist": [
+          "ARQQ",
+          "RETO",
+          "LAES",
+          "BLBD",
+          "VSXY",
+          "AI",
+          "JEM",
+          "NTSK",
+          "REF",
+          "CHSN",
+          "GRFS",
+          "QNT",
+          "CBIO",
+          "EZGO",
+          "LSCC"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LSCC",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T13:21:32-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1316.json",
+        "shortlist": [
+          "ARQQ",
+          "LAES",
+          "RETO",
+          "BLBD",
+          "JEM",
+          "VSXY",
+          "AI",
+          "NTSK",
+          "CHSN",
+          "REF",
+          "GOVX",
+          "QNT",
+          "EZGO",
+          "CBIO",
+          "GRFS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRFS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T13:51:49-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1346.json",
+        "shortlist": [
+          "ARQQ",
+          "LAES",
+          "BLBD",
+          "RETO",
+          "JEM",
+          "VSXY",
+          "AI",
+          "NTSK",
+          "QNT",
+          "GOVX",
+          "REF",
+          "EZGO",
+          "CBIO",
+          "CHSN",
+          "VGAS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VGAS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T14:21:32-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1416.json",
+        "shortlist": [
+          "ARQQ",
+          "LAES",
+          "RETO",
+          "BLBD",
+          "JEM",
+          "VSXY",
+          "AI",
+          "NTSK",
+          "QNT",
+          "REF",
+          "CHSN",
+          "GOVX",
+          "CBIO",
+          "EZGO",
+          "VGAS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VGAS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T14:51:22-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1446.json",
+        "shortlist": [
+          "ARQQ",
+          "LAES",
+          "BLBD",
+          "JEM",
+          "VSXY",
+          "RETO",
+          "AI",
+          "GOVX",
+          "QNT",
+          "NTSK",
+          "REF",
+          "EZGO",
+          "CHSN",
+          "CBIO",
+          "VGAS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VGAS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T15:23:10-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1516.json",
+        "shortlist": [
+          "ARQQ",
+          "LAES",
+          "BLBD",
+          "JEM",
+          "VSXY",
+          "AI",
+          "RETO",
+          "GOVX",
+          "QNT",
+          "CHSN",
+          "NTSK",
+          "REF",
+          "EZGO",
+          "CBIO",
+          "VGAS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VGAS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T15:51:27-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-03/shortlist_1546.json",
+        "shortlist": [
+          "ARQQ",
+          "LAES",
+          "BLBD",
+          "JEM",
+          "VSXY",
+          "RETO",
+          "AI",
+          "QNT",
+          "NTSK",
+          "REF",
+          "CHSN",
+          "EZGO",
+          "GOVX",
+          "CBIO",
+          "VGAS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BLBD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VSXY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NTSK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "REF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CBIO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VGAS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-03T15:51:27-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}
