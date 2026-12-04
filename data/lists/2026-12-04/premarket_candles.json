@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-04T08:48:34-05:00",
+  "session_date": "2026-12-04",
+  "reads": {
+    "CHPT": {
+      "symbol": "CHPT",
+      "pattern": "gap-and-go breakout",
+      "bias": "bullish",
+      "conviction": 0.85
+    },
+    "SWBI": {
+      "symbol": "SWBI",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.85
+    },
+    "RETO": {
+      "symbol": "RETO",
+      "pattern": "exhaustion",
+      "bias": "bearish",
+      "conviction": 0.9
+    },
+    "ALVO": {
+      "symbol": "ALVO",
+      "pattern": "reversal",
+      "bias": "bullish",
+      "conviction": 0.85
+    },
+    "DOCU": {
+      "symbol": "DOCU",
+      "pattern": "reversal",
+      "bias": "bullish",
+      "conviction": 0.85
+    },
+    "TTD": {
+      "symbol": "TTD",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.9
+    },
+    "S": {
+      "symbol": "S",
+      "pattern": "exhaustion gap",
+      "bias": "bearish",
+      "conviction": 0.7
+    },
+    "PATH": {
+      "symbol": "PATH",
+      "pattern": "reversal",
+      "bias": "bearish",
+      "conviction": 0.9
+    },
+    "KO": {
+      "symbol": "KO",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.7
+    },
+    "GIXI": {
+      "symbol": "GIXI",
+      "pattern": "continuation",
+      "bias": "bearish",
+      "conviction": 0.85
+    },
+    "CCTG": {
+      "symbol": "CCTG",
+      "pattern": "exhaustion",
+      "bias": "bearish",
+      "conviction": 0.85
+    },
+    "CHSN": {
+      "symbol": "CHSN",
+      "pattern": "exhaustion",
+      "bias": "bearish",
+      "conviction": 0.85
+    }
+  }
+}

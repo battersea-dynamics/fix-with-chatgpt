@@ -1,0 +1,1371 @@
+{
+  "date": "2026-12-04",
+  "events": [
+    {
+      "at_et": "2026-12-04T07:46:23-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-04T08:57:59-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 3
+      }
+    },
+    {
+      "at_et": "2026-12-04T09:31:24-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [
+          {
+            "symbol": "KO",
+            "action": "submitted",
+            "order": {
+              "symbol": "KO",
+              "qty": 2,
+              "est_cost": 190.34,
+              "entry_ref": 95.17,
+              "take_profit": 96.96,
+              "remaining_take_profit_pct": 1.88,
+              "stop_loss": 94.23,
+              "confidence": 0.7,
+              "client_order_id": "ta-20261204-093124-KO",
+              "analysis_price": 95.48,
+              "live_price_change_pct": -0.32
+            },
+            "broker": {
+              "id": "f2a1614c-0595-41c9-b889-56c48a926329",
+              "client_order_id": "ta-20261204-093124-KO",
+              "symbol": "KO",
+              "qty": "2",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 96.96,
+              "stop_loss": 94.23,
+              "legs": [
+                "378ac19e-d3cf-4179-98d4-e265f82b3c43",
+                "5564794c-76f8-42c7-b7c3-f20c22bee636"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "ALVO",
+            "reason": "live ask $4.45 has reached or passed the original take-profit target $4.40"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "bid/ask spread too wide: 29.55% (bid $10.50, ask $14.14); 1% max"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GIXI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PATH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SWBI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TTD",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 11
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T10:24:42-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1016.json",
+        "shortlist": [
+          "RETO",
+          "CHPT",
+          "GOVX",
+          "EZGO",
+          "ALVO",
+          "ARQQ",
+          "LAES",
+          "DOCU",
+          "CHSN",
+          "BNAI",
+          "S",
+          "QXL",
+          "CCTG",
+          "BBW",
+          "OMH"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "ALVO",
+            "action": "submitted",
+            "order": {
+              "symbol": "ALVO",
+              "qty": 45,
+              "est_cost": 195.75,
+              "entry_ref": 4.35,
+              "take_profit": 4.6,
+              "remaining_take_profit_pct": 5.75,
+              "stop_loss": 4.2,
+              "confidence": 0.65,
+              "client_order_id": "ta-20261204-102442-ALVO",
+              "analysis_price": 4.29,
+              "live_price_change_pct": 1.4
+            },
+            "broker": {
+              "id": "d128c472-dc4c-45e2-8c83-cbda073f7cb1",
+              "client_order_id": "ta-20261204-102442-ALVO",
+              "symbol": "ALVO",
+              "qty": "45",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 4.6,
+              "stop_loss": 4.2,
+              "legs": [
+                "6e021fa1-809b-4794-a1be-af81c16a4856",
+                "9a0227f7-75e6-4376-9303-403b5fff8cc8"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "bid/ask spread too wide: 29.39% (bid $8.94, ask $12.02); 1% max"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BBW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OMH",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T10:52:01-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1046.json",
+        "shortlist": [
+          "GOVX",
+          "RETO",
+          "CHPT",
+          "EZGO",
+          "QXL",
+          "ALVO",
+          "ARQQ",
+          "DOCU",
+          "CHSN",
+          "SVAQ",
+          "LAES",
+          "BYND",
+          "BBW",
+          "CCTG",
+          "PTRN"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SVAQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BBW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PTRN",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T11:21:59-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1116.json",
+        "shortlist": [
+          "GOVX",
+          "RETO",
+          "CHPT",
+          "EZGO",
+          "ALVO",
+          "QXL",
+          "ARQQ",
+          "DOCU",
+          "SVAQ",
+          "CHSN",
+          "JAGX",
+          "LAES",
+          "BBW",
+          "PTRN",
+          "S"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "SVAQ",
+            "action": "submitted",
+            "order": {
+              "symbol": "SVAQ",
+              "qty": 18,
+              "est_cost": 186.48,
+              "entry_ref": 10.36,
+              "take_profit": 10.73,
+              "remaining_take_profit_pct": 3.57,
+              "stop_loss": 10.19,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261204-112159-SVAQ",
+              "analysis_price": 10.345,
+              "live_price_change_pct": 0.14
+            },
+            "broker": {
+              "id": "e52c0b10-3422-438e-96dd-448674fcda4b",
+              "client_order_id": "ta-20261204-112159-SVAQ",
+              "symbol": "SVAQ",
+              "qty": "18",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 10.73,
+              "stop_loss": 10.19,
+              "legs": [
+                "a618643a-eccd-4a1f-b005-d2577098d94c",
+                "13bd6439-ea4a-467b-999f-0612d0173198"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "GOVX",
+            "reason": "stop-loss ceiling exceeded, skipped: trader set 5.6% > 5% max (wide stop = honest volatility read; not clamping)"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "bid/ask spread too wide: 8.17% (bid $84.73, ask $91.95); 1% max"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JAGX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BBW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PTRN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "position size cap exceeded, skipped: 1 share at $30.51 > current cash-based budget ($1.98)"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T11:53:52-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1146.json",
+        "shortlist": [
+          "GOVX",
+          "RETO",
+          "JAGX",
+          "CHPT",
+          "ALVO",
+          "EZGO",
+          "QXL",
+          "LAES",
+          "ARQQ",
+          "DOCU",
+          "CHSN",
+          "BNAI",
+          "BBW",
+          "BYND",
+          "CCTG"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JAGX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALVO",
+            "reason": "position size cap exceeded, skipped: 1 share at $4.20 > current cash-based budget ($2.16)"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "position size cap exceeded, skipped: 1 share at $3.68 > current cash-based budget ($2.16)"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "bid/ask spread too wide: 8.23% (bid $84.73, ask $92.00); 1% max"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BBW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T12:23:42-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1216.json",
+        "shortlist": [
+          "GOVX",
+          "RETO",
+          "JAGX",
+          "CHPT",
+          "EZGO",
+          "QXL",
+          "ALVO",
+          "ARQQ",
+          "CHSN",
+          "BNAI",
+          "LAES",
+          "BYND",
+          "DOCU",
+          "BBW",
+          "S"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JAGX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "bid/ask spread too wide: 6.03% (bid $84.73, ask $90.00); 1% max"
+          },
+          {
+            "symbol": "BBW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "position size cap exceeded, skipped: 1 share at $31.04 > current cash-based budget ($2.16)"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T12:52:31-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1246.json",
+        "shortlist": [
+          "GOVX",
+          "RETO",
+          "JAGX",
+          "CHPT",
+          "EZGO",
+          "QXL",
+          "CHSN",
+          "ALVO",
+          "BYND",
+          "BNAI",
+          "LAES",
+          "ARQQ",
+          "DOCU",
+          "S",
+          "ATRC"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JAGX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "bid/ask spread too wide: 6.03% (bid $84.73, ask $90.00); 1% max"
+          },
+          {
+            "symbol": "S",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATRC",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T13:21:58-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1316.json",
+        "shortlist": [
+          "GOVX",
+          "RETO",
+          "JAGX",
+          "CHPT",
+          "EZGO",
+          "BYND",
+          "ALVO",
+          "ARQQ",
+          "CHSN",
+          "LAES",
+          "BNAI",
+          "QXL",
+          "DOCU",
+          "S",
+          "BBW"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JAGX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BBW",
+            "reason": "bid/ask spread too wide: 13.25% (bid $18.81, ask $21.48); 1% max"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T13:51:54-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1346.json",
+        "shortlist": [
+          "GOVX",
+          "RETO",
+          "JAGX",
+          "CHPT",
+          "EZGO",
+          "BYND",
+          "ALVO",
+          "CHSN",
+          "ARQQ",
+          "LAES",
+          "QXL",
+          "S",
+          "BNAI",
+          "DOCU",
+          "BBW"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "S",
+            "action": "submitted",
+            "order": {
+              "symbol": "S",
+              "qty": 6,
+              "est_cost": 191.76,
+              "entry_ref": 31.96,
+              "take_profit": 33.77,
+              "remaining_take_profit_pct": 5.66,
+              "stop_loss": 31.12,
+              "confidence": 0.675,
+              "client_order_id": "ta-20261204-135154-S",
+              "analysis_price": 31.74,
+              "live_price_change_pct": 0.69
+            },
+            "broker": {
+              "id": "a1cb8172-5e12-4731-af51-5fbd760d4679",
+              "client_order_id": "ta-20261204-135154-S",
+              "symbol": "S",
+              "qty": "6",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 33.77,
+              "stop_loss": 31.12,
+              "legs": [
+                "65318c0c-bc67-46d9-8c4d-10658531cab3",
+                "b3db288c-bb40-4daf-afb8-2b2cfa9c70d2"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JAGX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BBW",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T14:21:46-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1416.json",
+        "shortlist": [
+          "GOVX",
+          "RETO",
+          "JAGX",
+          "CHPT",
+          "BYND",
+          "EZGO",
+          "QXL",
+          "ALVO",
+          "CHSN",
+          "ARQQ",
+          "LAES",
+          "BNAI",
+          "ATRC",
+          "DOCU",
+          "BBW"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JAGX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATRC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BBW",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T14:51:38-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1446.json",
+        "shortlist": [
+          "GOVX",
+          "RETO",
+          "JAGX",
+          "CHPT",
+          "BYND",
+          "EZGO",
+          "QXL",
+          "ALVO",
+          "CHSN",
+          "ARQQ",
+          "LAES",
+          "BNAI",
+          "ATRC",
+          "DOCU",
+          "BBW"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JAGX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATRC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BBW",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T15:22:10-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1516.json",
+        "shortlist": [
+          "GOVX",
+          "RETO",
+          "JAGX",
+          "CHPT",
+          "EZGO",
+          "BYND",
+          "ALVO",
+          "ARQQ",
+          "QXL",
+          "LAES",
+          "CHSN",
+          "ATRC",
+          "BNAI",
+          "DOCU",
+          "BBW"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JAGX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATRC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BBW",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T15:51:39-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-04/shortlist_1546.json",
+        "shortlist": [
+          "GOVX",
+          "RETO",
+          "JAGX",
+          "CHPT",
+          "BYND",
+          "EZGO",
+          "ALVO",
+          "ARQQ",
+          "QXL",
+          "CHSN",
+          "LAES",
+          "ATRC",
+          "BBW",
+          "DOCU",
+          "BNAI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JAGX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "position size cap exceeded, skipped: 1 share at $8.00 > current cash-based budget ($1.33)"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALVO",
+            "reason": "position size cap exceeded, skipped: 1 share at $4.27 > current cash-based budget ($1.33)"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHSN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATRC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BBW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DOCU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-04T15:51:39-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}

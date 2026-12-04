@@ -1,0 +1,261 @@
+{
+  "generated_at": "2026-12-04T11:21:59-05:00",
+  "submit": true,
+  "decisions": [
+    {
+      "symbol": "GOVX",
+      "signal": "buy",
+      "confidence": 0.6,
+      "take_profit_pct": 10.88,
+      "stop_loss_pct": 5.62,
+      "reasoning": "net +0.20 = bull 0.70 - bear 0.50 (buy at >= +0.20). BULL: While the catalyst report shows no direct news explaining today's move (2026-12-04), GOVX presents exceptional intraday momentum, surging +251.57% on 11.90x relative volume. Same-session history confirms strong tape persistence over 3 consecutive observations across 60 minutes, delivering a +129.43% gain since first seen at 10:17 ET and +27.31% in the most recent 30-minute interval. The stock trades at its observed high of $19.02 with 0.0% drawdown and maintains the #1 rank, supported by accelerating relative volume rate per 30 minutes reaching 6.65 (+2.59 increase). BEAR: Buying GOVX at $19.02 exposes a trader to extreme extension risk, with the stock sitting 637.85% above its 20-day moving average on a 251.57% single-day surge backed by relative volume of 11.90x. Furthermore, the catalyst report shows a complete absence of fresh company-specific news for the session, leaving the parabolic move unsupported by new fundamental disclosures. Although the 60-minute interval history shows continued upward momentum and zero drawdown from the observed high of $19.02, entering at these extended levels without a fresh operational catalyst creates massive vulnerability to an abrupt mean-reversion collapse.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "RETO",
+      "signal": "hold",
+      "confidence": 0.075,
+      "take_profit_pct": 2.62,
+      "stop_loss_pct": 2.62,
+      "reasoning": "net -0.85 = bull 0.10 - bear 0.95 (buy at >= +0.20). BULL: ReTo Eco-Solutions announced a fresh $10M registered direct offering of 5M shares at $2 each with an additional $10M purchase right on December 4, 2026, which arrived alongside extreme downside volatility where the stock trades down 94.79% at $0.54. Although relative volume is running at an elevated 8.00x normal, the tape-only history shows 3 consecutive observations with a negative return since first seen of -22.5172% and zero positive observed intervals, meaning the momentum metrics fail to confirm a reversal. Because the price development is actively falling with a growing drawdown and unconfirmed tape metrics, this is a forced setup with no supportive upside history. Consequently, confidence remains at the absolute floor. BEAR: RETO is experiencing catastrophic same-session collapse, down 94.79% on the day with a current price of $0.54 sitting 92.34% below its 20-day moving average. The same-session momentum history confirms severe deterioration, showing a 22.51% drawdown from its observed high and consecutive negative returns across intervals, including a 10.03% drop since the previous observation. Furthermore, the fresh same-session catalyst on December 4, 2026, reveals a heavily dilutive $10M registered direct offering of 5 million shares at $2 each with an additional $10M purchase right, directly explaining the massive equity destruction and rendering any long entry toxic.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bear: cited 5e+06 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "CHPT",
+      "signal": "hold",
+      "confidence": 0.45,
+      "take_profit_pct": 7.81,
+      "stop_loss_pct": 3.12,
+      "reasoning": "net -0.10 = bull 0.65 - bear 0.75 (buy at >= +0.20). BULL: ChargePoint Holdings, Inc. is surging today following fresh Q3 fiscal year 2027 financial results and earnings call highlights reporting its first positive adjusted financial metrics, as detailed in same-session headlines on December 4, 2026. The stock is demonstrating massive institutional participation with a relative volume of 8.46x normal and a powerful 22.99% day change, holding comfortably above its 20-day moving average. Although recent session observations show a pullback from an observed high of $11.26 to the current price of $10.38, the consecutive scans and strong acceleration points prove sustained market interest in this fundamental catalyst. Buyers can leverage this high-momentum breakout supported by actual earnings news rather than pure speculation. BEAR: CHPT is suffering from clear same-session deterioration after its Q3 2027 earnings release and related headlines on 2026-12-04, making any current entry a clear case of chasing. Despite opening up 22.99% on massive 8.46x relative volume, the stock has pulled back 7.8153% from its observed high of $11.26 down to $10.38 across its recent snapshots. Furthermore, its relative volume rate per 30-minute interval has slumped to 0.5113 with a severe -0.7367 rate change, proving that participation is rapidly fading while late buyers provide exit liquidity. With consecutive scans showing negative interval returns of -2.9907% and a widening drawdown from the high, buying this post-earnings gap right now leaves a trader vulnerable to an immediate mean-reversion slide.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "EZGO",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: EZGO displays robust same-session momentum with 3 consecutive scans, a 17.87% day change, and trading at $6.20 while maintaining a 0.0% drawdown from its observed high of $6.20. The price action shows acceleration of 0.7176 percentage points and a return since first seen of 3.9396% over 60 minutes. While the catalyst report contains no specific fundamental news explaining the move beyond a Benzinga mention in Friday's pre-market session on 2026-12-04, the tape itself demonstrates sustained continuation and persistence. This tape-only case is backed by solid interval confirmation and zero drawdown from the session high. BEAR: EZGO is trading at $6.20 with a massive extension of 215.56% above its 20-day moving average on a day change of +17.87%, making it extremely vulnerable to a sharp pullback. Despite the large price gain, volume participation is completely unconfirmed with a relative volume of just 0.41x normal and a declining rel_volume_rate_per_30m of 0.0131 alongside a negative score change of -1.9791. Furthermore, the catalyst report shows no fundamental company news for today, with the closest fresh mention being a generic pre-market mover roundup ('12 Consumer Discretionary Stocks Moving In Friday's Pre-Market Session' on 2026-12-04) that offers zero fundamental justification for a tripling of its moving-average distance.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ALVO",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 6.5,
+      "stop_loss_pct": 2.93,
+      "reasoning": "net +0.00 = bull 0.70 - bear 0.70 (buy at >= +0.20). BULL: Alvotech is surging on a major same-session catalyst, having received U.S. FDA approval for AVT06, its interchangeable biosimilar to Eylea branded as JYELEI under a Teva partnership with a fourth-quarter 2026 entry secured. The stock is currently trading up 17.56% at $4.15 backed by heavy relative volume of 3.28x normal. While same-session momentum shows a brief pullback of -3.26% from its observed high of $4.29 across 3 consecutive scans and a rank improvement to 5, the fundamental news provides substantial backing for multi-day continuation. The combination of an FDA approval catalyst and strong relative volume justifies taking a long position targeting a continuation move. BEAR: ALVO is actively exhibiting chasing and momentum deterioration following its same-session FDA approval headline for AVT06. Despite a +17.56% day change driven by fresh news, the stock has already retreated from its observed high of $4.29 down to $4.15, posting a negative return of -3.26% since first seen just 60 minutes prior. Furthermore, relative volume participation is fading rapidly with a rate of only 0.3646 per 30 minutes, indicating that the initial catalyst is already being absorbed and late buyers are serving as exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "QXL",
+      "signal": "hold",
+      "confidence": 0.44,
+      "take_profit_pct": 5.9,
+      "stop_loss_pct": 2.95,
+      "reasoning": "net -0.12 = bull 0.70 - bear 0.82 (buy at >= +0.20). BULL: QXL is experiencing strong momentum on December 3, 2026, backed by fundamental catalyst headlines such as Quantum X Labs aligning with the U.S. government's push for quantum-resistant cybersecurity using IBM and IonQ technologies. The stock's relative volume is running at 2.04x normal alongside a significant day change of +16.79% to $4.87, remaining +72.24% above its 20-day moving average. Despite a recent drawdown of -9.5718% from its observed high of $5.3856 across three consecutive observations, the fundamental alignment with breakthrough encryption announcements provides a concrete rationale for continued upside persistence. Buying at current levels offers a compelling setup to capture a rebound toward recent highs as sector interest holds firm. BEAR: QXL is exhibiting clear exhaustion and fading participation after its initial push, making any long entry at these levels a textbook chase of a tired move. The stock is already sitting 72.24% above its 20-day moving average at $4.87, while same-session momentum has measurably deteriorated with a 9.57% drawdown from its observed high of $5.3856 within just 60 minutes of observation. Furthermore, rank has slipped from 5 to 6 alongside a negative price acceleration of -34.53 percentage points and a sub-normal relative volume rate of 0.53 per 30-minute interval. Buyers stepping in here are absorbing the distribution of those who chased the fresh December 3rd headline regarding Quantum X Labs' encryption breakthrough, leaving late longs vulnerable to a sharper mean-reversion pull.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ARQQ",
+      "signal": "hold",
+      "confidence": 0.3,
+      "take_profit_pct": 4.6,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.40 = bull 0.45 - bear 0.85 (buy at >= +0.20). BULL: ARQQ presents a high-beta setup driven by broader sector momentum, specifically highlighted by recent Yahoo news on December 3, 2026, noting that quantum stocks are surging as encryption risk fears grip the crypto market. Additionally, the company has an upcoming earnings report scheduled for December 7, 2026, which is three calendar days after the session, potentially setting up a pre-announcement run or catalyst anticipation play. On the technical side, the stock is trading at $24.57 with an elevated relative volume of 1.71x normal, showing significant participation despite a day change of -5.66%. Although the momentum history shows a drawdown of -7.1212% from the observed high and negative interval returns, the stock has maintained three consecutive scans over 60 minutes with positive price acceleration of +0.5276 percentage points. This combination of sector-specific thematic tailwinds, upcoming earnings proximity, and elevated liquidity offers a tactical window for a mean-reversion bounce. BEAR: Buying ARQQ today means stepping directly in front of an ongoing pullback while carrying a massive structural extension, sitting 68.91% above its 20-day moving average at $24.57. The momentum history confirms active deterioration with a 7.12% drawdown from its observed high, zero positive intervals across two observed intervals, and a slowing relative volume rate of 0.16x alongside a negative return of -7.12% since first seen. Furthermore, earnings are scheduled just 3 calendar days after the session on 2026-12-07, introducing binary event risk right inside the target holding window.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "DOCU",
+      "signal": "buy",
+      "confidence": 0.6,
+      "take_profit_pct": 7.8,
+      "stop_loss_pct": 2.93,
+      "reasoning": "net +0.20 = bull 0.90 - bear 0.70 (buy at >= +0.20). BULL: DOCU is surging strongly today by 17.74% backed by heavy relative volume of 2.25x normal and a powerful earnings catalyst, with Yahoo reporting on December 4, 2026 that third-quarter earnings exceeded estimates and revenue guidance increased. The same-session momentum history confirms persistent buying pressure across 3 consecutive scans over 60 minutes, featuring positive interval development, a 1.57% return since first seen, and a zero drawdown from the observed high of $90.33. Furthermore, upcoming visibility is supported by an announcement that Docusign will present at the Wells Fargo Technology Conference on December 7, 2026. This combination of stellar fundamental beats, elevated volume, and rock-solid intraday persistence creates an exceptional buying opportunity. BEAR: Buying DOCU at $90.33 represents an entry significantly extended at +15.33% from its 20-day MA on a +17.74% single-day move triggered by fresh December 4, 2026 earnings and guidance headlines. However, participation is flashing specific warning signs of deceleration: the relative volume rate per 30 minutes has dropped to 0.2553 with a negative change of -0.0878, and the score change has turned negative at -1.2053 despite a stagnant rank of 8. Entering here means buying the absolute peak of the initial headline reaction while volume pace sharply evaporates, creating high vulnerability to a mean-reverting pullback.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SVAQ",
+      "signal": "buy",
+      "confidence": 0.6,
+      "take_profit_pct": 3.75,
+      "stop_loss_pct": 1.5,
+      "reasoning": "net +0.20 = bull 0.70 - bear 0.50 (buy at >= +0.20). BULL: Silicon Valley Acquisition Corp. presents a compelling catalyst-driven opportunity following today's announcement on December 4, 2026, regarding the effectiveness of its Form S-4 registration statement for the merger with EigenQ. This milestone advances the stock toward its upcoming shareholder vote, providing a fundamental anchor for sustained interest. On the tape, SVAQ is demonstrating strong participation with relative volume running at 2.94x normal levels while holding tightly near its 20-day moving average at $10.35. Furthermore, consecutive scans reveal positive rank improvement from 10 to 9 over its 30-minute observation window, showing immediate resilience despite a minor 0.14% drawdown from its observed high of $10.36. With fresh regulatory news driving liquidity and volume confirmation supporting the price structure, the setup offers a clear runway for an upside continuation. BEAR: The SVAQ trade carries immediate headline exhaustion risk following the same-day Dec 4, 2026 announcement that its Form S-4 registration statement with EigenQ is effective, as the stock is already down -2.50% on the session at $10.35 despite a high relative volume of 2.94x. The intraday momentum history reveals active deterioration with negative returns of -0.1448% over the last 30 minutes, zero positive intervals observed, and a drawdown already sitting at the observed high of 10.36. Buying here means stepping in front of a fading S-4 merger announcement reaction where initial participation is failing to hold the price above its opening surge.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CHSN",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.60 = bull 0.25 - bear 0.85 (buy at >= +0.20). BULL: CHSN trades at $4.00 following a notable 100 for 1 share consolidation announced on December 1, 2026, alongside same-session inclusion in ChartMill's premarket movers report on December 4, 2026. Despite a severe -27.14% day change and a -94.29% distance from its 20-day MA, the momentum record shows three consecutive observations over 60 minutes with a price acceleration of +8.9365 percentage points. While relative volume is low at 0.22x and drawdown from the observed high of $4.65 stands at -13.9785%, the recent corporate action creates structural volatility that can attract sudden speculative inflows. This provides a deep-value reversal setup for agile traders willing to risk near-term noise. BEAR: CHSN is experiencing severe same-session deterioration, down -27.14% on the day with a drawdown of -13.9785% from its observed high of $4.65, sitting at $4.00. The tape shows clear fading momentum with zero positive observed intervals across 2 snapshots and a rank worsening from 9 to 10 along with a negative score change of -1.5553. Volume is entirely unsupportive of a dip-buy at just 0.22x normal relative volume and a dismal rel_volume_rate_per_30m of 0.0154. Furthermore, the fundamental catalyst backdrop features a recent 100 for 1 share consolidation announced on December 1, 2026, creating high structural volatility that compounds the immediate liquidity drain.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "JAGX",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 5.75,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.60 = bull 0.25 - bear 0.85 (buy at >= +0.20). BULL: JAGX is experiencing a powerful momentum surge today, trading at $8.01 with a massive 52.57% day gain despite an ongoing Nasdaq delisting notice reported on November 27, 2026. The catalyst report contains no fundamental news explaining today's explosive upward price action, leaving the move purely driven by aggressive tape dynamics and momentum buyers. With relative volume at 0.39x and only a single observation snapshot available showing zero drawdown from the observed high of $8.01, this tape-only setup lacks multi-period persistence confirmation. Confidence remains constrained due to the lack of confirming volume and sparse observation history. BEAR: Buying JAGX today at $8.01 carries severe underlying vulnerabilities, compounded by a lack of fresh same-session catalysts and active structural headwinds. The most recent fundamental news is a chilling delisting notification from Nasdaq on November 27, 2026 (7 calendar days before the session), with subsequent generic gainers mentions on November 30 offering no fundamental justification for today's +52.57% surge. Furthermore, the volume is completely non-confirming, printing a relative volume of just 0.39x normal alongside a -14.08% distance from its 20-day MA. Entering this position means chasing an isolated price spike with fading participation while an unresolved delisting threat looms over the equity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "LAES",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.6,
+      "reasoning": "net -0.05 = bull 0.65 - bear 0.70 (buy at >= +0.20). BULL: LAES shows constructive momentum backed by fresh catalyst news on 2026-12-04 regarding an update to its LOI to acquire QuintessenceLabs, alongside strong recent post-quantum evaluation kit announcements on 2026-12-03. The tape confirms persistence through 3 consecutive scans over 60 minutes, yielding a positive return since first seen of 6.1508 percent and zero drawdown from its observed high of 3.4499. Although relative volume is currently 0.78x normal, the massive distance from the 20-day MA at plus 131.14 percent highlights intense near-term trend engagement. We capitalize on this ongoing continuation setup with defined risk. BEAR: Buying LAES today at $3.45 carries significant risk due to extreme technical overextension and fading volume participation, with the stock sitting +131.14% above its 20-day moving average while relative volume prints a weak 0.78x normal and its relative volume rate of change drops by -0.0322. Furthermore, same-session momentum shows measurable deterioration including a negative rank improvement (-1), a score change of -1.7231, and price acceleration slowing down by -1.9502 percentage points. Although fresh same-session catalysts exist regarding SEALSQ's update on its LOI to acquire QuintessenceLabs and supply evaluation kits on 2026-12-04, the sub-par volume and declining internal rank metrics indicate that market participation is failing to confirm the current price level.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BBW",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 3.58,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net +0.00 = bull 0.70 - bear 0.70 (buy at >= +0.20). BULL: Build-A-Bear is posting a strong session on 2026-12-04 with earnings reported on the same date, backed by headlines such as Build-A-Bear: 3 Key Takeaways for Long-Term Investors and a Q3 earnings call transcript. The technical tape confirms significant buying interest with a day change of +8.25%, relative volume at 1.31x normal, and 3 consecutive scan observations showing 0.0% drawdown from its observed high of $19.28. With accelerating price momentum and positive continuation following its earnings release, the stock displays solid persistence for near-term gains. BEAR: Buying BBW today means entering directly into an active earnings window, as Q3 2026 earnings are scheduled for the exact same US trading-session date (2026-12-04), transforming the trade into a binary coin flip rather than a clean technical continuation. Furthermore, the stock is trading 31.11% below its 20-day moving average despite an 8.25% day gain, indicating that today's momentum is merely a sharp counter-trend bounce reacting to the Q3 earnings call transcript and summary released on 2026-12-03. With relative volume running at an unconfirmed 0.38 per 30-minute rate and a rank of 13 showing zero improvement across recent observations, chasing this immediate reaction leaves a buyer vulnerable to a swift reversal once the earnings event fully digests.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "PTRN",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 3.75,
+      "stop_loss_pct": 2.25,
+      "reasoning": "net +0.00 = bull 0.50 - bear 0.50 (buy at >= +0.20). BULL: Pattern Group (PTRN) is seeing robust volume expansion at 2.16x normal despite a session pullback of 5.21% to $22.09, while maintaining a healthy +9.87% buffer above its 20-day MA. ChartMill highlighted a strong growth and high-quality technical setup just 3 calendar days before the session on 2026-12-01, providing fundamental backing for a technical rebound from the observed drawdown. Furthermore, consecutive scans show ranking improvement from 15 to 14 along with positive score changes, reflecting building underlying market attention. Entering here offers a high-beta bounce play anchored by active volume and recent technical endorsement. BEAR: PTRN is actively declining on the session with a -5.21% day change and a drawdown of -2.2778% from its observed high over its first 30 minutes of tracked history. The volume participation is fading with a rel_volume_rate_per_30m of 0.4017, confirming that buying interest is not supporting the current price level despite being 9.87% above its 20-day moving average. Furthermore, the available news includes a SeekingAlpha article from 5 calendar days ago warning of margin pressures in an undifferentiated retail business, leaving the stock vulnerable to a continuation of its intraday drop.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "S",
+      "signal": "buy",
+      "confidence": 0.675,
+      "take_profit_pct": 6.38,
+      "stop_loss_pct": 2.62,
+      "reasoning": "net +0.35 = bull 0.85 - bear 0.50 (buy at >= +0.20). BULL: SentinelOne (S) is showing exceptional relative strength on 2026-12-04, surging +14.80% to $30.52 with relative volume at 1.42x normal and sitting 28.83% above its 20-day moving average. Catalyst reporting from the same session explicitly highlights that 'SentinelOne jumps' and 'SentinelOne Stock Eyes Feb 2024 High After Q3 Beat \u2014 CEO Says Firm On Track For Record Net New ARR In FY27.' Furthermore, intraday momentum confirms buying pressure with price building an additional +0.5602% gain since first seen at 10:17 ET with 0.0% drawdown from its observed high of $30.515. This robust fundamental fundamental catalyst combined with aggressive volume and breakout momentum makes S a strong buy setup. BEAR: Buying S today at $30.52 means chasing a massive 14.80% single-day surge that leaves the stock stretched 28.83% above its 20-day moving average. The primary catalyst headline 'SentinelOne Stock Eyes Feb 2024 High After Q3 Beat \u2014 CEO Says Firm On Track For Record Net New ARR In FY27' is a same-session release published on 2026-12-04, meaning the bullish thesis is already public and fully baked into the current price. While the same-session momentum shows no immediate drawdown yet at 0.0%, entering at such an extreme extension above the moving average offers poor risk-reward over a short holding window.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ],
+  "execution_report": [
+    {
+      "symbol": "GOVX",
+      "action": "skipped",
+      "reason": "stop-loss ceiling exceeded, skipped: trader set 5.6% > 5% max (wide stop = honest volatility read; not clamping)"
+    },
+    {
+      "symbol": "RETO",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "CHPT",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "EZGO",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "ALVO",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "QXL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "ARQQ",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "DOCU",
+      "action": "skipped",
+      "reason": "bid/ask spread too wide: 8.17% (bid $84.73, ask $91.95); 1% max"
+    },
+    {
+      "symbol": "SVAQ",
+      "action": "submitted",
+      "order": {
+        "symbol": "SVAQ",
+        "qty": 18,
+        "est_cost": 186.48,
+        "entry_ref": 10.36,
+        "take_profit": 10.73,
+        "remaining_take_profit_pct": 3.57,
+        "stop_loss": 10.19,
+        "confidence": 0.6,
+        "client_order_id": "ta-20261204-112159-SVAQ",
+        "analysis_price": 10.345,
+        "live_price_change_pct": 0.14
+      },
+      "broker": {
+        "id": "e52c0b10-3422-438e-96dd-448674fcda4b",
+        "client_order_id": "ta-20261204-112159-SVAQ",
+        "symbol": "SVAQ",
+        "qty": "18",
+        "side": "buy",
+        "status": "pending_new",
+        "take_profit": 10.73,
+        "stop_loss": 10.19,
+        "legs": [
+          "a618643a-eccd-4a1f-b005-d2577098d94c",
+          "13bd6439-ea4a-467b-999f-0612d0173198"
+        ]
+      }
+    },
+    {
+      "symbol": "CHSN",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "JAGX",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "LAES",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "BBW",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "PTRN",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "S",
+      "action": "skipped",
+      "reason": "position size cap exceeded, skipped: 1 share at $30.51 > current cash-based budget ($1.98)"
+    }
+  ]
+}
