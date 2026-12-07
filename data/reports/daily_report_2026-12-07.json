@@ -1,0 +1,1198 @@
+{
+  "date": "2026-12-07",
+  "events": [
+    {
+      "at_et": "2026-12-07T07:46:18-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-07T08:52:39-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 0
+      }
+    },
+    {
+      "at_et": "2026-12-07T09:31:33-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "BBWI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBLX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SHOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPCX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TKC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TSLA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T10:24:30-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-07/shortlist_1016.json",
+        "shortlist": [
+          "EPRX",
+          "SXTC",
+          "GOVX",
+          "MOD",
+          "LAES",
+          "EZGO",
+          "CCTG",
+          "BKV",
+          "BHF",
+          "EHGO",
+          "ARQQ",
+          "FISN",
+          "SMMT",
+          "CHPT",
+          "AI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FISN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T10:55:12-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-07/shortlist_1046.json",
+        "shortlist": [
+          "EPRX",
+          "SXTC",
+          "CCTG",
+          "GOVX",
+          "MOD",
+          "EZGO",
+          "BKV",
+          "BHF",
+          "LAES",
+          "BNAI",
+          "EHGO",
+          "ARQQ",
+          "FISN",
+          "BYND",
+          "SMMT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FISN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T11:25:23-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-07/shortlist_1116.json",
+        "shortlist": [
+          "EPRX",
+          "SXTC",
+          "GOVX",
+          "CCTG",
+          "MOD",
+          "LAES",
+          "BHF",
+          "EZGO",
+          "BKV",
+          "BNAI",
+          "EHGO",
+          "ARQQ",
+          "FISN",
+          "NUAI",
+          "SMMT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "LAES",
+            "action": "submitted",
+            "order": {
+              "symbol": "LAES",
+              "qty": 45,
+              "est_cost": 167.4,
+              "entry_ref": 3.72,
+              "take_profit": 4.01,
+              "remaining_take_profit_pct": 7.8,
+              "stop_loss": 3.59,
+              "confidence": 0.675,
+              "client_order_id": "ta-20261207-112523-LAES",
+              "analysis_price": 3.6638,
+              "live_price_change_pct": 1.53
+            },
+            "broker": {
+              "id": "1881f912-5ef4-4e2d-80d7-491986f28139",
+              "client_order_id": "ta-20261207-112523-LAES",
+              "symbol": "LAES",
+              "qty": "45",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 4.01,
+              "stop_loss": 3.59,
+              "legs": [
+                "9dd522a9-dfb0-4ad6-a641-75c406830b06",
+                "56d24bea-bd60-48f2-a6bb-417bc642d53a"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FISN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 13
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T11:54:15-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-07/shortlist_1146.json",
+        "shortlist": [
+          "EPRX",
+          "SXTC",
+          "CCTG",
+          "MOD",
+          "GOVX",
+          "BKV",
+          "BHF",
+          "EZGO",
+          "BNAI",
+          "EHGO",
+          "ARQQ",
+          "FISN",
+          "PBLS",
+          "KXIN",
+          "SMX"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FISN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PBLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KXIN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMX",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 13
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T12:29:35-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-07/shortlist_1216.json",
+        "shortlist": [
+          "EPRX",
+          "SXTC",
+          "MOD",
+          "BKV",
+          "GOVX",
+          "CCTG",
+          "BHF",
+          "EZGO",
+          "BNAI",
+          "EHGO",
+          "KXIN",
+          "ARQQ",
+          "PBLS",
+          "CSIQ",
+          "SMMT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KXIN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PBLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSIQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T12:52:52-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-07/shortlist_1246.json",
+        "shortlist": [
+          "EPRX",
+          "SXTC",
+          "MOD",
+          "BKV",
+          "CCTG",
+          "GOVX",
+          "BHF",
+          "EZGO",
+          "BNAI",
+          "EHGO",
+          "KXIN",
+          "PBLS",
+          "ARQQ",
+          "SXTP",
+          "SMMT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KXIN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PBLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SMMT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T13:21:45-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-07/shortlist_1316.json",
+        "shortlist": [
+          "EPRX",
+          "SXTC",
+          "CCTG",
+          "MOD",
+          "BKV",
+          "GOVX",
+          "BHF",
+          "EZGO",
+          "KXIN",
+          "EHGO",
+          "PBLS",
+          "BNAI",
+          "ARQQ",
+          "STFS",
+          "CHPT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KXIN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PBLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "STFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T13:53:40-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-07/shortlist_1346.json",
+        "shortlist": [
+          "EPRX",
+          "SXTC",
+          "MOD",
+          "BKV",
+          "CCTG",
+          "GOVX",
+          "BHF",
+          "EZGO",
+          "KXIN",
+          "EHGO",
+          "PBLS",
+          "ARQQ",
+          "BNAI",
+          "CHPT",
+          "CSIQ"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KXIN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PBLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSIQ",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T14:51:39-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-07/shortlist_1446.json",
+        "shortlist": [
+          "EPRX",
+          "SXTC",
+          "BKV",
+          "CCTG",
+          "MOD",
+          "LAES",
+          "BHF",
+          "GOVX",
+          "EZGO",
+          "KXIN",
+          "PBLS",
+          "EHGO",
+          "ARQQ",
+          "BNAI",
+          "CHPT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KXIN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PBLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T15:21:33-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-07/shortlist_1516.json",
+        "shortlist": [
+          "EPRX",
+          "SXTC",
+          "BKV",
+          "CCTG",
+          "MOD",
+          "LAES",
+          "BHF",
+          "GOVX",
+          "EZGO",
+          "KXIN",
+          "PBLS",
+          "EHGO",
+          "BNAI",
+          "ARQQ",
+          "CHPT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "LAES",
+            "action": "submitted",
+            "order": {
+              "symbol": "LAES",
+              "qty": 44,
+              "est_cost": 163.68,
+              "entry_ref": 3.72,
+              "take_profit": 4.01,
+              "remaining_take_profit_pct": 7.8,
+              "stop_loss": 3.58,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261207-152133-LAES",
+              "analysis_price": 3.6674,
+              "live_price_change_pct": 1.43
+            },
+            "broker": {
+              "id": "94f040f3-740b-47a1-a81b-85b0f0a27988",
+              "client_order_id": "ta-20261207-152133-LAES",
+              "symbol": "LAES",
+              "qty": "44",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 4.01,
+              "stop_loss": 3.58,
+              "legs": [
+                "c4a48180-7eba-467b-bb9b-28045a6b7d85",
+                "6f32d0d0-972c-4bfa-8148-5ad67d326f89"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KXIN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PBLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T15:51:58-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-07/shortlist_1546.json",
+        "shortlist": [
+          "EPRX",
+          "SXTC",
+          "BKV",
+          "MOD",
+          "CCTG",
+          "BHF",
+          "GOVX",
+          "EZGO",
+          "KXIN",
+          "BNAI",
+          "PBLS",
+          "EHGO",
+          "ARQQ",
+          "CHPT",
+          "STFS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "EPRX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SXTC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KXIN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PBLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "STFS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-07T15:51:58-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 11,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}

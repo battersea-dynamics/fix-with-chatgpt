@@ -1,0 +1,137 @@
+{
+  "generated_at": "2026-12-07T08:52:39-05:00",
+  "decisions": [
+    {
+      "symbol": "BBWI",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: The pre-market data for BBWI shows a 4.81% gap down on heavy volume of 65,382 shares, which is 26.00x the baseline average, occurring amidst recent news regarding Bath & Body Works Candle Day events from early December 2026. While the candle structure reads bearish with a 0.85 conviction on a reversal pattern, the massive volume spike provides an accumulation footprint that could mark an exhaustion low following recent retail event catalysts. Buying the open here banks on a mean-reversion bounce as trapped shorts cover into the oversold gap. Nothing in the immediate news explains a fundamental shift downward, making this a potential liquidity flush. BEAR: BBWI is trading down to $17.21 with a -4.81% gap on 65,382 shares, but this move lacks any fresh fundamental catalyst as the latest relevant headlines regarding Candle Day date back to December 2 and December 3, leaving the current drop reacting to stale news. The candle agent highlights a bearish reversal pattern with a high conviction of 0.85, confirming an exhaustion structure where pre-market selling pressure is likely overextended. With thin-tape pricing driving the session and the gap failing to build further momentum before the bell, buying this dip risks stepping into an opening-auction reversal where real opening liquidity will fade the pre-market drop.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BHF",
+      "signal": "hold",
+      "confidence": 0.15,
+      "take_profit_pct": 1.84,
+      "stop_loss_pct": 1.31,
+      "reasoning": "net -0.70 = bull 0.25 - bear 0.95 (buy at >= +0.20). BULL: BHF is experiencing a massive downside gap of -16.40% driven by the termination of its $4.1 billion merger agreement with Aquarian as the buyer missed a funding deadline, as detailed in the 2026-12-07 news headlines. Despite the severe bearish bias from the candle structure read and a huge volume footprint of 268,522 shares traded (492x baseline), a contrarian long case at the open relies on an overreaction exhaustion sweep where panic sellers capitulate entirely in the first minutes. If the bid manages to absorb this massive float turnover and establish a higher low after the initial flush, an oversold bounce play targets a partial mean-reversion fill of the gap. However, the volume is fundamentally tied to a major deal cancellation, making any long thesis purely a high-risk technical bounce trade rather than a fundamental continuation. BEAR: Buying BHF at today's open after a 16.40% pre-market gap down to $36.60 is an exceptionally dangerous fading trap driven by the terminated $4.1 billion Aquarian deal announced this morning. The headlines confirming that the buyer missed its funding deadline have triggered panic selling, but with pre-market volume at 268,522 shares\u2014nearly 500 times baseline\u2014the thin-tape pricing and exhaustion structure point to an opening-auction reversal where real institutional liquidity at 9:30 AM will exploit the panic. Since the merger termination is fully realized and priced into this massive drop, any attempt to buy the open risks serving as exit liquidity before the gap stabilizes.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 4.1e+09 - no matching value in source data",
+        "bear: cited 4.1e+09 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "BYND",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 2.59,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.25 = bull 0.60 - bear 0.85 (buy at >= +0.20). BULL: Beyond Meat shows a respectable pre-market volume of 120,853 shares, which is nearly five times its baseline average, accompanied by a modest gap to $8.18 following the December 4th headline noting it crossed above its 50-day moving average. The candle agent identifies a bullish continuation pattern with a 0.7 conviction, signaling that technical momentum from moving average recovery is still intact. While no brand-new catalyst dropped today, the sustained volume profile above baseline gives buyers a reasonable footing to push for immediate continuation. We will target a quick intraday expansion while keeping risk managed against opening noise. BEAR: Beyond Meat's +2.94% pre-market gap to $8.18 is nothing more than stale momentum bleeding from the December 4th headline about crossing its 50-day moving average. With zero fresh catalysts over the weekend, this move relies entirely on a thin-tape pre-market volume of just 120,853 shares that real opening liquidity will easily overwhelm. The gap is already stalling at a modest level, confirming the exhaustion structure where the pre-market price is simply exit liquidity for anyone foolish enough to chase it. Expect a textbook gap fade as soon as the opening bell rings and institutional sellers step in.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "EPRX",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.62,
+      "stop_loss_pct": 1.58,
+      "reasoning": "net -0.60 = bull 0.35 - bear 0.95 (buy at >= +0.20). BULL: The pre-market data shows a massive volume spike of over 5 million shares traded, representing more than 3,100x the baseline average, despite a severe negative gap down to $1.99 from yesterday's close of $6.27. The news headlines from December 7, 2026, confirm that Eupraxia Pharmaceuticals met its primary endpoint in the Phase 2b RESOLVE Trial of EP-104GI and achieved statistical significance in multiple secondary endpoints. While the candle structure indicates an exhaustion bias on heavy selling pressure following the interim results release, extreme volume on such a clinical milestone often creates a washed-out capitulation event ripe for an oversold relief bounce at the open. Buying into this extreme dislocation offers a high-risk contrarian entry targeting an intraday mean reversion. BEAR: Despite the December 7 headlines announcing that Eupraxia Pharmaceuticals met its primary endpoint in the Phase 2b RESOLVE Trial of EP-104GI, EPRX is suffering a catastrophic 68.26% gap down to $1.99 from a previous close of $6.27. This inverted price action combined with a massive exhaustion candle structure and 5.09 million shares traded indicates that the clinical data is being met with severe underlying distribution or an unexpected secondary dilution event. Buying into this open represents a direct collision with an exhaustion structure where pre-market liquidators are unloading inventory onto the morning tape, guaranteeing that any opening bounce will serve purely as exit liquidity for trapped holders.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "GOVX",
+      "signal": "hold",
+      "confidence": 0.175,
+      "take_profit_pct": 4.46,
+      "stop_loss_pct": 2.1,
+      "reasoning": "net -0.65 = bull 0.30 - bear 0.95 (buy at >= +0.20). BULL: GeoVax's 49.94% gap down to $4.16 is driven directly by the December 4, 2026 headline announcing the pricing of an upsized $5.92 million underwritten public offering. While the candle structure reads as an exhaustion pattern with high bearish conviction, the pre-market volume has surged to 169,328 shares, representing 12.02x its baseline average. This heavy volume footprint indicates massive dilution absorption and potential capitulation, setting up a classic oversold dead-cat bounce or short-term relief rally as distressed sellers exhaust themselves at the open. BEAR: GOVX is experiencing a severe 49.94% gap-down to $4.16 following the Yahoo headline on 2026-12-04 regarding the pricing of an upsized $5.92 million underwritten public offering. This heavy dilution event completely undercuts the equity value, creating a classic exhaustion structure (conviction 0.9) where the pre-market volume of 169,328 shares simply represents panicked distribution. Buying this gap at the open acts as exit liquidity for trapped holders, as the sheer supply from the public offering will likely overwhelm any opening-auction demand.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 5.92e+06 - no matching value in source data",
+        "bear: cited 5.92e+06 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "MOD",
+      "signal": "hold",
+      "confidence": 0.525,
+      "take_profit_pct": 6.9,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net +0.05 = bull 0.90 - bear 0.85 (buy at >= +0.20). BULL: MOD prints a massive +48.00% gap to $211.03 backed by an extraordinary 503,922 shares in pre-market volume, representing nearly 50 times its baseline average. This heavy volume footprint directly aligns with the December 7, 2026 headline reporting that Modexus shares jumped on a reported $15 billion Samsung deal and buyout talks. The candle structure confirms a gap and continuation pattern with a bullish bias and high conviction score of 0.85, showing strong institutional accumulation that should sustain momentum right through the opening bell. BEAR: The 48% gap driven by the December 7 headline regarding a reported $15 billion Samsung buyout talks is already fully priced in by a thin pre-market tape. With volume at 503,922 shares printing up to $211.03, the stock exhibits exhaustion structure where the price has stopped building further momentum before the opening bell rings. Opening liquidity at 9:30 will likely treat this headline as exit liquidity rather than a durable catalyst, making it a prime candidate for an opening-auction reversal and subsequent gap fade.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 1.5e+10 - no matching value in source data",
+        "bear: cited 1.5e+10 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "RBLX",
+      "signal": "hold",
+      "confidence": 0.35,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.62,
+      "reasoning": "net -0.30 = bull 0.40 - bear 0.70 (buy at >= +0.20). BULL: RBLX is gapping up +5.99% to $63.32 on heavy pre-market volume of 331,323 shares (10.42x baseline average), supported by a high-conviction 0.9 continuation candle structure. This movement extends the broader rally noted in the December 2 headline highlighting RBLX's 35% monthly gain and the December 4 report of a 24% rebound from November lows. However, none of the recent news headlines explain the specific catalyst behind today's 2026-12-07 pre-market gap. Because the move relies on generic pre-market volume signature and price action rather than a specific fresh news catalyst, the professional confidence score is capped accordingly. BEAR: RBLX is running into a classic exhaustion structure after a 35% monthly gain highlighted in Yahoo's December 2nd article, paired with stale retail commentary from December 4th discussing a 24% rebound and CFO warnings regarding GTA VI headwinds. With no fresh hard catalysts in the 12/07 session to justify continuing upside, this +5.99% gap on 331k shares is an already priced-in continuation trap where early buyers serve as exit liquidity. Real opening liquidity at 9:30 will dismantle this thin-tape pre-market markup as profit-takers lock in gains from the recent month-long surge.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SHOP",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net +0.15 = bull 0.85 - bear 0.70 (buy at >= +0.20). BULL: SHOP is printing a strong continuation structure backed by 97,114 shares of pre-market volume, which is 2.85x its baseline average. This sustained accumulation follows major post-Black Friday coverage, specifically the December 6 Yahoo headlines highlighting that Shopify merchants sold $18.1 billion over Black Friday weekend and that AI agents shaped the shopping event. The candle structure shows a clear bullish bias with a 0.85 conviction score, demonstrating that buyers are aggressively supporting the +3.61% gap up at $146.78. This heavy footprint indicates genuine institutional interest following record holiday sales figures rather than a fleeting retail spike. BEAR: SHOP is running into an ordinary gap-fade failure mode driven by stale news from the December 6th headlines regarding Shopify merchants selling $18.1 billion over Black Friday weekend. This metric has been fully digested since the weekend and fails to provide a fresh, durable catalyst for today's +3.61% pre-market gap. Furthermore, with pre-market volume sitting at a modest 97,114 shares, the thin-tape pricing will likely crumble the moment institutional liquidity enters at the 9:30 open. Chasing this move at $146.78 acts as exit liquidity for early participants as the exhausted continuation pattern reverses upon first contact with real volume.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 1.81e+10 - no matching value in source data",
+        "bear: cited 1.81e+10 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "SPCX",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: SPCX prints a massive pre-market volume of over 9.4 million shares, representing 3.56x its baseline average, driven by breaking headlines on 2026-12-07 regarding Tesla and SpaceX calling off merger discussions. Despite the headline being conventionally perceived as a negative development for the merger thesis, the tape shows extraordinary resilience by holding a +0.48% gap to $132.64 rather than collapsing. The heavy, sustained turnover indicates aggressive institutional digestion of the news, setting up a potential volatility squeeze as the market absorbs the termination of negotiations. However, with the candle structure showing indecision and a neutral conviction of 0.5, the bull case remains a speculative momentum play off extreme liquidity rather than a clean directional trend. BEAR: The pre-market gap of +0.48% on 9,461,163 shares completely fails to capture the gravity of the December 7, 2026 headlines regarding Tesla and SpaceX calling off merger negotiations. Rather than pricing in a major fundamental shift, the price is effectively flat at $132.64 following yesterday's $132.01 close, exhibiting an indecision candle structure with a neutral 0.5 conviction bias. This limp reaction to a major deal cancellation demonstrates an exhaustion structure where the reaction is already finished, leaving the opening trade vulnerable to a classic gap fade as real liquidity arrives to reprice the failed mega-merger.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SXTC",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 2.3,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: SXTC opens with an impressive 36.86% gap to $4.79 backed by massive volume of 14,263,204 shares, representing 11.92x its baseline average. The candle structure shows a bullish reversal pattern with a conviction score of 0.7, confirming strong early accumulation. Note that none of the recent news headlines from December 4 explicitly detail a fundamental catalyst for this specific move, making this a pure volume and momentum-driven gap footprint. Despite the lack of a dated news story, the sheer weight of participation provides enough institutional interest to support an opening continuation play. BEAR: The pre-market gap to $4.79 is entirely unsupported by any fundamental company-specific catalyst, as the news feed contains only generic aggregate round-up lists from December 4, 2026, leaving the move completely anonymous and vulnerable to a severe gap fade. Furthermore, despite the 14.26 million shares traded showing high activity, the absence of fresh news means this volume represents exhaustion rather than accumulation, setting up an opening-auction reversal where early buyers become exit liquidity for trapped insiders or momentum chasers. When the real institutional liquidity hits the tape at 9:30, this thin-tape pricing will collapse as retail buyers absorb shares at the absolute highs of the morning.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "TKC",
+      "signal": "hold",
+      "confidence": 0.175,
+      "take_profit_pct": 1.15,
+      "stop_loss_pct": 0.86,
+      "reasoning": "net -0.65 = bull 0.20 - bear 0.85 (buy at >= +0.20). BULL: TKC is experiencing a pre-market downward gap of -4.28% to $4.03 backed by 56,064 shares of volume, which is 6.30x its baseline average. Recent news headlines include the December 4, 2026 announcement of Project-Based State Aid and the December 3, 2026 completion of the TOGG Share Transfer, but despite this fundamental activity, the candle structure is explicitly bearish with a 0.9 conviction reading indicating continuation pressure. There is no positive footprint or buying support holding this gap. Consequently, a bull case here is forced and entirely speculative against the tape. BEAR: TKC is experiencing a pre-market gap-down of -4.28% to $4.03 on 56,064 shares, which fails to match any fresh urgency given that the latest headline regarding Project-Based State Aid dates back to December 4, 2026, making it stale by the December 7 session. The candle agent highlights a bearish continuation structure with a high conviction of 0.9, pointing directly to an exhaustion structure and gap fade where pre-market price action is driven by thin liquidity rather than a new opening catalyst. Because the negative drift lacks a brand-new operational shock today, buying into the open risks catching a falling knife where the thin pre-market tape merely sets up an opening-auction reversal right back toward yesterday's close.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "TSLA",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: TSLA is down 8.63% to $375.22 on heavy pre-market volume of 5.83 million shares, which is 6.45 times the baseline average. While no Tesla-specific headline directly explains this steep gap down in the provided news, the LGES battery production cyberattack headline from 2026-12-07 highlights supply chain vulnerabilities that likely weigh on sentiment. The candle structure reads as an exhaustion breakdown with a bearish conviction of 0.9, suggesting panic selling may be reaching an extreme. For a bull willing to step in against the momentum, this heavy volume exhaustion opens the door for a sharp mean-reversion snapback as sellers exhaust themselves right at the open. BEAR: TSLA is gapping down -8.63% to $375.22 on heavy pre-market volume of 5.83 million shares, driven by news regarding the LGES battery production cyberattack. However, buying this gap-down carries severe exhaustion structure risks as the candle agent flags a bearish exhaustion breakdown with 0.9 conviction. With the headline already fully baked into the massive pre-market volume spike and thin-tape pricing, real opening liquidity at 9:30 is primed to trigger an opening-auction reversal and subsequent gap fade.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ]
+}
