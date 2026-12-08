@@ -1,0 +1,1246 @@
+{
+  "date": "2026-12-08",
+  "events": [
+    {
+      "at_et": "2026-12-08T07:46:33-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-08T08:52:03-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 0
+      }
+    },
+    {
+      "at_et": "2026-12-08T09:31:36-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ASO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DBI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OLLI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SAIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "THO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T10:21:48-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-08/shortlist_1016.json",
+        "shortlist": [
+          "IMUX",
+          "VEEA",
+          "IP",
+          "COGT",
+          "EZGO",
+          "LAES",
+          "GDDY",
+          "JLHL",
+          "DBI",
+          "SPWR",
+          "CCTG",
+          "YEXT",
+          "BNAI",
+          "ANNX",
+          "CSIQ"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GDDY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DBI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YEXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ANNX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSIQ",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T10:52:04-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-08/shortlist_1046.json",
+        "shortlist": [
+          "IMUX",
+          "VEEA",
+          "COGT",
+          "IP",
+          "EZGO",
+          "LAES",
+          "JLHL",
+          "GDDY",
+          "DBI",
+          "CCTG",
+          "SAIL",
+          "ANNX",
+          "BNAI",
+          "SPWR",
+          "YEXT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GDDY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DBI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SAIL",
+            "reason": "bid/ask spread too wide: 5.74% (bid $26.24, ask $27.79); 1% max"
+          },
+          {
+            "symbol": "ANNX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YEXT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T11:23:36-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-08/shortlist_1116.json",
+        "shortlist": [
+          "IMUX",
+          "EZGO",
+          "VEEA",
+          "IP",
+          "COGT",
+          "LAES",
+          "GDDY",
+          "SPWR",
+          "CCTG",
+          "SAIL",
+          "JLHL",
+          "DBI",
+          "ANNX",
+          "BNAI",
+          "YEXT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GDDY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SAIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DBI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ANNX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YEXT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T11:55:12-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-08/shortlist_1146.json",
+        "shortlist": [
+          "IMUX",
+          "EZGO",
+          "VEEA",
+          "IP",
+          "SPWR",
+          "COGT",
+          "LAES",
+          "CCTG",
+          "GDDY",
+          "JLHL",
+          "SAIL",
+          "YEXT",
+          "ANNX",
+          "DBI",
+          "BNAI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GDDY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SAIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YEXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ANNX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DBI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T12:49:25-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-08/shortlist_1216.json",
+        "shortlist": [
+          "IMUX",
+          "SPWR",
+          "EZGO",
+          "VEEA",
+          "IP",
+          "COGT",
+          "LAES",
+          "CCTG",
+          "JLHL",
+          "YEXT",
+          "GDDY",
+          "SAIL",
+          "ANNX",
+          "DBI",
+          "BNAI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "YEXT",
+            "action": "submitted",
+            "order": {
+              "symbol": "YEXT",
+              "qty": 21,
+              "est_cost": 198.87,
+              "entry_ref": 9.47,
+              "take_profit": 9.68,
+              "remaining_take_profit_pct": 2.22,
+              "stop_loss": 9.18,
+              "confidence": 0.625,
+              "client_order_id": "ta-20261208-124925-YEXT",
+              "analysis_price": 9.13,
+              "live_price_change_pct": 3.72
+            },
+            "broker": {
+              "id": "bf70c6a8-1de8-4514-9d7b-f5747caa3b32",
+              "client_order_id": "ta-20261208-124925-YEXT",
+              "symbol": "YEXT",
+              "qty": "21",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 9.68,
+              "stop_loss": 9.18,
+              "legs": [
+                "fae39fa9-0eae-412d-9715-8d3b6c1d4e29",
+                "3052f9ed-1dec-4c7a-b8bf-151d539af03f"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GDDY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SAIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ANNX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DBI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T13:22:18-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-08/shortlist_1316.json",
+        "shortlist": [
+          "IMUX",
+          "SPWR",
+          "EZGO",
+          "VEEA",
+          "IP",
+          "COGT",
+          "LAES",
+          "GDDY",
+          "ANNX",
+          "SAIL",
+          "CCTG",
+          "JLHL",
+          "DBI",
+          "BNAI",
+          "BKV"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GDDY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ANNX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SAIL",
+            "reason": "bid/ask spread too wide: 3.90% (bid $26.40, ask $27.45); 1% max"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DBI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T13:52:17-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-08/shortlist_1346.json",
+        "shortlist": [
+          "IMUX",
+          "EZGO",
+          "SPWR",
+          "VEEA",
+          "IP",
+          "COGT",
+          "LAES",
+          "YEXT",
+          "GDDY",
+          "SAIL",
+          "ANNX",
+          "CCTG",
+          "JLHL",
+          "DBI",
+          "BKV"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "YEXT",
+            "action": "submitted",
+            "order": {
+              "symbol": "YEXT",
+              "qty": 21,
+              "est_cost": 194.25,
+              "entry_ref": 9.25,
+              "take_profit": 9.84,
+              "remaining_take_profit_pct": 6.38,
+              "stop_loss": 8.96,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261208-135217-YEXT",
+              "analysis_price": 9.25,
+              "live_price_change_pct": 0.0
+            },
+            "broker": {
+              "id": "2ef7151d-17b4-4b58-9552-9ab60324f059",
+              "client_order_id": "ta-20261208-135217-YEXT",
+              "symbol": "YEXT",
+              "qty": "21",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 9.84,
+              "stop_loss": 8.96,
+              "legs": [
+                "5700a2f2-dbba-4adf-9ce8-aa9036383204",
+                "8b3a4642-d472-42d4-b40c-a5f50e6c514f"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GDDY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SAIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ANNX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DBI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T14:22:29-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-08/shortlist_1416.json",
+        "shortlist": [
+          "IMUX",
+          "SPWR",
+          "EZGO",
+          "VEEA",
+          "COGT",
+          "IP",
+          "LAES",
+          "GDDY",
+          "ANNX",
+          "SAIL",
+          "JLHL",
+          "CCTG",
+          "BKV",
+          "BNAI",
+          "DBI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GDDY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ANNX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SAIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DBI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T14:51:47-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-08/shortlist_1446.json",
+        "shortlist": [
+          "IMUX",
+          "EZGO",
+          "SPWR",
+          "VEEA",
+          "COGT",
+          "IP",
+          "LAES",
+          "ANNX",
+          "GDDY",
+          "SAIL",
+          "CCTG",
+          "JLHL",
+          "BKV",
+          "BNAI",
+          "DBI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ANNX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GDDY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SAIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DBI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T15:21:51-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-08/shortlist_1516.json",
+        "shortlist": [
+          "IMUX",
+          "SPWR",
+          "EZGO",
+          "IP",
+          "COGT",
+          "VEEA",
+          "ANNX",
+          "LAES",
+          "GDDY",
+          "YEXT",
+          "SAIL",
+          "CCTG",
+          "BNAI",
+          "JLHL",
+          "SENS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ANNX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GDDY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YEXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SAIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SENS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T15:57:41-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-08/shortlist_1546.json",
+        "shortlist": [
+          "IMUX",
+          "EZGO",
+          "SPWR",
+          "IP",
+          "COGT",
+          "VEEA",
+          "ANNX",
+          "LAES",
+          "SAIL",
+          "YEXT",
+          "GDDY",
+          "CCTG",
+          "DBI",
+          "JLHL",
+          "BKV"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "IP",
+            "action": "submitted",
+            "order": {
+              "symbol": "IP",
+              "qty": 6,
+              "est_cost": 184.56,
+              "entry_ref": 30.76,
+              "take_profit": 31.57,
+              "remaining_take_profit_pct": 2.63,
+              "stop_loss": 30.25,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261208-155741-IP",
+              "analysis_price": 30.81,
+              "live_price_change_pct": -0.16
+            },
+            "broker": {
+              "id": "f3043229-f8d1-4865-b1e4-9a01400e27f5",
+              "client_order_id": "ta-20261208-155741-IP",
+              "symbol": "IP",
+              "qty": "6",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 31.57,
+              "stop_loss": 30.25,
+              "legs": [
+                "43125dd8-05ea-4821-b488-175399b30aae",
+                "c133a967-2512-4287-a64e-65766de75c7c"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "IMUX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COGT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ANNX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SAIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YEXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GDDY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DBI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BKV",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-08T15:57:41-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 11,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}

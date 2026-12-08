@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-08T08:52:03-05:00",
+  "decisions": [
+    {
+      "symbol": "ASO",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: ASO is trading down 10.85% at $55.30 with extreme pre-market volume of 140,162 shares, representing 94.64x its baseline average. Looking at the news, Wall Street forecasters recently revamped expectations on December 7 ahead of Q3 earnings alongside Oppenheimer maintaining an Outperform and raising its price target to $85, meaning this heavy-volume flush directly reflects earnings or guidance repricing. Despite the candle agent reading a bearish continuation pattern with a 0.9 conviction, the sheer magnitude of volume on this gap down often precipitates an oversold exhaustion bounce right at the open. Buying here relies on a mean-reversion scalp as emotional liquidation exhausts itself against the analyst-backed $85 valuation target. BEAR: Buying ASO into this 10.85% pre-market gap-down at $55.30 is a high-risk trap, especially coming immediately on the heels of Oppenheimer's Outperform rating and $85 price target published on December 7. With pre-market volume sitting at 140,162 shares, we are looking at a thin-tape pricing phenomenon where overnight liquidity is being overwhelmed by an opening-auction reversal structure. The candle agent highlights a bearish continuation pattern with a 0.9 conviction, confirming an exhaustion structure that invalidates the prior day's analyst optimism as already priced in. When real institutional size hits the tape at 9:30, this pre-market flush risks becoming a classic gap fade where the morning lows act as exit liquidity for trapped buyers.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BKV",
+      "signal": "hold",
+      "confidence": 0.3,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net -0.40 = bull 0.45 - bear 0.85 (buy at >= +0.20). BULL: BKV is experiencing a severe pre-market recovery gap of 13.55% to $12.99 backed by massive volume of 241,009 shares, representing over 103x its baseline average. This heavy volume follows the 2026-12-08 Fintel headline regarding the 'Withdrawal of Public Offering of Common Stock', which removes immediate equity dilution fears that drove the stock to an all-time low after a 36% swoon. However, the candle agent flags an exhaustion pattern with neutral bias at 0.5 conviction, indicating caution as sellers may still defend prior resistance levels. The heavy footprint confirms genuine participation rather than a dead-tape fluke, offering a tactical bounce opportunity if the opening bid holds. BEAR: BKV is suffering a classic dead-cat bounce following its 36% swoon and all-time low on December 7, driven by a panicked short-term recovery off the Fintel headline announcing the 'Withdrawal of Public Offering of Common Stock' on December 8. The candle agent explicitly identifies an exhaustion pattern with a neutral bias and 0.5 conviction, signaling that this 13.55% gap is a technical relief reaction rather than a durable accumulation. With the recent news cycle dominated by distress\u2014including the SeekingAlpha warning that 'All Is Not What It Seems To Be'\u2014buying at the $12.99 open provides immediate exit liquidity for trapped holders before the real institutional selling resumes at 9:30.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "COGT",
+      "signal": "hold",
+      "confidence": 0.225,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net -0.55 = bull 0.30 - bear 0.85 (buy at >= +0.20). BULL: Cogent Biosciences is experiencing massive capitulation volume of over 700k shares following the December 7, 2026 Yahoo headline detailing an FDA requirement for REMS for bezuclastinib, driving the stock down 30.60% to $26.70. While the candle structure reads decidedly bearish with a gap-down continuation pattern, this extreme washout on nearly 30 times baseline volume often marks a temporary exhaustion point for panic sellers. Buying at the open relies on an oversold snapback toward the previous breakdown levels as institutional buyers step in to absorb the regulatory news, especially given recent bullish sell-side backing like Guggenheim's $60 target on December 2. However, with high structural conviction against the long side, this is strictly a mean-reversion scalp attempt. BEAR: Cogent Biosciences is suffering a severe gap-down continuation with a 30.60% drop to $26.70 on heavy volume of 701,383 shares, directly triggered by the December 7 Yahoo headline regarding the FDA requiring a REMS for bezuclastinib. Buying this gap at the open exposes you to an exhaustion structure and opening-auction reversal where the regulatory penalty is fully digested and front-run by pre-market institutional liquidations. With Guggenheim's prior $60 price target freshly invalidated by the regulatory hurdle, retail bottom-pickers will provide the exit liquidity for trapped holders before the stock drifts lower into the session.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "DBI",
+      "signal": "hold",
+      "confidence": 0.275,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.45 = bull 0.40 - bear 0.85 (buy at >= +0.20). BULL: DBI is showing a notable pre-market gap of 13.90% to $4.67 on massive relative volume of 50,615 shares, representing 13.80x its baseline average. Looking at the recent news block, there are no fresh positive catalysts explaining this jump, and the latest headlines from December 1st highlight negative sentiment, including a UBS price target reduction to $6 and warnings over earnings misses. Although the candle structure reads a bullish reversal with 0.9 conviction, trading against recent fundamental downgrades without a specific positive headline makes this move vulnerable to fading. Therefore, the bull case rests entirely on the heavy volume signature and persistent buying pressure into the open, scoring a modest confidence rating due to the lack of supportive fundamental news. BEAR: DBI's +13.90% gap on a thin 50,615 shares of pre-market volume completely disconnects from the fundamental reality established just days ago. Specifically, the December 1 headline regarding Designer Brands facing earnings misses and a UBS price target cut to $6 provides a stark warning that this gap is running directly into institutional headwinds. Furthermore, with no fresh catalyst on the tape to justify reversing this downward fundamental trend, this move exhibits classic thin-tape pricing where the opening auction at 9:30 will likely serve as exit liquidity for early chasers before a sharp gap fade.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "IMUX",
+      "signal": "hold",
+      "confidence": 0.075,
+      "take_profit_pct": 2.62,
+      "stop_loss_pct": 1.58,
+      "reasoning": "net -0.85 = bull 0.10 - bear 0.95 (buy at >= +0.20). BULL: IMUX is experiencing a catastrophic 80.91% gap down to $1.47 driven by the December 8, 2026 headline regarding topline results for the Phase 3 ENSURE trials of vidofludimus calcium in relapsing multiple sclerosis. Despite the heavy volume of 5.0 million shares representing 711 times the baseline average, the candle structure is explicitly labeled as exhaustion with a bearish bias and high conviction of 0.9. There is no structural footprint of a buying bid holding or building here, meaning any bull case relies entirely on a speculative oversold bounce following a binary clinical trial failure. Because the technical bias is firmly against continuation and the catalyst is fundamentally punishing, this is a forced case with extreme downside risk. BEAR: IMUX is experiencing an 80.91% collapse to $1.47 following today's 2026-12-08 topline results headline for the Phase 3 ENSURE-1 and ENSURE-2 trials of vidofludimus calcium in relapsing multiple sclerosis. Buying this gap down is a catastrophic trap governed by an exhaustion structure and an already-priced-in failure mode, where the massive 5 million share pre-market volume confirms that the devastating trial outcome has been aggressively liquidated before the opening bell. Trying to catch this falling knife offers no durable catalyst for a recovery, as the clinical failure is absolute and the open will merely serve as exit liquidity for trapped institutional holders.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "JLHL",
+      "signal": "hold",
+      "confidence": 0.425,
+      "take_profit_pct": 4.6,
+      "stop_loss_pct": 2.3,
+      "reasoning": "net -0.15 = bull 0.70 - bear 0.85 (buy at >= +0.20). BULL: JLHL shows an extraordinary volume signature with pre-market volume reaching 837,324 shares, representing a massive 112.49x multiple over its baseline average, driving a 13.23% gap up to $10.67. The candle agent rates the structure with a high conviction of 0.85, identifying a bullish continuation pattern that supports further upside at the open. Regarding the news, the available headlines from December 4 and December 7 only mention generic mover lists like ChartMill and Benzinga, meaning there is no specific company catalyst headline directly explaining the move. Despite the lack of a named fundamental headline, the exceptional volume footprint and strong bullish continuation structure provide a compelling technical case for buying the open. BEAR: JLHL is displaying classic gap-fade and already priced-in failure modes as it gaps up +13.23% to $10.67 on volume of 837,324 shares. The news block reveals zero fundamental company-specific catalysts, relying entirely on generic momentum articles like ChartMill's 'Top US Stock Movers' from December 7 and Benzinga's roundups. With no fresh operational updates or earnings releases to anchor this valuation, the pre-market tape is nothing more than speculative churning that real opening liquidity will reject at 9:30. Buying the open here provides immediate exit liquidity for thin-tape participants before the inevitable reversion to yesterday's $9.42 close.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "LTH",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: LTH is experiencing a massive volume spike of 106,332 shares, representing 113.72x its baseline average, driven directly by the December 8, 2026 headline regarding the pricing of its public offering of 8,500,000 shares. While the candle structure reads bearish with a continuation pattern and the gap is down 4.73% to $47.10 following the offering news, this heavy liquidity flush often marks an exhaustion point where dilution is fully priced in. Buying into this capitulation volume offers a compelling mean-reversion setup as institutional absorption stabilizes the price post-open. We are betting that the primary selling pressure is front-loaded into the pre-market print. BEAR: Buying LTH at today's open is an aggressive trap given the heavy selling pressure and dilution risk confirmed by the December 8 headline 'Life Time Announces Pricing of Public Offering of 8,500,000 Shares of Common Stock'. The pre-market volume of 106,332 shares\u2014while elevated relative to baseline\u2014feeds directly into an exhaustion structure and a bearish continuation bias (0.9 conviction) following the secondary offering and multiple sale-leaseback transactions. With the stock gapping down 4.73% to $47.10, any attempt to buy the open risks serving as immediate exit liquidity for institutional dilution before the primary trend resumes downward.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "OLLI",
+      "signal": "hold",
+      "confidence": 0.225,
+      "take_profit_pct": 1.84,
+      "stop_loss_pct": 1.05,
+      "reasoning": "net -0.55 = bull 0.40 - bear 0.95 (buy at >= +0.20). BULL: Ollie's Bargain Outlet Holdings, Inc. released its Third Quarter Fiscal 2026 Results on 2026-12-08, sparking a heavy pre-market volume of 206,186 shares which is 50.11 times the baseline average. Despite the bearish gap down of -8.06% to $85.07 following the earnings report and the candle agent's reversal bias, this massive institutional-scale volume injection indicates a potential exhaustion of sellers and sets up an attractive mean-reversion bounce opportunity at the open. Bargain retail models often experience knee-jerk overreactions to quarterly prints that provide swift intraday recovery windows for nimble buyers. BEAR: Buying OLLI at the open into an 8.06% downward gap to $85.07 carries extreme risk following the December 8 release of the Third Quarter Fiscal 2026 Results. The pre-market volume of 206,186 shares\u2014representing a 50.11x surge over baseline\u2014shows that institutional distribution is fully underway right out of the gate, directly invalidating the pre-market print as thin-tape noise. Furthermore, the candle structure exhibits a bearish reversal pattern with a conviction score of 0.9, confirming an exhaustion structure where opening liquidity is poised to drive the stock even lower. Any attempt to buy this dip acts merely as exit liquidity for trapped longs reacting to the Q3 earnings miss.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SAIL",
+      "signal": "hold",
+      "confidence": 0.55,
+      "take_profit_pct": 4.23,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net +0.10 = bull 0.80 - bear 0.70 (buy at >= +0.20). BULL: SailPoint (SAIL) is printing an impressive reversal after absorbing yesterday's 10% pullback, backed by the ChartMill headline on 2026-12-08 noting Q3 results in line with estimates and driving premarket buying. The volume signature is robust, printing 505,301 shares which represents a heavy 14.00x multiple over the 36,082 baseline average, confirming strong institutional sponsorship rather than a dead-tape fakeout. Combined with Baird maintaining an Outperform and raising its price target to $30 just a day prior, the candle agent's bullish reversal pattern and 0.7 conviction score validate immediate continuation toward recovery. BEAR: The +5.01% gap in SAIL to $24.75 is a classic already-priced-in trap built on the ChartMill headline from 2026-12-08 noting that Q3 results were merely 'in line with estimates'. An in-line print offers no genuine growth surprise, especially coming on the heels of Yahoo's 2026-12-07 report highlighting that SailPoint dropped 10% as pricey cybersecurity stocks display underlying vulnerabilities. With the opening-auction reversal failure mode triggered by a dull, uninspiring earnings report rather than a transformative beat, chasing this 14.00x volume surge at the open provides immediate exit liquidity for institutions.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "THO",
+      "signal": "hold",
+      "confidence": 0.225,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.55 = bull 0.30 - bear 0.85 (buy at >= +0.20). BULL: THO is gapping down 10.02% to $65.99 on pre-market volume of 17,380 shares following the release of the Fiscal Q1 Earnings Snapshot and fiscal 2027 first quarter results on December 8, compounded by recent plant closures and layoffs. While the candle structure exhibits a bearish continuation bias with 0.9 conviction, the heavy volume relative to its baseline provides a liquidation flush that often precedes an oversold bounce. Buying at the open relies on capturing an intraday mean-reversion trade after the initial earnings panic is fully absorbed by the market. BEAR: THO is plunging 10.02% pre-market to $65.99 on the back of fresh Fiscal Q1 earnings released this morning, December 8, 2026, compounding recent panic over plant closures and layoffs announced on December 5. With a thin pre-market volume of only 17,380 shares, the gap down is susceptible to thin-tape pricing where the printed price collapses further upon hitting real opening liquidity. Furthermore, the candle agent assigns a bearish continuation bias with a 0.9 conviction, signalling an exhaustion structure where buyers stepping in at the open are acting as exit liquidity for trapped holders. Attempting to catch this falling knife exposes you to a total gap fade of buying support as the market fully prices in the severe operational contraction.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "TOL",
+      "signal": "hold",
+      "confidence": 0.225,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.55 = bull 0.30 - bear 0.85 (buy at >= +0.20). BULL: Toll Brothers is gapping down 7.24% to $134.17 following its Q4 earnings miss and soft fiscal 2027 guidance reported on December 7 and 8, 2026, alongside a cautious Truist note regarding valuation multiples. Despite the bearish gap-down continuation pattern and high conviction candle read, the pre-market volume has surged to 92,209 shares, representing an impressive 42.43x baseline average. This massive institutional volume footprint indicates potential capitulation or a flush-out event, offering an oversold bounce opportunity if the initial open establishes a buying floor. However, with strong bearish momentum and negative headlines dominating, confidence in a sustainable reversal from the open is limited. BEAR: TOL is exhibiting a severe gap-down continuation pattern with a 7.24% drop to $134.17 backed by heavy 42.43x baseline volume, directly reacting to the ChartMill headline from December 7, 2026 regarding a Q4 earnings miss and soft fiscal 2027 guidance, compounded by Truist's December 8 warning on valuation multiple pressure. Attempting to buy this gap at the open faces an exhaustion structure where the pre-market drop is already fully priced in by institutional selling, leaving no secondary catalyst to reverse the momentum. The combination of verified earnings headwinds and heavy early participation ensures that the open will likely serve as exit liquidity rather than a dip-buying opportunity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "VEEA",
+      "signal": "hold",
+      "confidence": 0.175,
+      "take_profit_pct": 2.62,
+      "stop_loss_pct": 1.58,
+      "reasoning": "net -0.65 = bull 0.30 - bear 0.95 (buy at >= +0.20). BULL: VEEA is experiencing a sharp pre-market gap-down of -20.72% to $5.70, accompanied by heavy volume of 51,459 shares representing 31.19x its baseline average. The definitive share exchange agreement with NovaGen Longevity announced on December 7, 2026, provides a fundamental catalyst that may be triggering an overreaction or a classic buy-the-news flush. While the candle structure reads bearish with an exhaustion pattern at 0.9 conviction, the sheer magnitude of volume offers a potential mean-reversion setup if bids step in at the open to absorb the selling pressure. However, the technical bias heavily favors the bear side, making this a high-risk contrarian play. BEAR: VEEA is collapsing 20.72% in pre-market trading down to $5.70 on just 51,459 shares, a thin tape that completely misrepresents institutional liquidity and invites an opening-auction reversal. The headline on December 7 regarding the definitive share exchange agreement with NovaGen Longevity has failed to provide any upside traction, leaving the stock vulnerable to an exhaustion structure explicitly flagged by the candle agent with a 0.9 conviction bias. Buying this gap down exposes the trader to a dead-cat trap where the morning open simply serves as exit liquidity before continuation of the sell-off.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ]
+}
