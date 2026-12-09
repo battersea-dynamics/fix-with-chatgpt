@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-09T08:51:53-05:00",
+  "decisions": [
+    {
+      "symbol": "ASPN",
+      "signal": "hold",
+      "confidence": 0.175,
+      "take_profit_pct": 1.72,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.65 = bull 0.20 - bear 0.85 (buy at >= +0.20). BULL: The 13.22x pre-market volume surge on ASPN directly reflects the public stock offering announced on December 8, 2026, creating heavy selling pressure and a gap down to $4.32. While the candle structure reads bearish with high conviction on continuation, the sheer volume spike indicates massive dilution absorption by market participants. A contrarian long case relies on the exhaustion of offering-related panic selling right at the open as buyers step in to soak up secondary shares. However, this is a forced narrative fighting a strong bearish continuation bias and headline catalyst, resulting in a very low confidence setup. BEAR: Buying ASPN at the open means stepping in front of a heavy dilution wave confirmed by the Dec. 8, 2026 headlines regarding the proposed and launched public stock offering. With the stock already down 12.73% to $4.32 on 13.22x baseline pre-market volume, this gap reflects ongoing institutional repricing and supply pressure rather than a temporary washout. The candle agent flags a bearish continuation structure with high conviction (0.85), meaning the pre-market drift is likely to extend rather than reverse once real opening liquidity hits.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ATEN",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: ATEN is experiencing a sharp downside gap of 9.50% down to $36.40 accompanied by heavy pre-market volume of 80,229 shares, which is 14.34x its baseline average. None of the recent news headlines, including B. Riley Securities initiating coverage with a $45 price target on December 7, explain this sudden sell-off, pointing to potential overreaction or forced liquidation. Despite the candle agent reading an exhaustion pattern with a bearish bias at 0.85 conviction, the extreme volume spike relative to normal activity creates a classic washout dynamic where buyers can step in for a mean-reversion bounce. This is a pure volatility play betting that the gap down is an overextended flush rather than the start of a fundamental breakdown. BEAR: ATEN is gapping down 9.50% to $36.40 on 80,229 shares of pre-market volume, completely reversing the bullish sentiment from B. Riley Securities' December 7 initiation and SeekingAlpha's Q3 results piece. The candle structure reads as an exhaustion pattern with a 0.85 conviction, pointing directly to an opening-auction reversal where pre-market thinning gives way to heavy selling at the 9:30 open. Because the selling pressure follows immediately after recent analyst coverage at a $45 target, the gap down exposes the fragility of previous retail accumulation and suggests institutional distribution.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "AVAV",
+      "signal": "hold",
+      "confidence": 0.585,
+      "take_profit_pct": 5.31,
+      "stop_loss_pct": 2.19,
+      "reasoning": "net +0.17 = bull 0.92 - bear 0.75 (buy at >= +0.20). BULL: AeroVironment displays an exceptionally strong and substantiated gap, surging +14.44% to $119.75 on massive volume of 125,112 shares, representing 19.33 times its baseline average. This heavy pre-market footprint is directly backed by December 9, 2026 catalysts including Q2 2027 earnings, a raised FY27 outlook, a robust $2 billion backlog, a $12.93 million laser weapon contract, and institutional accumulation by Cathie Wood's ARK Invest. The candle structure confirms a high-conviction 0.85 gap and continuation pattern, showing the bid is holding firmly into the open. Therefore, buying at the open provides high upside potential supported by fundamental strength and sustained institutional participation. BEAR: AVAV is jumping 14.44% to $119.75 on heavy pre-market volume of 125,112 shares, driven by a cluster of fresh December 9 catalysts including a Q2 2027 earnings beat, a raised FY27 outlook, a $2B backlog, a $12.93M laser contract, and an ARK Invest stake addition. However, this classic 'already priced in' and 'thin-tape pricing' trap means the opening auction will act as immediate exit liquidity for pre-market buyers once institutional volume hits the tape at 9:30. With the candle agent already flashing an exhaustion-prone 0.85 conviction reading on a gap-and-continuation pattern, retail traders buying this headline-heavy open are absorbing the entirety of the news-driven spike.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 1.293e+07 - no matching value in source data",
+        "bull: cited 2e+09 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "CHWY",
+      "signal": "hold",
+      "confidence": 0.525,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net +0.05 = bull 0.90 - bear 0.85 (buy at >= +0.20). BULL: CHWY is displaying an exceptionally powerful catalyst footprint backed by the Fiscal Q3 Earnings Snapshot and Financial Results headlines released on 2026-12-09. The pre-market volume has exploded to 1,223,006 shares, representing a massive 245.77x surge over its baseline average, driving a robust +17.83% gap up to $24.24 from yesterday's $20.57 close. Furthermore, the candle agent assigns a high-conviction 0.9 bullish reversal bias, confirming that buyers are heavily absorbing supply and supporting continuation into the open. BEAR: The +17.83% gap in CHWY from $20.57 to $24.24 on the Fiscal Q3 Earnings Snapshot of December 9, 2026, represents a classic 'already priced in' exhaustion structure where the opening bell will serve as exit liquidity. Despite heavy pre-market volume of 1,223,006 shares, headlines like 'Chewy Stock Could Look Fully Valued As Earnings Carry The Story' warn that the earnings beat is fully captured by the pre-market print. With the candle agent signaling a high conviction reversal bias right at these highs, real opening liquidity at 9:30 will likely overrule the thin tape and trigger an opening-auction reversal and subsequent gap fade.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "DNTH",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 6.9,
+      "stop_loss_pct": 2.59,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: DNTH is displaying a premier catalyst-driven footprint, gapping +18.39% to $96.00 on massive volume of 205,249 shares, which represents a blistering 17.20x multiple over its baseline average. This heavy, sustained accumulation directly follows the December 8, 2026 announcement to host a conference call discussing Phase 2 MoMeNtum trial results for claseprubart in MMN, providing a definitive fundamental catalyst for the move. The candle agent confirms this strength with a bullish reversal structure and a solid 0.7 conviction score, indicating that buyers are aggressively defending the higher prints into the open. With institutional volume backing the clinical update, this gap is structurally sound and primed for continuation. BEAR: The 18.39% pre-market gap on 205,249 shares relies entirely on a conference call announcement regarding the Phase 2 MoMeNtum Trial of Claseprubart dated December 8, 2026, which leaves buyers vulnerable to a classic gap fade as the actual trial data presentation has already been scheduled and digested by the tape. With the candle structure sitting at a reversal bias with a modest 0.7 conviction, the thin pre-market liquidity at $96.00 will face heavy opening-auction reversal pressure from institutional participants treating this pre-announcement strength as prime exit liquidity. Buying at the open risks catching the exact high of the session as retail chases a headline that has stopped building momentum.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MAMA",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: Mama's Creations, Inc. (MAMA) is experiencing a sharp pre-market gap-down of -18.94% to $9.63 following its Q3 2027 earnings release on December 8-9, 2026, which reported a Q3 loss and missed revenue estimates despite a 14% revenue increase. Pre-market volume has spiked to 17,854 shares, representing 8.79x its baseline average, indicating high institutional and retail reaction to the margin pressures and earnings miss. While the candle structure reads bearish with a gap-down reversal bias, the heavy volume provides a liquid washout setup that often invites mean-reversion buyers at the open. A long entry at the open captures potential exhaustion selling if the initial flush finds a durable bid near the $9.50 psychological support level. BEAR: MAMA is experiencing a severe 18.94% gap-down to $9.63 driven by the Yahoo report on December 8, 2026, stating that the company reported a Q3 loss and lagged revenue estimates. Although revenue was up 14% according to the December 8 earnings call highlights, the margin compression and missed estimates have triggered an exhaustion structure, flagged by the candle agent as a bearish gap-down reversal with 0.9 conviction. With pre-market volume sitting at a thin 17,854 shares, buying this gap blindly risks walking straight into a continuation of the post-earnings selloff once heavier institutional liquidity hits the tape at 9:30.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MBX",
+      "signal": "hold",
+      "confidence": 0.535,
+      "take_profit_pct": 7.19,
+      "stop_loss_pct": 2.59,
+      "reasoning": "net +0.07 = bull 0.92 - bear 0.85 (buy at >= +0.20). BULL: MBX Biosciences is gapping up 36.27% to $66.76 on extraordinary volume of 618,901 shares, representing a massive 922.36x multiple over its baseline average. This heavy footprint is directly backed by the December 8, 2026 Yahoo headline announcing that MBX is set to report topline 12-week results from its ongoing Phase 1 trial of MBX 4291 in adults with obesity today. The candle agent rates this reversal structure with a high 0.9 conviction and bullish bias, confirming that buyers are aggressively supporting the move ahead of the catalyst. With the pre-market bid firmly holding near the highs, this high-volume print establishes exceptional continuation potential at the open. BEAR: MBX is walking straight into an 'already priced in' trap driven by the Dec 8 headline reporting topline 12-week results from the Phase 1 trial of MBX 4291 in obesity. With the stock already having surged 110% by Dec 3 and trading well above fair value, this 36.27% pre-market gap to $66.76 represents the exact moment the market finishes reacting to the binary catalyst. Real opening liquidity at 9:30 will use this thin-tape pre-market volume of 618,901 shares as exit liquidity, setting up an immediate gap fade as profit-takers swamp the open.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MOD",
+      "signal": "buy",
+      "confidence": 0.625,
+      "take_profit_pct": 7.8,
+      "stop_loss_pct": 2.93,
+      "reasoning": "net +0.25 = bull 0.95 - bear 0.70 (buy at >= +0.20). BULL: The 23.86 percent gap on MOD is heavily validated by the December 9, 2026 headline regarding Samsung Electronics acquiring Modexus Solutions for 14.5 billion dollars in an AI data centre push. Pre-market volume is exceptional at over 3.2 million shares, representing a massive 51.38x multiple over the baseline average and confirming heavy institutional participation. The candle agent reads a gap and continuation pattern with a high 0.9 conviction, demonstrating that the price is holding its gains rather than fading. This combination of a definitive multi-billion-dollar buyout catalyst and overwhelming sustained volume creates a high-probability continuation setup at the open. BEAR: Buying MOD at the open into the 23.86% gap fueled by the December 9 headlines of Samsung's $14.5 billion buyout is a classic already priced in trap where retail liquidity becomes the exit for early pre-market participants. With pre-market volume at 3,227,076 shares already exhausting the initial catalyst velocity, the opening auction will likely face immediate selling pressure as arbitrageurs lock in the spread near the $253.38 print. This sets up an exhaustion structure where the opening bell marks the high of the day rather than a continuation point.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 1.45e+10 - no matching value in source data",
+        "bear: cited 1.45e+10 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "NAVN",
+      "signal": "hold",
+      "confidence": 0.535,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net +0.07 = bull 0.92 - bear 0.85 (buy at >= +0.20). BULL: NAVN prints an exceptionally strong bull case backed by a massive 19.97x baseline volume surge to 127,316 shares alongside a 13.41% pre-market gap to $32.61. This heavy footprint is fully substantiated by the 2026-12-08 and 2026-12-09 headlines confirming a blowout Q3 earnings beat, surging revenue up 40%, its first GAAP operating profit, and a rating upgrade from SeekingAlpha. The candle agent reads a high-conviction 0.85 bullish reversal structure, confirming that institutional accumulation is driving the tape and ready to support continuation at the open. BEAR: Navan is opening up 13.41% to $32.61 following a flurry of Q3 earnings headlines on December 8th and 9th, including a SeekingAlpha rating upgrade and reports of a 40% revenue surge and first GAAP profit. However, this exact catalyst cluster is already fully priced in by the pre-market tape, creating an already-priced-in failure mode where the opening print serves as direct exit liquidity for institutional holders. While volume is elevated at 127,316 shares, the aggressive reaction to a backward-looking earnings report leaves no new marginal buyer for the regular session. Expect an opening-auction reversal as real institutional liquidity enters at 9:30 and treats this headline-driven gap as an immediate fade opportunity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ORA",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: Ormat Technologies is gapping down 6.72% to $84.52 on massive pre-market volume of 73,659 shares, which is 41.12x its baseline average, directly driven by the news on 2026-12-09 regarding the 'Ormat Announces Pricing of Upsized Public Offering of Common Stock' following the previous day's $500M share offering launch. Despite the bearish candle structure conviction of 0.9 and the heavy dilution news, this extreme volume spike indicates massive institutional clearing of the offering overhang. If buyers can absorb this secondary offering supply at the open, a sharp relief bounce is possible as the primary dilution event concludes. BEAR: Buying ORA at the open into a -6.72% gap down is a severe trap, driven by the dilution overhang from the December 9 headline Ormat Announces Pricing of Upsized Public Offering of Common Stock. While the 73,659 shares traded represent 41.12x the baseline volume, this intense pre-market selling combined with the candle agent's bearish reversal pattern at 0.9 conviction indicates an ongoing distribution phase rather than a capitulation bottom. Opening liquidity at 9:30 will likely treat this priced-in dilution as a continuation signal, confirming the exhaustion structure where pre-market prices at $84.52 serve as exit liquidity for trapped holders.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "PLAB",
+      "signal": "hold",
+      "confidence": 0.225,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.55 = bull 0.30 - bear 0.85 (buy at >= +0.20). BULL: PLAB is experiencing a severe pre-market gap-down of -15.74% on massive volume of 208,120 shares, representing over 50 times its baseline average, though there is no recent news headline explaining this specific move. The candle agent reads an exhaustion pattern with a bearish conviction of 0.9, suggesting that panic selling may have reached a temporary zenith before the open. A contrarian bull case relies on this extreme volume flush acting as a capitulation event that clears weak holders, offering a mean-reversion bounce opportunity. However, because no specific fundamental catalyst is present in the news block and the structure is explicitly flagged as bearish exhaustion, this is a speculative counter-trend setup. BEAR: PLAB is gapping down 15.74% to $21.32 on 208,120 shares of pre-market volume without a single fresh headline to justify the flush, as the only recent news is a stale Netlist conference participation notice from December 3rd. This total absence of fundamental news supporting the drop points directly to a thin-tape pricing failure mode, where a tiny pre-market order book is exaggerating the move before real institutional liquidity hits the tape at 9:30. Furthermore, the candle agent explicitly flags an exhaustion structure with a 0.9 conviction on bearish bias, warning that the downside momentum is already spent rather than structural. Buying this gap at the open means stepping in front of an auction reversal where the pre-market low acts as an immediate exit liquidity trap once real volume absorbs the imbalance.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SPWR",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: SPWR is gapping up 12.69% to $5.95 on 49,675 shares, which is 7.54x its baseline average volume. The candle agent reads a bullish continuation structure with a high conviction of 0.9, showing strong pre-market acceptance. Reviewing the news block, there is no specific corporate headline for SPWR in the past week to explain this move, though broader sector sentiment follows the December 3rd energy and infrastructure permitting bill. Despite the lack of a direct stock-specific catalyst, the volume footprint is clearly sustained and significantly elevated relative to its baseline, offering immediate momentum for an opening long trade. BEAR: SPWR is setting up a classic thin-tape gap fade at today's open, driven by a minor pre-market volume of just 49,675 shares that completely lacks institutional weight. Furthermore, a review of the news block reveals zero fresh catalysts for today, with the most recent relevant headline being President Trump signing an energy bill back on December 3rd\u2014meaning this 12.69% gap to $5.95 is riding on stale momentum and will likely serve as exit liquidity when real opening volume hits at 9:30.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ]
+}

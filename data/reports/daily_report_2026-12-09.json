@@ -1,0 +1,1371 @@
+{
+  "date": "2026-12-09",
+  "events": [
+    {
+      "at_et": "2026-12-09T07:46:33-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-09T08:51:53-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 1
+      }
+    },
+    {
+      "at_et": "2026-12-09T09:31:21-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATEN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHWY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MBX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "NAVN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T10:23:09-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1016.json",
+        "shortlist": [
+          "MBX",
+          "NUS",
+          "MOD",
+          "MAMA",
+          "CHWY",
+          "AVAV",
+          "ARXS",
+          "BNAI",
+          "IP",
+          "FFTT",
+          "EZGO",
+          "PLAB",
+          "ASPN",
+          "ORA",
+          "NAVN"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "NAVN",
+            "action": "submitted",
+            "order": {
+              "symbol": "NAVN",
+              "qty": 5,
+              "est_cost": 174.05,
+              "entry_ref": 34.81,
+              "take_profit": 37.86,
+              "remaining_take_profit_pct": 8.76,
+              "stop_loss": 33.36,
+              "confidence": 0.65,
+              "client_order_id": "ta-20261209-102308-NAVN",
+              "analysis_price": 34.615,
+              "live_price_change_pct": 0.56
+            },
+            "broker": {
+              "id": "b9f64f96-dba9-4c30-8ab3-d29f2973ce39",
+              "client_order_id": "ta-20261209-102308-NAVN",
+              "symbol": "NAVN",
+              "qty": "5",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 37.86,
+              "stop_loss": 33.36,
+              "legs": [
+                "bb7ee956-bf00-4b82-b3a8-f3bce2347ff7",
+                "999aa525-356f-461f-b8f2-d2f4d4408150"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "MBX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHWY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T10:53:11-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1046.json",
+        "shortlist": [
+          "NUS",
+          "MBX",
+          "MOD",
+          "MAMA",
+          "BNAI",
+          "AVAV",
+          "CHWY",
+          "ARXS",
+          "IP",
+          "PLAB",
+          "EZGO",
+          "ORA",
+          "FFTT",
+          "ASPN",
+          "CCTG"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "NUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MBX",
+            "reason": "bid/ask spread too wide: 17.53% (bid $68.11, ask $81.20); 1% max"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHWY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T11:23:17-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1117",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1117.json",
+        "shortlist": [
+          "NUS",
+          "MBX",
+          "MAMA",
+          "MOD",
+          "AVAV",
+          "CHWY",
+          "ARXS",
+          "IP",
+          "BNAI",
+          "EZGO",
+          "PLAB",
+          "ORA",
+          "ASPN",
+          "FFTT",
+          "AEHL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "NUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MBX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "bid/ask spread too wide: 6.12% (bid $129.81, ask $138.00); 1% max"
+          },
+          {
+            "symbol": "CHWY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AEHL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T11:52:14-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1146.json",
+        "shortlist": [
+          "NUS",
+          "MBX",
+          "MAMA",
+          "MOD",
+          "AVAV",
+          "CHWY",
+          "BNAI",
+          "PLAB",
+          "IP",
+          "ARXS",
+          "ASPN",
+          "ORA",
+          "EZGO",
+          "FFTT",
+          "JLHL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "NUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MBX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHWY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T12:21:36-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1216.json",
+        "shortlist": [
+          "NUS",
+          "MBX",
+          "MAMA",
+          "MOD",
+          "AVAV",
+          "CHWY",
+          "PLAB",
+          "IP",
+          "BNAI",
+          "ARXS",
+          "ASPN",
+          "ORA",
+          "EZGO",
+          "FFTT",
+          "CD"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "CHWY",
+            "action": "submitted",
+            "order": {
+              "symbol": "CHWY",
+              "qty": 7,
+              "est_cost": 188.37,
+              "entry_ref": 26.91,
+              "take_profit": 28.31,
+              "remaining_take_profit_pct": 5.2,
+              "stop_loss": 26.09,
+              "confidence": 0.675,
+              "client_order_id": "ta-20261209-122135-CHWY",
+              "analysis_price": 26.71,
+              "live_price_change_pct": 0.75
+            },
+            "broker": {
+              "id": "6c096793-8e6e-4c7e-9eb6-2953608a3185",
+              "client_order_id": "ta-20261209-122135-CHWY",
+              "symbol": "CHWY",
+              "qty": "7",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 28.31,
+              "stop_loss": 26.09,
+              "legs": [
+                "cff753b4-0e4d-4fff-9297-290d075cd31e",
+                "767ac7bc-69ce-48ab-9c72-55630296578b"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "NUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MBX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CD",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T12:55:35-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1246.json",
+        "shortlist": [
+          "NUS",
+          "MBX",
+          "MAMA",
+          "MOD",
+          "AVAV",
+          "PLAB",
+          "IP",
+          "BNAI",
+          "ARXS",
+          "FFTT",
+          "ASPN",
+          "ORA",
+          "EZGO",
+          "YMAT",
+          "JLHL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "NUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MBX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T13:26:54-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1316.json",
+        "shortlist": [
+          "NUS",
+          "MBX",
+          "MAMA",
+          "MOD",
+          "AVAV",
+          "PLAB",
+          "BNAI",
+          "IP",
+          "ARXS",
+          "FFTT",
+          "ASPN",
+          "ORA",
+          "EZGO",
+          "DNTH",
+          "CD"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "NUS",
+            "action": "submitted",
+            "order": {
+              "symbol": "NUS",
+              "qty": 34,
+              "est_cost": 174.08,
+              "entry_ref": 5.12,
+              "take_profit": 5.54,
+              "remaining_take_profit_pct": 8.2,
+              "stop_loss": 4.97,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261209-132653-NUS",
+              "analysis_price": 5.125,
+              "live_price_change_pct": -0.1
+            },
+            "broker": {
+              "id": "8681d86d-53b0-4712-84d7-3e7ddac43a1f",
+              "client_order_id": "ta-20261209-132653-NUS",
+              "symbol": "NUS",
+              "qty": "34",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 5.54,
+              "stop_loss": 4.97,
+              "legs": [
+                "5fd8770a-9b2c-4764-89c8-5dc5e85040ab",
+                "869e84a1-d7ab-44a5-ae6d-bf631730c7e7"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "MBX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "position size cap exceeded, skipped: 1 share at $94.53 > current cash-based budget ($4.40)"
+          },
+          {
+            "symbol": "CD",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T13:51:50-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1346.json",
+        "shortlist": [
+          "MBX",
+          "MAMA",
+          "MOD",
+          "AVAV",
+          "PLAB",
+          "IP",
+          "BNAI",
+          "ARXS",
+          "FFTT",
+          "ASPN",
+          "ORA",
+          "EZGO",
+          "DNTH",
+          "YMAT",
+          "JLHL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "MBX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "bid/ask spread too wide: 14.09% (bid $95.76, ask $110.28); 1% max"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T14:21:58-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1416.json",
+        "shortlist": [
+          "MBX",
+          "MAMA",
+          "MOD",
+          "AVAV",
+          "PLAB",
+          "IP",
+          "BNAI",
+          "ARXS",
+          "FFTT",
+          "ASPN",
+          "ORA",
+          "EZGO",
+          "NAVN",
+          "DNTH",
+          "YMAT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "MBX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NAVN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "bid/ask spread too wide: 13.39% (bid $94.71, ask $108.30); 1% max"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T14:52:49-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1446.json",
+        "shortlist": [
+          "MBX",
+          "MAMA",
+          "MOD",
+          "AVAV",
+          "PLAB",
+          "CHWY",
+          "IP",
+          "BNAI",
+          "ARXS",
+          "ORA",
+          "ASPN",
+          "EZGO",
+          "FFTT",
+          "NAVN",
+          "DNTH"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "MBX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHWY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NAVN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "bid/ask spread too wide: 21.48% (bid $88.88, ask $110.27); 1% max"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T15:21:37-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1516.json",
+        "shortlist": [
+          "MBX",
+          "MAMA",
+          "MOD",
+          "AVAV",
+          "PLAB",
+          "CHWY",
+          "IP",
+          "ARXS",
+          "ORA",
+          "EZGO",
+          "BNAI",
+          "ASPN",
+          "FFTT",
+          "NAVN",
+          "DNTH"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "MBX",
+            "reason": "bid/ask spread too wide: 15.16% (bid $68.18, ask $79.36); 1% max"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHWY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NAVN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DNTH",
+            "reason": "bid/ask spread too wide: 16.14% (bid $83.94, ask $98.68); 1% max"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T15:52:16-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-09/shortlist_1546.json",
+        "shortlist": [
+          "MBX",
+          "MAMA",
+          "MOD",
+          "AVAV",
+          "PLAB",
+          "CHWY",
+          "IP",
+          "BNAI",
+          "ARXS",
+          "ORA",
+          "EZGO",
+          "ASPN",
+          "FFTT",
+          "NAVN",
+          "YMAT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "NAVN",
+            "action": "submitted",
+            "order": {
+              "symbol": "NAVN",
+              "qty": 5,
+              "est_cost": 167.8,
+              "entry_ref": 33.56,
+              "take_profit": 36.39,
+              "remaining_take_profit_pct": 8.43,
+              "stop_loss": 32.3,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261209-155216-NAVN",
+              "analysis_price": 33.735,
+              "live_price_change_pct": -0.52
+            },
+            "broker": {
+              "id": "53aae84e-e2f4-4efa-9774-f05117d514d7",
+              "client_order_id": "ta-20261209-155216-NAVN",
+              "symbol": "NAVN",
+              "qty": "5",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 36.39,
+              "stop_loss": 32.3,
+              "legs": [
+                "51b6ce5d-43fe-46d5-8bd2-f7f9ee7a1182",
+                "bf912760-8d1b-4b55-8b11-2ab43b975b42"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "MBX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MAMA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVAV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CHWY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARXS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ASPN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-09T15:52:16-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}
