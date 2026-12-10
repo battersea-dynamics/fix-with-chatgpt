@@ -1,0 +1,1315 @@
+{
+  "date": "2026-12-10",
+  "events": [
+    {
+      "at_et": "2026-12-10T07:46:24-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-10T08:52:05-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 0
+      }
+    },
+    {
+      "at_et": "2026-12-10T09:31:39-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CIEN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "COTY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GLUE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OXM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SARO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SYM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VNDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VRNS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T10:25:26-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1016.json",
+        "shortlist": [
+          "VNDA",
+          "MEI",
+          "BIRK",
+          "YMAT",
+          "BIOA",
+          "XHG",
+          "LAES",
+          "JLHL",
+          "IP",
+          "EZGO",
+          "MATW",
+          "UEC",
+          "VEEA",
+          "BNAI",
+          "GLUE"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "VNDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MATW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UEC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GLUE",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T10:51:50-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1046.json",
+        "shortlist": [
+          "VNDA",
+          "MEI",
+          "BIRK",
+          "BIOA",
+          "YMAT",
+          "LAES",
+          "XHG",
+          "IP",
+          "JLHL",
+          "MATW",
+          "EZGO",
+          "GLUE",
+          "BYND",
+          "APUS",
+          "UEC"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "VNDA",
+            "reason": "live ask fell 3.61% from delayed scan price $5.96; 2% max downside"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MATW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GLUE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UEC",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T11:21:31-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1116.json",
+        "shortlist": [
+          "VNDA",
+          "MEI",
+          "BIRK",
+          "BIOA",
+          "IP",
+          "XHG",
+          "YMAT",
+          "LAES",
+          "CCTG",
+          "JLHL",
+          "BYND",
+          "EZGO",
+          "MATW",
+          "GLUE",
+          "DAKT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "VNDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MATW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GLUE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DAKT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T11:52:03-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1146.json",
+        "shortlist": [
+          "VNDA",
+          "MEI",
+          "BIRK",
+          "BIOA",
+          "XHG",
+          "IP",
+          "YMAT",
+          "LAES",
+          "CCTG",
+          "JLHL",
+          "DAKT",
+          "EZGO",
+          "MATW",
+          "GLUE",
+          "STFS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "VNDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DAKT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MATW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GLUE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "STFS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T12:22:19-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1216.json",
+        "shortlist": [
+          "VNDA",
+          "MEI",
+          "BIRK",
+          "XHG",
+          "BIOA",
+          "IP",
+          "YMAT",
+          "LAES",
+          "CCTG",
+          "EZGO",
+          "DAKT",
+          "JLHL",
+          "VEEA",
+          "BYND",
+          "PL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "VNDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DAKT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T12:51:38-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1246.json",
+        "shortlist": [
+          "VNDA",
+          "MEI",
+          "BIRK",
+          "XHG",
+          "BIOA",
+          "IP",
+          "YMAT",
+          "LAES",
+          "APUS",
+          "EZGO",
+          "CCTG",
+          "DAKT",
+          "JLHL",
+          "BYND",
+          "VEEA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "VNDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DAKT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JLHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T13:21:49-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1316.json",
+        "shortlist": [
+          "VNDA",
+          "MEI",
+          "BIRK",
+          "XHG",
+          "BIOA",
+          "APUS",
+          "IP",
+          "LAES",
+          "YMAT",
+          "EZGO",
+          "VKTX",
+          "DAKT",
+          "VEEA",
+          "BNAI",
+          "MATW"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "VNDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VKTX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DAKT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MATW",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T13:51:53-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1346.json",
+        "shortlist": [
+          "VNDA",
+          "MEI",
+          "BIRK",
+          "BIOA",
+          "XHG",
+          "APUS",
+          "IP",
+          "YMAT",
+          "LAES",
+          "EZGO",
+          "VEEA",
+          "VKTX",
+          "BNAI",
+          "DAKT",
+          "CCTG"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "VNDA",
+            "action": "submitted",
+            "order": {
+              "symbol": "VNDA",
+              "qty": 34,
+              "est_cost": 197.54,
+              "entry_ref": 5.81,
+              "take_profit": 6.45,
+              "remaining_take_profit_pct": 11.02,
+              "stop_loss": 5.59,
+              "confidence": 0.675,
+              "client_order_id": "ta-20261210-135152-VNDA",
+              "analysis_price": 5.7957,
+              "live_price_change_pct": 0.25
+            },
+            "broker": {
+              "id": "b9828850-5d37-46de-b637-f9727d123455",
+              "client_order_id": "ta-20261210-135152-VNDA",
+              "symbol": "VNDA",
+              "qty": "34",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 6.45,
+              "stop_loss": 5.59,
+              "legs": [
+                "1d184963-c85c-4b08-b3aa-e04a5f3df01b",
+                "f3768b1e-c214-4717-81b5-9275cbc39a65"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VKTX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DAKT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T14:21:32-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1416.json",
+        "shortlist": [
+          "MEI",
+          "BIRK",
+          "APUS",
+          "BIOA",
+          "XHG",
+          "IP",
+          "YMAT",
+          "EZGO",
+          "LAES",
+          "VKTX",
+          "VEEA",
+          "DAKT",
+          "CCTG",
+          "BNAI",
+          "MATW"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VKTX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VEEA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DAKT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCTG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MATW",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T14:51:52-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1446.json",
+        "shortlist": [
+          "FULC",
+          "MEI",
+          "BIRK",
+          "BIOA",
+          "YMAT",
+          "DAKT",
+          "VKTX",
+          "XHG",
+          "FFTT",
+          "STFS",
+          "PL",
+          "OXM",
+          "APUS",
+          "IP",
+          "UEC"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DAKT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VKTX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "STFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OXM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UEC",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T15:21:32-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1516.json",
+        "shortlist": [
+          "FULC",
+          "MEI",
+          "VNDA",
+          "BIRK",
+          "BIOA",
+          "YMAT",
+          "FFTT",
+          "DAKT",
+          "VKTX",
+          "XHG",
+          "PL",
+          "OXM",
+          "STFS",
+          "IP",
+          "GLUE"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VNDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DAKT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VKTX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OXM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "STFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GLUE",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T15:51:43-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-10/shortlist_1546.json",
+        "shortlist": [
+          "FULC",
+          "MEI",
+          "VNDA",
+          "BIRK",
+          "BIOA",
+          "YMAT",
+          "DAKT",
+          "FFTT",
+          "VKTX",
+          "PL",
+          "OXM",
+          "XHG",
+          "STFS",
+          "IP",
+          "LION"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "DAKT",
+            "action": "submitted",
+            "order": {
+              "symbol": "DAKT",
+              "qty": 13,
+              "est_cost": 192.01,
+              "entry_ref": 14.77,
+              "take_profit": 15.71,
+              "remaining_take_profit_pct": 6.36,
+              "stop_loss": 14.26,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261210-155143-DAKT",
+              "analysis_price": 14.775,
+              "live_price_change_pct": -0.03
+            },
+            "broker": {
+              "id": "12611e17-7e86-4090-83f7-175481c4be0e",
+              "client_order_id": "ta-20261210-155143-DAKT",
+              "symbol": "DAKT",
+              "qty": "13",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 15.71,
+              "stop_loss": 14.26,
+              "legs": [
+                "b58f01d2-311c-4a94-a2e4-11ce43afe42d",
+                "fc341181-065a-4642-bcfe-c4b860c89458"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VNDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YMAT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "VKTX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OXM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XHG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "STFS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LION",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-10T15:51:43-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}
