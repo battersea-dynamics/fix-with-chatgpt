@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-11T08:48:34-05:00",
+  "session_date": "2026-12-11",
+  "reads": {
+    "YSXT": {
+      "symbol": "YSXT",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.85
+    },
+    "ARTV": {
+      "symbol": "ARTV",
+      "pattern": "reversal",
+      "bias": "bullish",
+      "conviction": 0.9
+    },
+    "CORT": {
+      "symbol": "CORT",
+      "pattern": "reversal",
+      "bias": "bullish",
+      "conviction": 0.9
+    },
+    "GME": {
+      "symbol": "GME",
+      "pattern": "gap-down continuation",
+      "bias": "bearish",
+      "conviction": 0.9
+    },
+    "PL": {
+      "symbol": "PL",
+      "pattern": "reversal",
+      "bias": "bearish",
+      "conviction": 0.9
+    },
+    "SSL": {
+      "symbol": "SSL",
+      "pattern": "continuation",
+      "bias": "bearish",
+      "conviction": 0.9
+    },
+    "RH": {
+      "symbol": "RH",
+      "pattern": "gap-down continuation",
+      "bias": "bearish",
+      "conviction": 0.85
+    },
+    "HBAN": {
+      "symbol": "HBAN",
+      "pattern": "continuation",
+      "bias": "bearish",
+      "conviction": 0.9
+    },
+    "WRD": {
+      "symbol": "WRD",
+      "pattern": "reversal",
+      "bias": "bullish",
+      "conviction": 0.7
+    },
+    "TTE": {
+      "symbol": "TTE",
+      "pattern": "continuation",
+      "bias": "bearish",
+      "conviction": 0.85
+    },
+    "TRLV": {
+      "symbol": "TRLV",
+      "pattern": "reversal",
+      "bias": "bullish",
+      "conviction": 0.7
+    },
+    "RYAAY": {
+      "symbol": "RYAAY",
+      "pattern": "reversal",
+      "bias": "bullish",
+      "conviction": 0.85
+    }
+  }
+}

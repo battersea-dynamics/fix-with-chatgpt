@@ -1,0 +1,1315 @@
+{
+  "date": "2026-12-11",
+  "events": [
+    {
+      "at_et": "2026-12-11T07:46:26-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-11T08:51:45-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 0
+      }
+    },
+    {
+      "at_et": "2026-12-11T09:31:32-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ARTV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CORT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HBAN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYAAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SSL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TRLV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TTE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WRD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T10:22:13-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1016.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "ARTV",
+          "SPWR",
+          "MEI",
+          "LOVE",
+          "IP",
+          "RH",
+          "GME",
+          "BHF",
+          "APUS",
+          "FFTT",
+          "PL",
+          "EZGO",
+          "BNAI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARTV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T10:52:36-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1046.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "ARTV",
+          "MEI",
+          "LOVE",
+          "SPWR",
+          "IP",
+          "RH",
+          "GME",
+          "BHF",
+          "APUS",
+          "BIOA",
+          "EZGO",
+          "CYPH",
+          "PL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARTV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T11:22:59-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1116.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "ARTV",
+          "MEI",
+          "LOVE",
+          "RH",
+          "SPWR",
+          "IP",
+          "BHF",
+          "GME",
+          "FSCO",
+          "PL",
+          "APUS",
+          "VLRS",
+          "EZGO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "VLRS",
+            "action": "submitted",
+            "order": {
+              "symbol": "VLRS",
+              "qty": 23,
+              "est_cost": 198.72,
+              "entry_ref": 8.64,
+              "take_profit": 9.43,
+              "remaining_take_profit_pct": 9.14,
+              "stop_loss": 8.4,
+              "confidence": 0.625,
+              "client_order_id": "ta-20261211-112259-VLRS",
+              "analysis_price": 8.625,
+              "live_price_change_pct": 0.17
+            },
+            "broker": {
+              "id": "c9e96c8d-241a-4152-bb0f-62b37d70d1e3",
+              "client_order_id": "ta-20261211-112259-VLRS",
+              "symbol": "VLRS",
+              "qty": "23",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 9.43,
+              "stop_loss": 8.4,
+              "legs": [
+                "f33eff8d-88f5-4700-a994-baf63547e96d",
+                "d659f948-8af1-44ec-951d-fe4f951a0fdc"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARTV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FSCO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T11:51:59-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1146.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "ARTV",
+          "MEI",
+          "LOVE",
+          "RH",
+          "SPWR",
+          "IP",
+          "GME",
+          "BHF",
+          "FSCO",
+          "FFTT",
+          "APUS",
+          "EZGO",
+          "ALMS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARTV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FSCO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALMS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T12:21:48-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1216.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "ARTV",
+          "MEI",
+          "LOVE",
+          "RH",
+          "SPWR",
+          "IP",
+          "GME",
+          "BHF",
+          "FSCO",
+          "HBAN",
+          "EZGO",
+          "PL",
+          "APUS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "ARTV",
+            "action": "submitted",
+            "order": {
+              "symbol": "ARTV",
+              "qty": 28,
+              "est_cost": 129.36,
+              "entry_ref": 4.62,
+              "take_profit": 5.05,
+              "remaining_take_profit_pct": 9.31,
+              "stop_loss": 4.44,
+              "confidence": 0.675,
+              "client_order_id": "ta-20261211-122148-ARTV",
+              "analysis_price": 4.625,
+              "live_price_change_pct": -0.11
+            },
+            "broker": {
+              "id": "c5ab2404-895e-4235-936c-8c54e56bce7e",
+              "client_order_id": "ta-20261211-122148-ARTV",
+              "symbol": "ARTV",
+              "qty": "28",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 5.05,
+              "stop_loss": 4.44,
+              "legs": [
+                "85dcf25a-e896-4d61-b31c-20b9c2f7aaa3",
+                "922cf84e-692f-4a42-a2df-838b774b89cc"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FSCO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HBAN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T12:52:14-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1246.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "MEI",
+          "LOVE",
+          "RH",
+          "SPWR",
+          "GME",
+          "IP",
+          "BHF",
+          "FSCO",
+          "HBAN",
+          "LPLA",
+          "PL",
+          "LTM",
+          "EZGO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "bid/ask spread too wide: 13.56% (bid $6.60, ask $7.56); 1% max"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FSCO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HBAN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LPLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LTM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T13:21:26-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1316.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "MEI",
+          "LOVE",
+          "RH",
+          "SPWR",
+          "GME",
+          "IP",
+          "BHF",
+          "FSCO",
+          "HBAN",
+          "PL",
+          "FFTT",
+          "APUS",
+          "LPLA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FSCO",
+            "reason": "position size cap exceeded, skipped: 1 share at $4.68 > current cash-based budget ($4.46)"
+          },
+          {
+            "symbol": "HBAN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LPLA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T13:51:39-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1346.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "MEI",
+          "RH",
+          "LOVE",
+          "GME",
+          "SPWR",
+          "IP",
+          "BHF",
+          "FSCO",
+          "ALMS",
+          "FFTT",
+          "HBAN",
+          "APUS",
+          "PL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FSCO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALMS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HBAN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T14:21:41-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1416.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "MEI",
+          "RH",
+          "LOVE",
+          "GME",
+          "IP",
+          "BHF",
+          "ALMS",
+          "FSCO",
+          "SPWR",
+          "APUS",
+          "HBAN",
+          "FFTT",
+          "EZGO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "bid/ask spread too wide: 14.80% (bid $5.63, ask $6.53); 1% max"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALMS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FSCO",
+            "reason": "position size cap exceeded, skipped: 1 share at $4.64 > current cash-based budget ($4.46)"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HBAN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T14:51:30-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1446.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "MEI",
+          "RH",
+          "LOVE",
+          "GME",
+          "IP",
+          "HBAN",
+          "BHF",
+          "ALMS",
+          "FSCO",
+          "FFTT",
+          "PL",
+          "EZGO",
+          "APUS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HBAN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALMS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FSCO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "APUS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T15:21:20-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1516.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "MEI",
+          "RH",
+          "LOVE",
+          "GME",
+          "HBAN",
+          "BHF",
+          "IP",
+          "ALMS",
+          "FSCO",
+          "FFTT",
+          "GOOGN",
+          "PL",
+          "PFG"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HBAN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALMS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FSCO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOOGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PFG",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T15:51:36-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-11/shortlist_1546.json",
+        "shortlist": [
+          "YSXT",
+          "FULC",
+          "MEI",
+          "RH",
+          "LOVE",
+          "GME",
+          "BHF",
+          "HBAN",
+          "IP",
+          "ALMS",
+          "FSCO",
+          "PFG",
+          "FFTT",
+          "GOOGN",
+          "PL"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "YSXT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GME",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BHF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HBAN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALMS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FSCO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PFG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOOGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PL",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-11T15:51:36-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}
