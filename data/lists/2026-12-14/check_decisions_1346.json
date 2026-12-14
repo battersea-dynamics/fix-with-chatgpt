@@ -1,0 +1,240 @@
+{
+  "generated_at": "2026-12-14T13:51:22-05:00",
+  "submit": true,
+  "decisions": [
+    {
+      "symbol": "FULC",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 1.72,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: Fulcrum Therapeutics is trading at $3.87, showing immense technical extension at +478.22% above its 20-day moving average, backed by 8 consecutive scan observations holding rank 1 over 210 minutes. The catalyst report contains no positive fundamental catalyst supporting the move, featuring only news about a 1-for-30 reverse stock split announced on 2026-12-10 and 2026-12-11. Despite sub-normal volume at 0.28x and a tiny drawdown of just -0.64% from its observed high, the tape shows persistence and rank stability despite the lack of positive news. Therefore, the bull case rests entirely on continued intraday rank dominance rather than fundamental strength. BEAR: FULC presents a classic participation trap where extreme extension (+478.22% from its 20-day MA) is completely unsupported by current volume, registering a paltry 0.28x relative volume and a dismal rel_volume_rate_per_30m of 0.0331. The catalyst background\u2014consisting of a 1-for-30 reverse stock split announced 3 to 4 calendar days ago (2026-12-10 and 2026-12-11)\u2014represents structural corporate distress and share consolidation rather than organic operational demand. Furthermore, intraday momentum has completely stagnated over 210 minutes with negative returns since first seen (-0.2581%) and zero positive return intervals across the last 7 observed checks, confirming that buying here means taking stale exit liquidity from a failed split-driven squeeze.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "POLA",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.60 = bull 0.25 - bear 0.85 (buy at >= +0.20). BULL: Polar Power shows recent fundamental backing with headlines from 2026-12-08 noting the reduction of loan debt by approximately $5.2 million year-to-date and advanced joint venture talks. However, the tape shows severe strain with a 93.81% drop on the session to $0.23, and despite 8 consecutive observations and a positive 1.043% return since the previous scan, relative volume remains thin at 0.20x normal. The price sits 94.47% below its 20-day MA with a drawdown of 10.16% from its observed high of $0.2588. This represents a highly distressed asset where fundamental debt reduction provides a speculative floor, but near-term momentum remains weak and unconfirmed by volume. BEAR: Buying POLA today exposes a severe capital trap given the catastrophic 93.81% day change and a price sitting 94.47% below its 20-day moving average at $0.23. Furthermore, participation is entirely absent with relative volume at a meager 0.20x normal and a relative volume rate of only 0.0306 per 30 minutes, confirming that this is not a high-conviction accumulation phase. The positive catalysts from December 8th regarding loan debt reduction and joint-venture talks are now six calendar days old and completely digested, leaving the stock stranded with a 10.16% drawdown from its observed session high and zero fresh upside drivers.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 5.2e+06 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "PSQL",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 7.8,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net -0.05 = bull 0.65 - bear 0.70 (buy at >= +0.20). BULL: PSQL demonstrates robust tape persistence today on 2026-12-14 with a massive 32.12% day change and a relative volume of 5.15x normal. The same-session history confirms strength through 8 consecutive observations across 210 minutes, zero drawdown from its observed high of $6.355, and accelerating price momentum with a return since first seen of 9.0875%. While the catalyst report lacks an explicit headline explaining today's exact surge, recent context includes its December 7 expansion through qBraid and ChartMill noting it as a gap-up mover today. The tape-only momentum is exceptionally well-confirmed by sustained participation and strict adherence near session highs. BEAR: PSQL is trading up 32.12% on the session and is extended 60.02% above its 20-day moving average, creating a massive valuation vulnerability for any new buyer today. The fundamental backdrop includes a fresh same-session ChartMill gap-up headline on Dec. 14 alongside Benzinga's premarket mover mention, meaning the retail-chasing catalyst is already fully broadcast public information. Furthermore, the relative volume rate has dropped to 0.70x per 30 minutes, showing that participation is already fading beneath the stretched price action. Buying at $6.36 after an 8-observation continuation leaves an incoming long entirely exposed as exit liquidity for earlier participants.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "KODK",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 2.6,
+      "reasoning": "net -0.20 = bull 0.50 - bear 0.70 (buy at >= +0.20). BULL: KODK is seeing heavy participation today on 6.92x normal relative volume, holding a 9.60% day gain at $9.02 and sitting 11.48% above its 20-day MA. The momentum history shows 8 consecutive scans over 210 minutes with an observed high of $9.345, supported by fresh coverage as a gap-up mover on December 14 alongside recent headlines regarding its cyber attack-proof microfilm. Although current drawdown from the high is 3.48%, the sustained high volume and recent product headlines provide enough fuel for a continued momentum bounce. Entry at current prices targets a quick push back toward the highs. BEAR: KODK is flashing clear signs of chasing and intraday deterioration following its gap-up move driven by the Dec. 8 and Dec. 12 headlines regarding its revived microfilm. Despite a 6.92x relative volume surge and a +9.60% day change, the same-session momentum history reveals a 3.48% drawdown from its observed high of $9.345 with 8 consecutive scans showing negative price acceleration and a slowing volume pace of 0.212 rel volume rate per 30m. Buying at $9.02 means chasing an extended move (+11.48% from its 20-day MA) that is already losing steam.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "IQMX",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 8.12,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net +0.15 = bull 0.85 - bear 0.70 (buy at >= +0.20). BULL: IQMX is backed by powerful fundamental catalysts today, specifically the fresh headline from 2026-12-14 reporting that IQM Quantum Computers Oyj landed a UK ProQure lead role following an \u20ac82.53 million raise. This fundamental backing is amplified by exceptional technical participation, featuring a massive relative volume of 4.96x normal and an 18.16% day gain to $11.06. The intraday tape confirms persistent momentum with 8 consecutive scans over 210 minutes, zero drawdown from its observed high of $11.06, and positive score and price acceleration development. With strong fundamental news aligning with extreme volume and sustained momentum, the setup offers a compelling continuation opportunity. BEAR: Buying IQMX at $11.06 exposes a buyer to extreme vertical extension, sitting 41.87% above its 20-day moving average alongside heavy relative volume of 4.96x normal. The fresh same-session catalyst headline 'IQM Quantum Computers Oyj (HLSE:IQMX) Lands UK ProQure Lead Role After \u20ac82.53 Million Raise' is already fully public and driving a massive gap-up that leaves late entrants as immediate exit liquidity. Furthermore, consecutive momentum snapshots show volume participation cooling with a relative volume rate of only 0.2182 per 30 minutes, indicating that the initial buying frenzy is losing fresh fuel while sitting at its absolute observed high of the day.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 8.253e+07 - no matching value in source data",
+        "bear: cited 8.253e+07 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "PRM",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 5.31,
+      "stop_loss_pct": 2.5,
+      "reasoning": "net +0.00 = bull 0.75 - bear 0.75 (buy at >= +0.20). BULL: Perimeter Group benefits from a clear structural catalyst as it is set to replace Organon in the S&P SmallCap 600 effective prior to the opening of trading on Wednesday, December 16, backed by a fresh Dec. 14 mover mention. The stock shows massive participation with a relative volume of 5.13x normal and a robust 13.10% day change to $31.95. Furthermore, the intraday history demonstrates persistent buyer interest across 8 consecutive scans over 210 minutes, maintaining positive price acceleration of 0.0626 percentage points despite a moderate 3.55% drawdown from its observed high of $33.125. BEAR: Buying PRM today means chasing a +13.10% gap-up into clear signs of intraday deterioration, evidenced by a -3.54% drawdown from its observed high of $33.125 and a negative return of -1.81% since first seen 210 minutes ago. The primary driver\u2014its upcoming inclusion in the S&P SmallCap 600 effective December 16, announced 3 calendar days prior on December 11\u2014is already known and largely priced in, while the same-session SeekingAlpha headline warns investors need more information for 2027. Furthermore, volume participation is drying up with a meager rel_volume_rate_per_30m of 0.4612, leaving late buyers as exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "INDP",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.93,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: INDP is showing powerful tape persistence with 8 consecutive scans, a relative volume of 2.99x normal, and a strong day change of +18.08% while trading +42.04% above its 20-day moving average. The intraday metrics reflect genuine buying interest with 4 positive observed intervals out of 7, a price acceleration of +12.39 percentage points, and a rank improvement of 2 spots up to rank 7 despite a modest 8.94% drawdown from its observed high of $5.1999. Note that nothing in the catalyst report specifically explains or supports this move, with the available news limited to general health care and broader market headlines from 6 to 7 days prior rather than a direct fundamental catalyst. Therefore, this is purely a tape-driven momentum play backed by strong volume expansion and persistent upside participation over its 210-minute tracking window. BEAR: Buying INDP today carries clear chasing and exhaustion risks given that the stock is already +18.08% on the day and +42.04% away from its 20-day moving average at $4.74. The same-session momentum history confirms concrete deterioration, showing an observed high of $5.1999 with a -8.94% drawdown and a relative volume rate change of -33.32% alongside a low relative volume rate per 30m of 0.0446. Furthermore, the catalyst report contains no fresh company-specific news for the session, leaving the sharp extension unsupported by an active headline driver and vulnerable to a swift mean-reversion drop.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "PERI",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 0.98,
+      "reasoning": "net -0.05 = bull 0.65 - bear 0.70 (buy at >= +0.20). BULL: PERI displays robust intraday momentum backed by heavy participation, trading at $11.76 with an impressive 4.40x relative volume and 7 consecutive scan observations since first being seen at 10:47 ET. The price has shown persistent upside persistence with a return of 0.47% since first seen and a minimal drawdown of just -0.085% from its observed high of $11.765. Furthermore, recent corporate developments include the headline from 1 calendar day before the session regarding the expiration of the 'Go-Shop' period under the merger agreement with Affle, providing structural context to ongoing market interest. With strong volume confirmation and tight consolidation near session highs, the tape supports immediate continuation potential. BEAR: PERI faces clear momentum exhaustion following yesterday's December 13 headline announcing the expiration of the 'go-shop' period under the merger agreement with Affle. With the primary catalyst now one calendar day in the past and no fresh news to sustain buying, the intraday tape shows explicit deterioration including a negative price acceleration of -0.21 percentage points, a dropping rank from 7 to 8, and a negative score change of -0.7333 over the last 180 minutes. Furthermore, relative volume has slowed to a tepid 0.0673 rate per 30 minutes with a -0.1022 rate change, confirming that participation is rapidly fading while the price sits at $11.76.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ORKA",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 7.5,
+      "stop_loss_pct": 3.12,
+      "reasoning": "net -0.05 = bull 0.70 - bear 0.75 (buy at >= +0.20). BULL: Oruka Therapeutics, Inc. (ORKA) is surging on December 14, 2026, driven by fresh, same-session news highlighting high skin clearance rates and favorable safety data from the Week 52 EVERLAST-A Phase 2a trial of ORKA-001 in plaque psoriasis as reported on SeekingAlpha and Benzinga. The stock is up 17.26% on the day at $110.31 with a powerful relative volume of 3.25x normal and trades 9.38% above its 20-day moving average. Despite an intraday pullback to a 5.21% drawdown from its observed high of $116.37 across 8 consecutive observed scans spanning 210 minutes, the fundamental catalyst provides strong backing for buyers looking at multi-day continuation. We initiate a bull stance targeting a retest of highs given the robust clinical data release. BEAR: Buying ORKA today means chasing a gap-up move of 17.26% on fresh same-session news regarding the EVERLAST-A trial for ORKA-001 that is already fully public and being actively digested. The same-session momentum history shows clear evidence of chasing and deterioration, with the price dropping 5.21% from its observed high of $116.37 down to $110.31 over 210 minutes since first seen, alongside negative interval returns and a worsening rank of 9. Furthermore, with relative volume running at a meager 0.1382 rate per 30 minutes, participation is rapidly fading while late buyers step in as exit liquidity right after the headline release.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "IP",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 1.62,
+      "stop_loss_pct": 0.98,
+      "reasoning": "net -0.20 = bull 0.50 - bear 0.70 (buy at >= +0.20). BULL: International Paper presents a persistent tape-only continuation case supported by 8 consecutive observation scans across 210 minutes since first being seen at 10:17 ET. The stock demonstrates positive price development, achieving a 0.41% return since first seen with zero drawdown from its observed high of $30.70 alongside a positive price acceleration of 0.0479 percentage points. Catalysts from December 11-12 include the completion of the DS Smith plc spin-off and a first amendment to its term loan agreement, marking a clean slate post-separation despite recent impairment headlines. However, given the low relative volume of 0.38x and rel volume rate per 30m of 0.0336, participation is light, capping confidence at a coin-flip level. BEAR: Buying IP today means stepping directly in front of major structural news and a total lack of volume participation. The company just announced the completion of its DS Smith plc spin-off alongside a staggering $4.10B-$5B non-cash impairment charge on December 11-12, prompting public notes like Yahoo's December 11 warning that the stock 'does not look attractive' post-spinoff. Compounding this fundamental overhang is anemic participation, with relative volume running at an exhausted 0.38x normal and a tiny 0.0336 per-30m rate that fails to confirm the +1.29% day gain. With zero momentum backing this drift and a massive corporate restructuring weighing on the tape, entering here offers poor risk-reward over a short holding window.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "RH",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net -0.20 = bull 0.50 - bear 0.70 (buy at >= +0.20). BULL: RH is presenting a compelling oversold bounce opportunity today, December 14, 2026, trading down 8.35% at $59.08 amidst a heavy wave of analyst scrutiny including a Guggenheim downgrade. Despite the negative headlines, the tape demonstrates surprising resilience with 8 consecutive scans, a positive return since the previous interval of 0.442%, and an impressive relative volume of 2.57x normal. Furthermore, the price is holding near its observed high of $59.15 with a minimal drawdown of just -0.1183%, showing steady intraday accumulation and absorption of the bad news. With the stock sitting an extreme 42.84% below its 20-day moving average, any relief rally offers massive room to run for short-term swing traders. BEAR: RH is down 8.35% on the session and trading 42.84% below its 20-day moving average, experiencing heavy institutional and analyst pressure sparked by fresh same-session headlines including a Guggenheim downgrade to Neutral and falling consumer retail sector sentiment. While relative volume is elevated at 2.57x normal, the heavy selling is backed by fresh negative fundamental catalysts that directly target the stock's valuation following Q3 earnings. Attempting to catch a falling knife here means buying directly into active analyst downgrades and sector-wide weakness without any technical stabilization.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "LAES",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 6.5,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net +0.00 = bull 0.70 - bear 0.70 (buy at >= +0.20). BULL: LAES shows powerful upside momentum today, surging 16.77% to $3.94 backed by strong relative volume of 1.19x and an impressive 8 consecutive scan observations since 10:17 ET. The move is heavily supported by fresh catalysts from December 11, 2026, including headlines detailing SEALSQ Corp's Texas Instruments agreement, post-quantum security strategy discussions, and projections of up to 93% revenue growth in 2027. Despite a modest 5.07% drawdown from its observed high of $4.145, the continuous market interest and robust fundamental backing create a compelling window for near-term continuation. We target a quick profit taking at 10.0% above entry while maintaining a 5.0% stop loss to manage intraday volatility. BEAR: Buying LAES at $3.94 presents a classic chasing risk as the stock is already extended 89.50% above its 20-day moving average following a +16.77% single-day surge. The positive catalysts from December 11, including transcript discussions and projected 2027 revenue growth, are three calendar days old and already fully absorbed by the market, evidenced by a negative rank change to 12 and a score drop of -0.1603. Furthermore, same-session momentum shows a 5.06% drawdown from the observed high of $4.145, accompanied by cooling price acceleration at -0.64% points and a stagnant relative volume rate of 0.0364 per 30 minutes. Entering at this juncture means buying late into a cooling reaction without active confirmation.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MLKN",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: MillerKnoll trades at $16.91 following a sharp 9.25% pullback that places it 14.39% below its 20-day moving average, creating a steep mean-reversion opportunity ahead of its Q2 earnings report scheduled for 2026-12-16 (2 calendar days after the session). While the catalyst news report contains no direct operational surprises beyond a preview noting that the new CEO needs to rejuvenate operations, the session history demonstrates resilience with 4 consecutive scans and positive price acceleration of 0.0834 percentage points alongside a notable relative volume spike of 2.25x normal. The observed drawdown from the session high of $17.24 remains tightly contained at just 1.8852% after 210 minutes of monitoring, suggesting heavy selling pressure is meeting active absorption. Entering at current levels offers a compelling high-beta bounce setup as traders position into the imminent earnings release. BEAR: Buying MLKN today exposes the portfolio to a severe binary event window, with Q2 earnings scheduled for December 16, 2026\u2014just 2 calendar days after the session. This earnings risk is compounded by negative peer sentiment in the home furnishings and commercial space, evidenced by recent misses from Johnson Outdoor (JOUT) on December 11 and Hooker Furniture (HOFT) on December 10, alongside SeekingAlpha's warning on December 7 that MillerKnoll's new CEO urgently needs to rejuvenate operations. Furthermore, the intraday tape shows measurable deterioration: the stock is trading down -9.25% on the day at $16.91, sitting 14.39% below its 20-day moving average with a drawdown of 1.88% from its observed high of $17.24. With relative volume fading (rel_volume_rate_change at -0.0746) and a mixed setup scoring a negative change of -0.196 over 210 minutes, entering this position ahead of an imminent earnings report amidst active downside momentum is a high-risk gamble.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "USAR",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.3,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: USA Rare Earth released a major same-session catalyst on 2026-12-14 announcing its 2027 Capital Plan at approximately $650M while reaffirming its 2027 operational targets. Despite the severe 15.13% single-session drop and deep discount 22.28% below its 20-day moving average, relative volume remains elevated at 2.13x normal. Furthermore, the intraday tape shows stability with 8 consecutive scan observations over 210 minutes, a minimal drawdown of only 0.551% from its observed high, and positive interval returns backing the dip-buying opportunity. BEAR: Buying USAR today means catching a knife during a severe -15.13% intraday crash where the stock sits 22.28% below its 20-day moving average. The fresh same-session catalyst headline from Benzinga on 2026-12-14 regarding a massive ~$650M 2027 capital plan has failed to spark a recovery, compounding fears from the December 13 Yahoo report that lawmakers are directly targeting Trump's equity stakes\u2014a vehicle tied to a $1.6 billion exposure here. Furthermore, momentum shows measurable deterioration with a negative price acceleration of -0.77% points and a stagnant rank of 14 despite 2.13x relative volume. This creates a high-danger scenario of structural political overhang meeting steep technical liquidation.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bear: cited 1.6e+09 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "TMCI",
+      "signal": "hold",
+      "confidence": 0.425,
+      "take_profit_pct": 3.75,
+      "stop_loss_pct": 2.25,
+      "reasoning": "net -0.15 = bull 0.35 - bear 0.50 (buy at >= +0.20). BULL: TMCI surges +28.98% today to $5.48, sitting 26.28% above its 20-day moving average on normal relative volume of 1.00x. The company recently presented at the Noble Capital Markets Emerging Growth Virtual Equity Conference on 2026-12-09, which may be contributing to current investor attention. However, with only a single observation recorded at 13:47 and a drawdown of 0.0% from its observed high of $5.4818, the momentum lacks multi-period confirmation. Nothing in the immediate catalyst report directly explains this exact intraday surge, leaving this as an early-stage tape move. BEAR: TMCI is up 28.98% on the session and sits 26.28% above its 20-day moving average, yet relative volume is entirely unconfirmed at 1.00x normal. The only available catalyst is a virtual equity conference presentation from December 9, which is 5 calendar days old and already public knowledge rather than an active growth driver. With a relative volume rate of 1.00x failing to match the nearly 29% price expansion, the move lacks institutional participation to sustain these elevated levels. Buying here means chasing an extended price move driven by stale news and flat volume.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ],
+  "execution_report": [
+    {
+      "symbol": "FULC",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "POLA",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "PSQL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "KODK",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "IQMX",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "PRM",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "INDP",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "PERI",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "ORKA",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "IP",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "RH",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "LAES",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "MLKN",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "USAR",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "TMCI",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    }
+  ]
+}

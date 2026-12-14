@@ -1,0 +1,1287 @@
+{
+  "date": "2026-12-14",
+  "events": [
+    {
+      "at_et": "2026-12-14T07:46:25-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-14T08:51:39-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 0
+      }
+    },
+    {
+      "at_et": "2026-12-14T09:31:41-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "BA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BMY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRMD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FISN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LEGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORIC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T10:21:52-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1016.json",
+        "shortlist": [
+          "POLA",
+          "FULC",
+          "IQMX",
+          "KODK",
+          "PSQL",
+          "ORKA",
+          "IP",
+          "LAES",
+          "PRM",
+          "USAR",
+          "RH",
+          "FISN",
+          "INDP",
+          "MLKN",
+          "BMY"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "position size cap exceeded, skipped: 1 share at $115.89 > current cash-based budget ($4.44)"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "bid/ask spread too wide: 3.43% (bid $32.62, ask $33.76); 1% max"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FISN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BMY",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T10:51:38-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1046.json",
+        "shortlist": [
+          "POLA",
+          "FULC",
+          "IQMX",
+          "KODK",
+          "PSQL",
+          "ORKA",
+          "IP",
+          "LAES",
+          "INDP",
+          "PRM",
+          "RH",
+          "USAR",
+          "MICC",
+          "MLKN",
+          "PERI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "bid/ask spread too wide: 7.33% (bid $108.00, ask $116.22); 1% max"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MICC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PERI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T11:22:00-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1116.json",
+        "shortlist": [
+          "FULC",
+          "POLA",
+          "KODK",
+          "IQMX",
+          "PSQL",
+          "INDP",
+          "PRM",
+          "ORKA",
+          "LAES",
+          "IP",
+          "PERI",
+          "RH",
+          "IRD",
+          "USAR",
+          "MLKN"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PERI",
+            "reason": "position size cap exceeded, skipped: 1 share at $11.72 > current cash-based budget ($4.44)"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IRD",
+            "reason": "position size cap exceeded, skipped: 1 share at $5.95 > current cash-based budget ($4.44)"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T11:52:13-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1146.json",
+        "shortlist": [
+          "FULC",
+          "POLA",
+          "KODK",
+          "IQMX",
+          "PSQL",
+          "PRM",
+          "PERI",
+          "INDP",
+          "ORKA",
+          "IP",
+          "LAES",
+          "RH",
+          "USAR",
+          "IRD",
+          "KURA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PERI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IRD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KURA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T12:21:48-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1216.json",
+        "shortlist": [
+          "FULC",
+          "POLA",
+          "KODK",
+          "IQMX",
+          "PSQL",
+          "PRM",
+          "INDP",
+          "PERI",
+          "ORKA",
+          "IP",
+          "LAES",
+          "RH",
+          "IRD",
+          "USAR",
+          "MLKN"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "IRD",
+            "action": "submitted",
+            "order": {
+              "symbol": "IRD",
+              "qty": 34,
+              "est_cost": 197.2,
+              "entry_ref": 5.8,
+              "take_profit": 6.32,
+              "remaining_take_profit_pct": 8.97,
+              "stop_loss": 5.58,
+              "confidence": 0.625,
+              "client_order_id": "ta-20261214-122147-IRD",
+              "analysis_price": 5.81,
+              "live_price_change_pct": -0.17
+            },
+            "broker": {
+              "id": "6df821c1-1075-4c2f-899f-3cede02f25e3",
+              "client_order_id": "ta-20261214-122147-IRD",
+              "symbol": "IRD",
+              "qty": "34",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 6.32,
+              "stop_loss": 5.58,
+              "legs": [
+                "27c68c16-7a39-42f5-81bc-c83bad463a65",
+                "47ca3e17-c05b-4c96-a863-e00e6feedbed"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PERI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T12:51:50-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1246.json",
+        "shortlist": [
+          "FULC",
+          "POLA",
+          "KODK",
+          "PSQL",
+          "IQMX",
+          "PRM",
+          "INDP",
+          "PERI",
+          "ORKA",
+          "IP",
+          "LAES",
+          "RH",
+          "MLKN",
+          "USAR",
+          "KURA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PERI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KURA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T13:21:42-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1316.json",
+        "shortlist": [
+          "FULC",
+          "POLA",
+          "PSQL",
+          "KODK",
+          "IQMX",
+          "PRM",
+          "PERI",
+          "ORKA",
+          "INDP",
+          "IP",
+          "LAES",
+          "RH",
+          "MLKN",
+          "USAR",
+          "KYTX"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PERI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T13:51:22-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1346.json",
+        "shortlist": [
+          "FULC",
+          "POLA",
+          "PSQL",
+          "KODK",
+          "IQMX",
+          "PRM",
+          "INDP",
+          "PERI",
+          "ORKA",
+          "IP",
+          "RH",
+          "LAES",
+          "MLKN",
+          "USAR",
+          "TMCI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PERI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TMCI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T14:21:33-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1416.json",
+        "shortlist": [
+          "FULC",
+          "POLA",
+          "PSQL",
+          "KODK",
+          "IQMX",
+          "PRM",
+          "ORKA",
+          "INDP",
+          "PERI",
+          "IP",
+          "RH",
+          "LAES",
+          "MLKN",
+          "TMCI",
+          "USAR"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PERI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TMCI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T14:51:32-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1446.json",
+        "shortlist": [
+          "FULC",
+          "POLA",
+          "PSQL",
+          "IQMX",
+          "KODK",
+          "PRM",
+          "INDP",
+          "ORKA",
+          "PERI",
+          "IP",
+          "RH",
+          "LAES",
+          "MLKN",
+          "TMCI",
+          "FFTT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PERI",
+            "reason": "position size cap exceeded, skipped: 1 share at $11.77 > current cash-based budget ($0.21)"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TMCI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T15:22:20-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1516.json",
+        "shortlist": [
+          "FULC",
+          "POLA",
+          "PSQL",
+          "IQMX",
+          "KODK",
+          "PRM",
+          "PERI",
+          "ORKA",
+          "INDP",
+          "IP",
+          "LAES",
+          "RH",
+          "FFTT",
+          "MLKN",
+          "TMCI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PERI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TMCI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T15:51:33-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-14/shortlist_1546.json",
+        "shortlist": [
+          "FULC",
+          "POLA",
+          "PSQL",
+          "IQMX",
+          "KODK",
+          "PRM",
+          "ORKA",
+          "PERI",
+          "INDP",
+          "IP",
+          "RH",
+          "FFTT",
+          "MLKN",
+          "LAES",
+          "BRVE"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "FULC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "POLA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PERI",
+            "reason": "position size cap exceeded, skipped: 1 share at $11.71 > current cash-based budget ($0.21)"
+          },
+          {
+            "symbol": "INDP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BRVE",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-14T15:51:33-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}
