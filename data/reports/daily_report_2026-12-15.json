@@ -1,0 +1,1343 @@
+{
+  "date": "2026-12-15",
+  "events": [
+    {
+      "at_et": "2026-12-15T07:46:27-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-15T08:51:45-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 1
+      }
+    },
+    {
+      "at_et": "2026-12-15T09:31:40-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABVX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ACI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HSBC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORCL",
+            "reason": "bid/ask spread too wide: 3.24% (bid $105.00, ask $108.46); 1% max"
+          },
+          {
+            "symbol": "PLAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T10:24:31-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1016.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "IP",
+          "FFTT",
+          "KMTS",
+          "CABO",
+          "LAES",
+          "RLAY",
+          "BYND",
+          "BGIN",
+          "KOD",
+          "EZGO",
+          "MANE",
+          "MSAI",
+          "IEP"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "position size cap exceeded, skipped: 1 share at $22.79 > current cash-based budget ($0.19)"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BGIN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KOD",
+            "reason": "bid/ask spread too wide: 9.64% (bid $122.59, ask $135.00); 1% max"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MANE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IEP",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T10:55:51-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1046.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "IP",
+          "KMTS",
+          "FFTT",
+          "LAES",
+          "CABO",
+          "RLAY",
+          "BYND",
+          "IEP",
+          "EZGO",
+          "SLS",
+          "OSS",
+          "KODK",
+          "IQMX"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IEP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OSS",
+            "reason": "bid/ask spread too wide: 27.75% (bid $5.12, ask $6.77); 1% max"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T11:23:54-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1116.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "IP",
+          "KMTS",
+          "FFTT",
+          "BYND",
+          "PLAY",
+          "LAES",
+          "RLAY",
+          "CABO",
+          "IQMX",
+          "IEP",
+          "OSS",
+          "EZGO",
+          "QNT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "position size cap exceeded, skipped: 1 share at $22.86 > current cash-based budget ($0.19)"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "IEP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OSS",
+            "reason": "bid/ask spread too wide: 13.33% (bid $6.16, ask $7.04); 1% max"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QNT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T11:54:03-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1146.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "IP",
+          "KMTS",
+          "FFTT",
+          "PLAY",
+          "BYND",
+          "LAES",
+          "CABO",
+          "RLAY",
+          "IQMX",
+          "PSQL",
+          "IEP",
+          "MANE",
+          "OSS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "PLAY",
+            "action": "submitted",
+            "order": {
+              "symbol": "PLAY",
+              "qty": 31,
+              "est_cost": 197.78,
+              "entry_ref": 6.38,
+              "take_profit": 6.68,
+              "remaining_take_profit_pct": 4.7,
+              "stop_loss": 6.15,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261215-115402-PLAY",
+              "analysis_price": 6.3,
+              "live_price_change_pct": 1.27
+            },
+            "broker": {
+              "id": "6f76680d-38fc-4782-a44b-a26340af179b",
+              "client_order_id": "ta-20261215-115402-PLAY",
+              "symbol": "PLAY",
+              "qty": "31",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 6.68,
+              "stop_loss": 6.15,
+              "legs": [
+                "5a402359-aae4-4ace-8260-9bc092437dc4",
+                "50dbd633-6cfa-46c0-9ac6-d9d4aabc32b1"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "position size cap exceeded, skipped: 1 share at $22.67 > current cash-based budget ($17.90)"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IEP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MANE",
+            "reason": "position size cap exceeded, skipped: 1 share at $147.74 > current cash-based budget ($17.90)"
+          },
+          {
+            "symbol": "OSS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T12:22:13-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1216.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "IP",
+          "KMTS",
+          "FFTT",
+          "LAES",
+          "BYND",
+          "RLAY",
+          "CABO",
+          "IQMX",
+          "PSQL",
+          "KOD",
+          "EZGO",
+          "MANE",
+          "IRD"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "IRD",
+            "action": "submitted",
+            "order": {
+              "symbol": "IRD",
+              "qty": 2,
+              "est_cost": 12.64,
+              "entry_ref": 6.32,
+              "take_profit": 6.86,
+              "remaining_take_profit_pct": 8.54,
+              "stop_loss": 6.07,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261215-122213-IRD",
+              "analysis_price": 6.29,
+              "live_price_change_pct": 0.48
+            },
+            "broker": {
+              "id": "57ca396a-c37c-4fde-b582-746fe89d7823",
+              "client_order_id": "ta-20261215-122213-IRD",
+              "symbol": "IRD",
+              "qty": "2",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 6.86,
+              "stop_loss": 6.07,
+              "legs": [
+                "4c6a05f8-91d2-430b-9ff1-b1e41cea7162",
+                "211e59dd-3d00-49f1-8286-acbe9314029a"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "position size cap exceeded, skipped: 1 share at $22.62 > current cash-based budget ($18.20)"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KOD",
+            "reason": "bid/ask spread too wide: 4.68% (bid $122.59, ask $128.46); 1% max"
+          },
+          {
+            "symbol": "EZGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MANE",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T12:53:25-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1246.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "IP",
+          "KMTS",
+          "FFTT",
+          "LAES",
+          "BYND",
+          "RLAY",
+          "PSQL",
+          "CABO",
+          "IQMX",
+          "KOD",
+          "TKC",
+          "IEP",
+          "MANE"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "position size cap exceeded, skipped: 1 share at $22.55 > current cash-based budget ($5.56)"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TKC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IEP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MANE",
+            "reason": "position size cap exceeded, skipped: 1 share at $146.75 > current cash-based budget ($5.56)"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T13:21:53-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1316.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "IP",
+          "KMTS",
+          "FFTT",
+          "PLAY",
+          "BYND",
+          "LAES",
+          "TKC",
+          "RLAY",
+          "PSQL",
+          "KOD",
+          "IQMX",
+          "CABO",
+          "TTI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "PLAY",
+            "action": "submitted",
+            "order": {
+              "symbol": "PLAY",
+              "qty": 31,
+              "est_cost": 190.34,
+              "entry_ref": 6.14,
+              "take_profit": 6.6,
+              "remaining_take_profit_pct": 7.49,
+              "stop_loss": 5.9,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261215-132152-PLAY",
+              "analysis_price": 6.2201,
+              "live_price_change_pct": -1.29
+            },
+            "broker": {
+              "id": "c17f40ae-8a79-4b56-b362-b0b1e782b977",
+              "client_order_id": "ta-20261215-132152-PLAY",
+              "symbol": "PLAY",
+              "qty": "31",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 6.6,
+              "stop_loss": 5.9,
+              "legs": [
+                "a9a94170-3ee4-418b-9e47-900d52b473fc",
+                "70f0e600-27c2-4e1b-b674-a4b539378a19"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TKC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KOD",
+            "reason": "bid/ask spread too wide: 4.53% (bid $129.02, ask $135.00); 1% max"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TTI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T13:51:55-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1346.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "IP",
+          "KMTS",
+          "FFTT",
+          "LAES",
+          "TKC",
+          "BYND",
+          "RLAY",
+          "PSQL",
+          "KOD",
+          "IQMX",
+          "TTI",
+          "CABO",
+          "OSS"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TKC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TTI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OSS",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T14:21:59-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1416.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "IP",
+          "KMTS",
+          "FFTT",
+          "TKC",
+          "LAES",
+          "RLAY",
+          "PSQL",
+          "BYND",
+          "KOD",
+          "TTI",
+          "IQMX",
+          "CABO",
+          "MANE"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TKC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "position size cap exceeded, skipped: 1 share at $22.54 > current cash-based budget ($5.56)"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KOD",
+            "reason": "bid/ask spread too wide: 6.83% (bid $126.09, ask $135.00); 1% max"
+          },
+          {
+            "symbol": "TTI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MANE",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T14:51:30-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1446.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "IP",
+          "KMTS",
+          "FFTT",
+          "TKC",
+          "RLAY",
+          "LAES",
+          "GRAL",
+          "PSQL",
+          "BYND",
+          "KOD",
+          "IQMX",
+          "CABO",
+          "TTI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TKC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "position size cap exceeded, skipped: 1 share at $22.70 > current cash-based budget ($5.56)"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KOD",
+            "reason": "position size cap exceeded, skipped: 1 share at $129.37 > current cash-based budget ($5.56)"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TTI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T15:21:38-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1516.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "IP",
+          "KMTS",
+          "TKC",
+          "FFTT",
+          "GRAL",
+          "RLAY",
+          "BYND",
+          "PSQL",
+          "KOD",
+          "IQMX",
+          "FRSX",
+          "CABO",
+          "TTI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TKC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TTI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T15:51:55-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-15/shortlist_1546.json",
+        "shortlist": [
+          "ABSI",
+          "RYTM",
+          "TKC",
+          "IP",
+          "FFTT",
+          "KMTS",
+          "BYND",
+          "RLAY",
+          "GRAL",
+          "IQMX",
+          "IRDM",
+          "KOD",
+          "PSQL",
+          "CABO",
+          "MANE"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ABSI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RYTM",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "TKC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMTS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLAY",
+            "reason": "position size cap exceeded, skipped: 1 share at $22.93 > current cash-based budget ($5.56)"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IQMX",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "IRDM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KOD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PSQL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CABO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MANE",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-15T15:51:55-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}

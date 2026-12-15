@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-15T08:51:45-05:00",
+  "decisions": [
+    {
+      "symbol": "ABSI",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.62,
+      "stop_loss_pct": 1.84,
+      "reasoning": "net -0.60 = bull 0.35 - bear 0.95 (buy at >= +0.20). BULL: Despite the severe 35.80% gap down to $6.60 following the December 15 headline announcing positive interim proof-of-concept Phase 1/2a data from the HEADLINE trial of ABS-201 in pattern hair loss, the pre-market volume has exploded to over 25.6 million shares, representing a staggering 1260x baseline average. While the candle structure reads as an exhaustion pattern with a bearish bias, this unprecedented volume footprint suggests massive institutional repositioning and liquidity clearance that could easily trigger a sharp relief bounce from oversold levels. Buying at the open captures capitulation panic where the extreme downside reaction may vastly overstate the clinical reality of the ABS-201 interim data. However, given the strong bearish structure and high conviction against the trend, the confidence remains appropriately measured. BEAR: Despite the headline on December 15 announcing positive interim proof-of-concept Phase 1/2a data from the HEADLINE trial of ABS-201 in pattern hair loss, ABSI is gapping down 35.80% to $6.60 on massive volume of over 25.6 million shares. This catastrophic price collapse directly contradicts the purported catalyst, signaling an aggressive sell-the-news event or severe dilution/underlying terms embedded in the data readout. The candle agent identifies this exact action as an exhaustion pattern with a 0.9 bearish conviction, confirming that the move is already finalized and the open will act as total exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ABVX",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: ABVX gaps up +6.43% to $75.86 backed by a massive 10.71x pre-market volume surge of 50,873 shares, providing the exact footprint of heavy, sustained participation required for a genuine continuation. The move is directly catalyzed by the December 15, 2026 headline regarding Abivax maintaining its obefazimod regulatory timeline alongside robust cash reserves of \u20ac1.04 billion, cementing fundamental backing for the higher valuation. The candle structure agent confirms a high-conviction bullish reversal pattern with a 0.9 rating, signaling that buyers are firmly in control of the tape into the open. With strong fundamental validation and exceptional pre-market volume absorption, the gap is primed to hold and drive further upside toward multi-day continuation. BEAR: The +6.43% gap in ABVX to $75.86 is running directly into an already priced-in failure mode driven by recycled headlines like the Dec 15 Yahoo piece Abivax Maintains Obefazimod Regulatory Timeline as Cash Reserves Reach 1.04 Billion and Shares Rise. Holding timelines steady and reaffirming existing cash levels offer zero new commercial upside, making this morning's 50,873 pre-market shares thin-tape pricing that real opening liquidity will reject. With the candle agent signaling a reversal pattern and the volume failing to build past a modest 10.71x baseline, the pre-market high will almost certainly become the high of the day as profit-takers use the open as exit liquidity.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 1.04e+09 - no matching value in source data",
+        "bear: cited 1.04e+09 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "ACI",
+      "signal": "hold",
+      "confidence": 0.175,
+      "take_profit_pct": 0.86,
+      "stop_loss_pct": 0.86,
+      "reasoning": "net -0.65 = bull 0.20 - bear 0.85 (buy at >= +0.20). BULL: ACI is experiencing a downside pre-market gap of 4.11% on volume of 63,934 shares, which is 7.88x its baseline average. Reviewing the recent news from the past week, including the December 14 article regarding Mavens Creamery and the December 11 portfolio analysis, reveals no direct company-specific catalyst explaining this morning's move. Furthermore, the candle structure exhibits a bearish reversal pattern with a high conviction of 0.85, and there is no evidence of a sustainable bid building to offset the gap down. Because this is a thin, no-story gap lacking a specific supportive footprint, any bullish advocacy here would be entirely forced. BEAR: The pre-market gap in ACI lacks a primary fundamental catalyst, as the recent headlines are either stale or speculative 'value investor' opinion pieces that do not justify a 4.11% move. With the candle agent signaling a bearish reversal and the price failing to build momentum, this exhibits an exhaustion structure where the pre-market activity is merely a drift on thin tape. As the volume has peaked without a news driver, the opening-auction will likely act as a liquidity trap for buyers, confirming the gap-fade failure mode once real institutional volume hits the tape at 9:30.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BP",
+      "signal": "hold",
+      "confidence": 0.425,
+      "take_profit_pct": 1.88,
+      "stop_loss_pct": 1.12,
+      "reasoning": "net -0.15 = bull 0.35 - bear 0.50 (buy at >= +0.20). BULL: The pre-market evidence for BP shows a heavy volume of 1,112,660 shares, which is nearly nine times its baseline average, driven by the December 14, 2026 news regarding its $3.6 Billion North Sea deal and exit blamed on Labour. Although the candle structure reads bearish with a continuation bias and a 2.96% gap down to $40.70, this massive liquidity surge indicates heavy institutional re-pricing following asset realignment. Buying the open here relies on a mean-reversion bounce after an overreaction to the North Sea divestment headline. However, given the strong bearish structural conviction, the bull case is speculative and relies purely on an exhaustion of early selling pressure. BEAR: BP is showing a 2.96% gap down to $40.70 accompanied by heavy pre-market volume of 1,112,660 shares, which is 8.95x its baseline average. The December 14 headlines regarding 'BP\u2019s North Sea exit blamed on \u2018hostile\u2019 Labour' and the Serica Energy deal have already hit the tape, making this a classic case of an opening-auction reversal where the bearish continuation structure (conviction 0.9) will likely find heavy institutional absorption once real opening liquidity arrives at 9:30. With the candle agent flagging a bearish continuation pattern, the gap down is an exhaustion structure that risks trapping late short sellers right at the open as the market digests the already-priced-in North Sea headlines.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 3.6e+09 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "CABO",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 5.31,
+      "stop_loss_pct": 2.19,
+      "reasoning": "net +0.15 = bull 0.90 - bear 0.75 (buy at >= +0.20). BULL: CABO is showing an exceptional pre-market footprint, gapping +8.11% to $4.40 on massive volume of 684,312 shares, which is 14.87x its baseline average. This heavy accumulation is directly driven by the December 11, 2026 Benzinga and Fintel reports announcing that the court dissolved the temporary restraining order blocking the Mega Broadband Investments acquisition. With the candle structure confirming a bullish continuation pattern at 0.85 conviction, the sustained buying pressure indicates strong institutional sponsorship following the clearance of major legal hurdles. BEAR: CABO is displaying a classic already-priced-in failure mode following the December 11 Benzinga headline that the court dissolved the temporary restraining order blocking the Mega Broadband Investments acquisition. With pre-market volume sitting at 684,312 shares\u2014a strong 14.87x multiple over baseline\u2014the news is already fully digested by the thin-tape pricing mechanism. Furthermore, the December 12 CoBank statement regarding ongoing litigation introduces unresolved legal headwinds that directly challenge the durability of this +8.11% gap. Buyers stepping in at the 9:30 open risk providing exit liquidity as real opening volume overwhelms the pre-market auction and triggers a sharp gap fade.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "HSBC",
+      "signal": "hold",
+      "confidence": 0.3,
+      "take_profit_pct": 1.56,
+      "stop_loss_pct": 0.94,
+      "reasoning": "net -0.40 = bull 0.35 - bear 0.75 (buy at >= +0.20). BULL: HSBC shows an unusually high pre-market volume of 301,076 shares, representing 9.11x its baseline average, driven by recent discussions including its 2027 S&P 500 forecast and ongoing capital return reports from December 12-14. Despite a bearish gap down of -1.88% to $76.05 and a high conviction bearish candle structure read, the massive volume spike indicates aggressive institutional positioning that often precedes an oversold exhaustion bounce. Buying this dip offers a tactical mean-reversion opportunity as panic sellers absorb liquidity before the regular session open. BEAR: HSBC is exhibiting a classic gap-fade failure mode driven by an absence of any hard fundamental catalyst explaining the 1.88% markdown to $76.05. The recent news block merely lists routine analyst commentary from December 14, including a S&P 500 forecast and a Pfizer upgrade, none of which constitute a company-specific earnings miss or operational shock. With pre-market volume at 301,076 shares\u2014well above its baseline but lacking continuation\u2014and a candle conviction of 0.85 pointing to a bearish continuation pattern, this thin-tape pricing is prone to an opening-auction reversal where real institutional liquidity absorbs the morning weakness. Buying into this pre-market dip acts as immediate exit liquidity as the lack of a durable catalyst ensures the move stalls at the open.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "KMTS",
+      "signal": "hold",
+      "confidence": 0.3,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.3,
+      "reasoning": "net -0.40 = bull 0.45 - bear 0.85 (buy at >= +0.20). BULL: KMTS is experiencing a sharp downside gap of 17.86% to $23.50 despite reporting Q2 revenue growth of 20% and topping revenue estimates on December 14 and December 15. The pre-market volume of 27,508 shares represents an extreme 23.31x multiple over baseline, confirming significant institutional attention reacting to the earnings release and the SeekingAlpha headline regarding pacing catalysts. Although the candle structure reads a bearish reversal conviction of 0.9, the heavy volume footprint combined with a top-line revenue beat creates an oversold mean-reversion setup at the open. Buyers can exploit the potential panic-selling exhaustion to capture a sharp intraday recovery bounce. BEAR: KMTS is trading down -17.86% to $23.50 despite multiple Q2 earnings and catalyst headlines on December 14 and 15, including a reported revenue beat and 20% growth. The pre-market volume of only 27,508 shares sitting on a thin tape shows this sharp markdown is driven by low-liquidity panic rather than institutional selling, leaving it primed for an opening-auction reversal when real volume hits at 9:30. Furthermore, the 0.9 conviction reversal candle structure confirms that the downward gap has completely exhausted the initial reaction, meaning buying this opening dip offers nothing more than exit liquidity for trapped holders.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "KOD",
+      "signal": "hold",
+      "confidence": 0.535,
+      "take_profit_pct": 7.19,
+      "stop_loss_pct": 2.59,
+      "reasoning": "net +0.07 = bull 0.92 - bear 0.85 (buy at >= +0.20). BULL: Kodiak Sciences is displaying an exceptional pre-market volume signature of 82,947 shares, representing a massive 96.59x multiple over its baseline average, perfectly matching the Yahoo headline from December 14, 2026, regarding the topline results from the PEAK Pivotal Phase 3 Study of Keyzelody. The gap of +11.81% to $133.10 is firmly supported by heavy, sustained institutional participation rather than a single dead-tape spike. The candle agent confirms this strength with a high conviction 0.85 gap and go structure, indicating buyers are in full control and ready to absorb initial opening volatility. This creates a high-probability continuation setup for the open, fully justified by a major binary clinical catalyst. BEAR: Kodiak Sciences is gapping +11.81% to $133.10 ahead of the December 15, 2026 topline results for the PEAK Pivotal Phase 3 study of Keyzelody, creating an extreme pre-event binary trap where the risk-reward is heavily skewed against the buyer. With pre-market volume at just 82,947 shares, the price is being driven by a thin tape before the actual data drop, meaning the printed gap is merely anticipatory exit liquidity rather than a confirmed trend. Once the actual MESI trial results hit during or right after the open, 'sell the news' profit-taking will trigger an opening-auction reversal as real institutional volume overwhelms the pre-market book. Buying this gap at $133 implies paying peak pre-event value for a binary biotech catalyst where the stock has already run straight into the event.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ORCL",
+      "signal": "buy",
+      "confidence": 0.61,
+      "take_profit_pct": 3.58,
+      "stop_loss_pct": 1.43,
+      "reasoning": "net +0.22 = bull 0.92 - bear 0.70 (buy at >= +0.20). BULL: ORCL is gapping up 6.14% to $104.65 backed by massive institutional participation, printing over 4.6 million shares in pre-market volume which is 7.76 times its baseline average. This heavy accumulation is directly supported by fundamental catalysts from December 15, 2026, including a Q2 earnings beat highlighted by an 80% explosion in cloud revenue and a Citi upgrade arguing the stock could more than double due to execution differentiation. The candle structure confirms a high-conviction bullish reversal pattern with a 0.85 conviction score, showing that buyers are aggressively defending the gap above yesterday's $98.60 close. This creates an exceptional continuation setup for the market open as institutional sponsorship remains firmly in control. BEAR: The 6.14% gap to $104.65 is vulnerable to an opening-auction reversal and an already-priced-in exhaustion structure. While the Yahoo headline from December 15, 2026, touts Oracle's cloud revenue exploding 80% and Citi's bullish double-up target, the accompanying headline 'Oracle's Blockbuster Earnings Reveal One Troubling Detail' highlights that the good news is already digested by the thin-tape pre-market volume of 4.66 million shares. Buying at this inflated open acts as direct exit liquidity for early participants before real opening volume flushes the exaggerated move.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "PLAY",
+      "signal": "hold",
+      "confidence": 0.525,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.27,
+      "reasoning": "net +0.05 = bull 0.75 - bear 0.70 (buy at >= +0.20). BULL: PLAY gapping up 18.83% to $6.06 on massive pre-market volume of 151,068 shares\u2014representing an extraordinary 43.81x baseline average\u2014provides a robust footprint following the December 15, 2026 Yahoo headline detailing Dave & Buster's Entertainment's Q3 earnings call highlights and $45 million metrics. The candle agent identifies a bullish reversal structure with a solid 0.7 conviction score, confirming that buyers are actively stepping up to absorb liquidity despite initial Q3 loss and revenue lag reports from the December 14 release. This heavy, sustained volume signature indicates genuine institutional accumulation rather than a fading retail spike, making a continuation play at the open highly favorable for a short-term swing. BEAR: PLAY is carrying an 18.83% gap into the open based on Q3 earnings headlines from December 14 and December 15, specifically conflicting reports where the company reported a loss and lagged revenue estimates alongside a $45 million highlight. This reaction falls directly into an already priced in failure mode because the fundamental news is mixed-to-negative on revenue, meaning the thin-tape pre-market volume of 151,068 shares is chasing stale headlines that real opening liquidity will reject. Combined with the opening-auction reversal risk, buying this pre-market strength at $6.06 after a weak top-line print treats the open as exit liquidity for trapped momentum players.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 4.5e+07 - no matching value in source data",
+        "bear: cited 4.5e+07 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "RLAY",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.05 = bull 0.80 - bear 0.85 (buy at >= +0.20). BULL: Relay Therapeutics is gapping up +7.76% to $21.10 on 11.42x baseline volume, backed by updated interim clinical data for Zovegalisib announced on December 14 at the 68th ASH Annual Meeting. The candle agent reads a bullish continuation structure with 0.7 conviction, aligning with the fundamental catalyst from the ASH presentation and subsequent discussions on regulatory paths. This heavy, sustained pre-market volume demonstrates institutional accumulation that supports buying the open for an intraday continuation move. BEAR: The pre-market gap in RLAY is driven by updated interim clinical data for Zovegalisib presented at the ASH Annual Meeting on December 14, but at a meager 19,785 shares traded, this thin-tape pricing provides zero assurance that the +7.76% move will survive opening liquidity at 9:30. Furthermore, the SeekingAlpha transcript discussing vascular anomalies data and regulatory path published on the same day confirms that the event is fully in the public domain and already priced in by late-session and after-hours movers. Buying this open subjects the trader to a classic gap fade, as the volume signature fails to indicate durable institutional sponsorship beyond yesterday's conference headline.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "RYTM",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.62,
+      "reasoning": "net -0.05 = bull 0.65 - bear 0.70 (buy at >= +0.20). BULL: RYTM is seeing massive pre-market volume of over 1.6 million shares, representing more than 84 times its baseline average, driven by ongoing reports from December 14, 2026 regarding potential $10 billion buyout or deal talks with AstraZeneca. Although the pre-market gap is slightly negative at -0.39% with an indecision candle structure, the extraordinarily heavy institutional turnover indicates strong accumulation around the $127 level ahead of potential deal confirmation. Buyers can leverage this immense volume footprint to absorb opening volatility and position for an explosive upside continuation if the multi-billion dollar acquisition rumors materialize. BEAR: RYTM is exhibiting a classic exhaustion structure and gap-fade failure mode following the heavy M&A headlines regarding AstraZeneca's reported $10 billion deal talks from December 14, 2026. Despite massive pre-market volume of 1,610,964 shares, the price has actually faded slightly by -0.39% to $127.25 compared to yesterday's $127.75 close. Combined with an indecision candle pattern at 0.5 conviction, this signals that the buyout speculation is entirely priced in and real opening liquidity will treat this level as exit liquidity rather than a continuation setup.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 1e+10 - no matching value in source data",
+        "bear: cited 1e+10 - no matching value in source data"
+      ]
+    }
+  ]
+}
