@@ -1,0 +1,1315 @@
+{
+  "date": "2026-12-16",
+  "events": [
+    {
+      "at_et": "2026-12-16T07:46:10-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-16T08:52:19-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 1
+      }
+    },
+    {
+      "at_et": "2026-12-16T09:31:53-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "AG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BCS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "bid/ask spread too wide: 10.33% (bid $278.01, ask $308.28); 1% max"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRAX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "STM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T10:23:49-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1016.json",
+        "shortlist": [
+          "CRTO",
+          "XENE",
+          "NWGL",
+          "IP",
+          "FFTT",
+          "EXK",
+          "LAES",
+          "JBL",
+          "ALKS",
+          "NHP",
+          "FRSX",
+          "IMMR",
+          "FRVO",
+          "ORKA",
+          "PRAX"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "bid/ask spread too wide: 5.97% (bid $259.60, ask $275.58); 1% max"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IMMR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PRAX",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T10:56:16-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1046.json",
+        "shortlist": [
+          "CRTO",
+          "XENE",
+          "IP",
+          "NWGL",
+          "FRSX",
+          "ALKS",
+          "FFTT",
+          "EXK",
+          "JBL",
+          "IMMR",
+          "LAES",
+          "NHP",
+          "ORKA",
+          "FRVO",
+          "BYND"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "bid/ask spread too wide: 5.54% (bid $259.60, ask $274.39); 1% max"
+          },
+          {
+            "symbol": "IMMR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BYND",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T11:31:44-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1116.json",
+        "shortlist": [
+          "CRTO",
+          "IP",
+          "XENE",
+          "NWGL",
+          "MEOH",
+          "ALKS",
+          "FFTT",
+          "IMMR",
+          "EXK",
+          "FRSX",
+          "JBL",
+          "LAES",
+          "ORKA",
+          "NHP",
+          "FRVO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEOH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IMMR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T11:56:47-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1146.json",
+        "shortlist": [
+          "CRTO",
+          "IP",
+          "XENE",
+          "NWGL",
+          "ALKS",
+          "FFTT",
+          "MEOH",
+          "IMMR",
+          "EXK",
+          "JBL",
+          "FRSX",
+          "LAES",
+          "NHP",
+          "ORKA",
+          "FRVO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEOH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IMMR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T12:22:29-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1216.json",
+        "shortlist": [
+          "CRTO",
+          "IP",
+          "XENE",
+          "NWGL",
+          "ALKS",
+          "FFTT",
+          "IMMR",
+          "MEOH",
+          "EXK",
+          "JBL",
+          "FRVO",
+          "LAES",
+          "ORKA",
+          "NHP",
+          "FRSX"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "IMMR",
+            "action": "submitted",
+            "order": {
+              "symbol": "IMMR",
+              "qty": 25,
+              "est_cost": 196.25,
+              "entry_ref": 7.85,
+              "take_profit": 8.23,
+              "remaining_take_profit_pct": 4.84,
+              "stop_loss": 7.67,
+              "confidence": 0.65,
+              "client_order_id": "ta-20261216-122229-IMMR",
+              "analysis_price": 7.86,
+              "live_price_change_pct": -0.13
+            },
+            "broker": {
+              "id": "b4e7f86b-d87b-4bd7-a100-9127b38806ad",
+              "client_order_id": "ta-20261216-122229-IMMR",
+              "symbol": "IMMR",
+              "qty": "25",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 8.23,
+              "stop_loss": 7.67,
+              "legs": [
+                "9f4e0069-9d90-4429-a9aa-cedd60df4df9",
+                "9d2f666a-7bf2-4257-85a8-ff2d35c470b9"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEOH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T12:51:48-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1246.json",
+        "shortlist": [
+          "CRTO",
+          "NWGL",
+          "IP",
+          "XENE",
+          "ALKS",
+          "FFTT",
+          "EXK",
+          "MEOH",
+          "FRSX",
+          "FRVO",
+          "NHP",
+          "JBL",
+          "ORKA",
+          "LAES",
+          "AG"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEOH",
+            "reason": "bid/ask spread too wide: 29.02% (bid $48.32, ask $64.72); 1% max"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AG",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T13:21:30-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1316.json",
+        "shortlist": [
+          "CRTO",
+          "NWGL",
+          "IP",
+          "XENE",
+          "ALKS",
+          "FFTT",
+          "EXK",
+          "EGG",
+          "MEOH",
+          "FRVO",
+          "NHP",
+          "FRSX",
+          "JBL",
+          "LAES",
+          "ORKA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "EGG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEOH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T13:52:03-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1346.json",
+        "shortlist": [
+          "CRTO",
+          "NWGL",
+          "IP",
+          "XENE",
+          "ALKS",
+          "FFTT",
+          "EXK",
+          "EGG",
+          "FRVO",
+          "MEOH",
+          "JBL",
+          "NHP",
+          "FRSX",
+          "ORKA",
+          "LAES"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EGG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEOH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LAES",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T14:21:28-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1416.json",
+        "shortlist": [
+          "CRTO",
+          "NWGL",
+          "IP",
+          "ALKS",
+          "XENE",
+          "FFTT",
+          "EXK",
+          "EGG",
+          "JBL",
+          "FRVO",
+          "FRSX",
+          "MEOH",
+          "IRDM",
+          "NHP",
+          "ORKA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EGG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEOH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IRDM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T14:52:00-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1446.json",
+        "shortlist": [
+          "CRTO",
+          "NWGL",
+          "IP",
+          "ALKS",
+          "XENE",
+          "EXK",
+          "FFTT",
+          "JBL",
+          "FRVO",
+          "EGG",
+          "FRSX",
+          "IRDM",
+          "NHP",
+          "ORKA",
+          "MEOH"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "bid/ask spread too wide: 15.33% (bid $45.65, ask $53.23); 1% max"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EGG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IRDM",
+            "reason": "position size cap exceeded, skipped: 1 share at $48.96 > current cash-based budget ($3.13)"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEOH",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T15:21:37-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1516.json",
+        "shortlist": [
+          "CRTO",
+          "NWGL",
+          "IP",
+          "ALKS",
+          "XENE",
+          "FFTT",
+          "EXK",
+          "JBL",
+          "FRVO",
+          "EGG",
+          "FRSX",
+          "IRDM",
+          "ORKA",
+          "NHP",
+          "MEOH"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "bid/ask spread too wide: 2.36% (bid $68.37, ask $70.00); 1% max"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "bid/ask spread too wide: 28.21% (bid $45.65, ask $60.64); 1% max"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "bid/ask spread too wide: 2.09% (bid $283.00, ask $288.98); 1% max"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EGG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IRDM",
+            "reason": "position size cap exceeded, skipped: 1 share at $48.85 > current cash-based budget ($3.13)"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEOH",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T15:51:45-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-16/shortlist_1546.json",
+        "shortlist": [
+          "CRTO",
+          "NWGL",
+          "IP",
+          "XENE",
+          "ALKS",
+          "IMMR",
+          "FFTT",
+          "EXK",
+          "JBL",
+          "FRVO",
+          "IRDM",
+          "EGG",
+          "FRSX",
+          "ORKA",
+          "NHP"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "IRDM",
+            "action": "submitted",
+            "order": {
+              "symbol": "IRDM",
+              "qty": 4,
+              "est_cost": 194.52,
+              "entry_ref": 48.63,
+              "take_profit": 50.43,
+              "remaining_take_profit_pct": 3.7,
+              "stop_loss": 47.69,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261216-155145-IRDM",
+              "analysis_price": 48.7,
+              "live_price_change_pct": -0.14
+            },
+            "broker": {
+              "id": "5ab81f6e-08ca-472a-8458-3e847676c79b",
+              "client_order_id": "ta-20261216-155145-IRDM",
+              "symbol": "IRDM",
+              "qty": "4",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 50.43,
+              "stop_loss": 47.69,
+              "legs": [
+                "a6869c4f-d03f-46cd-b2ec-b3519da29eb1",
+                "f1ee502c-9b22-4699-aa5d-7580f03203bf"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "CRTO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWGL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XENE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALKS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IMMR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FFTT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EXK",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "JBL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRVO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EGG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FRSX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ORKA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NHP",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-16T15:51:45-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}

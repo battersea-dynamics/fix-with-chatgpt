@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-16T08:52:19-05:00",
+  "decisions": [
+    {
+      "symbol": "AG",
+      "signal": "hold",
+      "confidence": 0.15,
+      "take_profit_pct": 1.65,
+      "stop_loss_pct": 1.38,
+      "reasoning": "net -0.70 = bull 0.20 - bear 0.90 (buy at >= +0.20). BULL: AG is experiencing an 11.38% gap down on heavy volume of 1,672,047 shares, representing 11.43x its baseline average, driven by a breakdown pattern that the candle agent reads with a 0.9 bearish conviction. None of the recent news headlines, including the SpinCo listing approval on 2026-12-10 or the Jerritt Canyon restart on 2026-12-09, provide a fundamental catalyst to explain today's sharp downward gap. Therefore, the bull case rests entirely on mean-reversion potential following an exhaustion flush on elevated liquidity. Given the lack of a specific supportive fundamental story and the strong bearish candle structure, this is a forced setup with very low conviction. BEAR: AG is suffering a severe -11.38% pre-market gap down to $10.43 on 11.43x baseline volume, yet a close examination of the recent news headlines reveals zero fresh company-specific catalysts explaining the plunge, with the latest items ranging from a December 10 SpinCo listing approval for Paramount Gold to a December 9 Jerritt Canyon restart order for Sandvik. This total absence of fresh, same-day fundamental justification points directly to a continuation of selling pressure where thin-tape pre-market pricing simply reflects panics without absorbing real institutional liquidity. Furthermore, the candle agent confirms a bearish breakdown structure with a high 0.9 conviction, ensuring that buying the open acts as instant exit liquidity for trapped holders in an exhaustion structure that will likely fail upon first contact with the regular session open.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ALKS",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: ALKS displays an extraordinary volume footprint with 159,660 shares traded, representing a massive 105.72x surge over its baseline average, driving a +13.39% pre-market gap to $60.54. The candle structure reads a high-conviction bullish reversal with a 0.9 rating, signaling powerful buying pressure that is entirely consistent with a genuine fundamental catalyst rather than a dead-tape spike. Although the recent news headlines from December 11 and December 14 do not explicitly disclose the breaking catalyst driving today's specific move, the sheer weight and sustainability of the pre-market volume demand aggressive participation for continuation at the open. Buyers should lean into this heavy accumulation structure for a robust intraday and multi-day trend continuation. BEAR: ALKS is exhibiting a classic gap fade driven by stale context rather than fresh fundamental news. The most recent headline from December 14 discusses the Baker Brothers portfolio update, and the Yahoo piece from December 11 merely reviews a trailing three-month gain, meaning there is no actual breaking catalyst today to justify a 13.39% pre-market gap to $60.54. With pre-market volume sitting at a modest 159,660 shares\u2014while heavily elevated against baseline\u2014it still represents a thin tape vulnerable to institutional selling pressure at the open. Furthermore, despite the candle agent reading an exhaustion-prone reversal structure, the complete lack of a fresh catalyst ensures that today's gap will serve as primary exit liquidity for early buyers as the opening-auction reversal takes hold.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BCS",
+      "signal": "hold",
+      "confidence": 0.3,
+      "take_profit_pct": 1.44,
+      "stop_loss_pct": 0.86,
+      "reasoning": "net -0.40 = bull 0.45 - bear 0.85 (buy at >= +0.20). BULL: Barclays prints an exceptional pre-market volume signature of 1,020,965 shares, representing 21.94x its baseline average, though it displays a minor negative gap of -0.66% at $19.61 against yesterday's $19.74 close. The news feed provides specific context with the December 15 headline regarding Barclays maintaining a $23 price target on Hims & Hers despite giving up on the name, alongside the December 14 report on staff return-to-office reviews. Despite the candle agent registering a bearish continuation bias with a 0.85 conviction, the immense liquidity injection points to aggressive institutional positioning that frequently exhausts initial downside momentum. Buying the open here banks on a volume-driven mean reversion once the heavy pre-market distribution absorbs immediate sellers. BEAR: BCS displays an exhaustion structure with a bearish 0.85 conviction candle read pointing straight to a continuation lower following the December 15 headlines regarding internal turmoil, including the staff revolt forcing a return-to-office review. Pre-market volume has exploded to 1,020,965 shares against a tiny 46,530 baseline average, indicating that heavy institutional distribution is already underway rather than building organic upside. With the price slipping from a $19.74 close to $19.61 in a negative gap, buying this pre-market action risks stepping directly into an opening-auction reversal where real liquidity at 9:30 will ruthlessly punish late longs.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CRTO",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 3.16,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.05 = bull 0.80 - bear 0.85 (buy at >= +0.20). BULL: Criteo prints a massive pre-market volume signature of 1.1 million shares, representing an extraordinary 1394x relative volume spike against its baseline average, pushing the stock up 5.43% to $26.40. While the recent news block features December 12th headlines discussing whether CRTO is still cheap after a 40 percent monthly jump, the sheer weight of today's pre-market accumulation confirms aggressive institutional participation following this multi-day momentum. The candle agent identifies a bullish reversal structure with a 0.7 conviction, aligning with a gap that holds its ground rather than fading. This sustained footprint provides a compelling entry for continuation as momentum carries past yesterday's $25.04 close. BEAR: CRTO is exhibiting classic exhaustion and already-priced-in failure modes following its 5.43% pre-market gap to $26.40. The available news headlines from December 12 explicitly question whether Criteo is still cheap 'after a 40% monthly jump' and 'on its recent share price surge,' confirming that the broader momentum narrative is stale and the market has already digested the upside. Despite an elevated pre-market volume of 1,105,674 shares, the price has stalled right at the prior day's high structure without building further, meaning the opening trade serves directly as exit liquidity for early momentum chasers. When real opening liquidity hits the tape at 9:30, this exhausted structure is primed for an immediate gap fade back toward the $25.04 prior close.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "EXK",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 4.6,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: EXK exhibits a powerful pre-market footprint with a 14.48% gap to $7.67 backed by an extraordinary volume of 1,703,275 shares, representing 46.70x its baseline average and signaling heavy, sustained accumulation rather than a fleeting print. The candle agent identifies a high-conviction bullish reversal structure rated at 0.85, confirming that the aggressive buying pressure is altering the daily trend. While the recent news flow highlights high-grade drill results from December 12, the massive pre-market volume directly validates immediate institutional or algorithmic participation capitalizing on fundamental asset strength. This combination of heavy volume persistence, a well-held gap, and a supportive reversal pattern provides a strong technical foundation for continuation at the open. BEAR: EXK is vulnerable to a classic gap-fade and already-priced-in failure mode today, opening up +14.48% at $7.67 off the back of stale drill result headlines from December 12th regarding Endeavour Silver. With no fresh catalysts released between that publication and today's session, this pre-market surge on 1.7 million shares represents an overreaction to days-old news that the market has already digested. Buyers stepping in at the open are acting as exit liquidity for early participants, as the lack of a new primary catalyst means the opening print will likely mark the high of the day.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "GRAL",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: GRAL is gapping up +8.03% to $93.99 on massive volume of 39,308 shares, representing an extraordinary 42.21x multiple over its baseline average. This heavy pre-market activity is directly backed by the major 2026-12-15 headlines regarding the FDA approval of its Galleri cancer screening test as the first and only approved multi-cancer detection test. Despite concerns regarding lower prices and slower revenue growth noted in the news, the sheer magnitude of volume proves institutional accumulation following a landmark regulatory milestone. Although the candle structure reads as an exhaustion pattern with a bearish bias, the sheer catalyst strength and volume footprint provide a compelling speculative opening momentum play. BEAR: GRAL's 8.03% pre-market gap to $93.99 on 39,308 shares is a classic already-priced-in exhaustion setup driven by the December 15 headlines detailing FDA approval for the Galleri test. However, that exact news release explicitly came with a catch of lower prices and slower revenue growth, blunting the commercial impact of the milestone. Furthermore, the candle structure read explicitly flags an exhaustion pattern with a bearish bias at 0.7 conviction, signaling that the pre-market reaction has topped out and opening liquidity will treat this gap as exit liquidity rather than a continuation.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "JBL",
+      "signal": "buy",
+      "confidence": 0.625,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net +0.25 = bull 0.95 - bear 0.70 (buy at >= +0.20). BULL: JBL demonstrates an exceptional volume footprint today, printing 404,683 shares which is a massive 390.70x multiple over its baseline average volume. This heavy, sustained pre-market activity directly validates the fundamental catalyst reported in the ChartMill headline from 2026-12-16, 'Jabil (NYSE:JBL) Soars After Blowout Q1 Beat and Raised Full-Year AI-Driven Guidance'. The candle structure confirms a high-conviction gap and go pattern with a bullish bias that supports immediate continuation at the open. With buyers actively absorbing supply at the $282.02 level following an 18.72% gap, the robust participation provides a high probability setup for intraday and multi-day upside expansion. BEAR: Jabil's 18.72% gap to $282.02 is entirely tethered to the ChartMill headline from December 16, 2026 reporting a blowout Q1 beat and raised AI guidance, but this massive news is already fully baked into the pre-market print of 404,683 shares. With volume heavily front-loaded and no fresh catalysts building since the release, the opening auction risks becoming an exhaustion structure where institutional buyers use retail FOMO as exit liquidity. Expect a classic gap fade once heavy opening-bell liquidity overwhelms the thin pre-market tape and real selling pressure tests the $237.56 previous close.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "LAES",
+      "signal": "hold",
+      "confidence": 0.175,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.3,
+      "reasoning": "net -0.65 = bull 0.20 - bear 0.85 (buy at >= +0.20). BULL: There is nothing specific in the recent news headlines explaining this massive downside gap, as the latest mentions involve SEALSQ and general market lists rather than a direct company-specific catalyst for LAES. The pre-market volume of 6.46 million shares is exceptionally heavy and near its baseline, but the price has collapsed 26.72% to $2.94 while the candle structure explicitly reads as an exhaustion pattern with a bearish conviction of 0.9. With no fundamental catalyst to justify the drop and the technical structure screaming exhaustion, the only bull case relies entirely on an oversold mean-reversion bounce at the open. Nothing here warrants high confidence, making this a speculative catch of a falling knife. BEAR: Buying LAES at today's open is an aggressive trap given the heavy -26.72% gap down to $2.94 from yesterday's $4.00 close on 0.93x baseline volume (6,460,252 shares). The candle agent explicitly identifies an exhaustion structure with a 0.9 conviction, confirming the downward move is fully extended. Furthermore, recent headlines from December 15 including 'SEALSQ Targets the Next Generation of AI Agents' and 'BC-Most Active Stocks' show the stock caught up in retail volatility rather than any fundamental company-specific crisis, making this an exhaustion gap prone to an immediate opening-auction reversal or total fade. Stepping in here offers terrible risk-reward as real opening liquidity exploits the thinned-out tape.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "NWGL",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.60 = bull 0.25 - bear 0.85 (buy at >= +0.20). BULL: NWGL is experiencing a massive downside gap of -26.83% accompanied by extreme volume of 2,652,187 shares, representing an 815.90x multiple over its baseline average. None of the generic ChartMill market mover headlines from 2026-12-15 provide any fundamental catalyst for this specific drop, leaving this as an extreme liquidity event. The candle structure reads as an exhaustion pattern with a bearish bias, which opens the door for an oversold capitulation bounce at the open. Buying here relies purely on the extreme volume signature creating an aggressive washout and subsequent relief rally. Confidence is low because the structure explicitly warns of bearish exhaustion rather than accumulation. BEAR: NWGL is suffering a brutal 26.83% gap down to $3.79 from its previous close of $5.18 on massive pre-market volume of 2.65 million shares, yet the recent news block from December 15, 2026 only features generic aggregator headlines like 'After-Hours Stock Movers' and 'Today's US Gap-Up and Gap-Down Stock Movers' with zero fundamental catalysts. The absence of any company-specific news means this steep selloff is driven entirely by panic and thin-tape momentum rather than new information. Furthermore, the candle agent classifies this structure as an exhaustion pattern with a bearish conviction of 0.85, confirming that the downward move is burning itself out right at the open. Trying to buy or short this gap at the bell risks stepping directly in front of a volatile liquidity flush where the pre-market low acts as an immediate trap.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "PRAX",
+      "signal": "hold",
+      "confidence": 0.275,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net -0.45 = bull 0.25 - bear 0.70 (buy at >= +0.20). BULL: PRAX is experiencing a significant downward gap of 15.99% driven by the regulatory and clinical update published on December 15, 2026, accompanied by heavy pre-market volume of 41,333 shares which is over 206 times its baseline average. Despite the bearish candle structure read and reversal pattern indicating strong selling pressure, this massive liquidation event often creates an oversold bounce opportunity for a mean-reversion trade at the open. The sheer magnitude of institutional participation ensures liquidity for an intraday bounce, even though the fundamental bias remains under pressure from the recent clinical update. BEAR: PRAX is suffering a severe -15.99% gap down to $326.50 following yesterday's December 15 Regulatory and Clinical Update, triggering an exhaustion structure with a bearish conviction of 0.85 on the daily reversal pattern. While volume is elevated at 41,333 shares relative to baseline, this represents an opening-auction reversal trap where panic selling into thin pre-market liquidity will likely be absorbed by institutional buyers once the regular session opens. Buying this dip assumes the clinical update's negative implications are permanent, but clinical trial updates often cause overreactions that completely reverse upon first contact with real opening liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "STM",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 4.06,
+      "stop_loss_pct": 1.56,
+      "reasoning": "net +0.15 = bull 0.90 - bear 0.75 (buy at >= +0.20). BULL: STM prints an exceptional pre-market setup with a +8.73% gap backed by 587,761 shares, representing an 8.60x surge over its baseline volume. The candle agent identifies a strong reversal structure with a bullish bias and 0.85 conviction, aligning with recent December 15, 2026 headlines regarding third-generation semiconductor wafer foundry market forecasts and BofA's 2027 European chip stock outlooks. This massive institutional-grade volume signature combined with a clear sector catalyst provides high probability of opening continuation. BEAR: STM is gapping up +8.73% to $43.45 on a cluster of generic Yahoo headlines from December 15, 2026, such as 'Priced for pain or ready to rebound? 3 EU chip stocks BofA eyes for 2027' and industry outlook forecasts. These are thematic sentiment pieces rather than hard corporate earnings or direct catalyst announcements, meaning this gap is driven by stale listicles and macro sector grouping rather than a fresh operational surprise. With pre-market volume sitting at a modest 587,761 shares, the thin tape is easily susceptible to an opening-auction reversal when real institutional liquidity hits the tape at 9:30 AM. Because the headline catalyst lacks proprietary news value, the 8.73% markup will act as immediate exit liquidity for trapped holders, resulting in a classic gap fade.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "XENE",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: XENE is printing an exceptional pre-market footprint with 655,809 shares traded, representing a massive 682.19x increase over its baseline average volume, driving a 21.66% gap up to $51.50. While the recent news block contains no specific catalyst headline explaining this exact move today\u2014only older opinion pieces from December 9th and 10th\u2014the sheer weight and sustainability of the pre-market volume completely override the lack of a fresh headline. The candle agent correctly identifies this as a high-conviction gap and continuation pattern with a bullish structural bias. Such unprecedented relative volume indicates institutional sponsorship that will likely support continuation past the open, making dips into the gap an attractive buying opportunity. BEAR: XENE is printing a massive 21.66% gap on 655,809 shares of pre-market volume, yet a scan of the recent news block reveals zero fresh catalysts for today, with the only relevant headlines being an old December 10th SeekingAlpha piece on clinical uncertainty and a December 9th post-earnings dip. Without any substantive breaking news to justify a nearly $10 move off yesterday's $42.33 close, this setup triggers the already priced in and gap fade failure modes where the pre-market price represents thin-tape exhaustion rather than durable institutional accumulation. Buying this open leaves retail investors holding the bag as institutional liquidity arrives at 9:30 and treats the pre-market highs as prime exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ]
+}
