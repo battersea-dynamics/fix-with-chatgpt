@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-17T08:52:21-05:00",
+  "decisions": [
+    {
+      "symbol": "ACN",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: Accenture shares are gapping up +3.76% to $229.20 backed by an extraordinary volume signature of 794,409 shares, representing over 140 times its normal baseline. This robust accumulation is directly supported by the December 17, 2026 ChartMill headline reporting that ACN shares rose 6.4% premarket after in-line Q1 results and reaffirmed guidance. The candle agent confirms a bullish reversal pattern with a solid 0.7 conviction score, indicating that buyers are absorbing supply and establishing a firm foundation for continuation into the open. Strong institutional participation following concrete earnings updates makes this a high-quality gap with legs to run over the coming sessions. BEAR: The ChartMill headline from 2026-12-17 highlights that Accenture shares rose 6.4% premarket on 'In-Line Q1 Results and Reaffirmed Guidance,' yet the current pre-market price shows the gap has already shrunk to +3.76% ($229.20), revealing a classic already priced in failure mode as the initial overreaction fades. Furthermore, with the pre-market volume sitting at 794,409 shares against a massive 140.98x baseline, we are seeing thin-tape pricing exhaustion where early thin liquidity inflates the move before real institutional selling arrives at the 9:30 open. When paired with the candle agent's reversal structure read, buying this morning creates immediate vulnerability to an opening-auction reversal where pre-market enthusiasm fails to survive real opening liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ARM",
+      "signal": "hold",
+      "confidence": 0.59,
+      "take_profit_pct": 3.58,
+      "stop_loss_pct": 1.62,
+      "reasoning": "net +0.18 = bull 0.88 - bear 0.70 (buy at >= +0.20). BULL: Arm is displaying a high-conviction gap backed by specific fundamental catalysts, highlighted by the 2026-12-16 Yahoo headline 'Arm Stocks Jump 8.81% as Chip Export Readout Extends Semiconductor Rally'. Pre-market volume is exceptionally heavy at 310,276 shares, representing a 4.87x multiple over the baseline average, indicating that institutional accumulation is ongoing and well-supported. The candle agent confirms a bullish continuation pattern with a high conviction score of 0.85, showing that yesterday's strong momentum is cleanly translating into today's pre-market price action of $182.95. This volume signature combined with macro semiconductor tailwinds creates a clear opening buying opportunity. BEAR: Buying ARM at today's open exposes you to an exhausted continuation setup that is already priced in by macro momentum. The 7.12% gap sits below yesterday's 8.81% surge driven by the December 16 headline 'Arm Stocks Jump 8.81% as Chip Export Readout Extends Semiconductor Rally', meaning the tape is simply chasing yesterday's news rather than digesting a fresh catalyst. With pre-market volume fading to just 310,276 shares, the thin tape is failing to build further momentum and risks triggering a classic opening-auction reversal as institutional size enters at 9:30.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ARRY",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.20 = bull 0.65 - bear 0.85 (buy at >= +0.20). BULL: ARRY exhibits exceptional pre-market strength with volume surging to 188,991 shares, representing an impressive 28.58x multiple over its baseline average. The price has gapped up 6.32% to $4.04 and is holding firmly above yesterday's $3.80 close, supported by a bullish reversal candle structure with a 0.7 conviction rating. However, it must be noted that the only recent news headline in the provided data regards Polar Power on 2026-12-10, which does not explain ARRY's specific move today, meaning we are trading purely on the heavy volume footprint and technical continuation. Despite the lack of a matching headline, the raw accumulation footprint is undeniable and supports an opening long play. BEAR: The +6.32% gap on 188,991 shares relies entirely on a stale Polar Power purchase order headline from December 10 for 50 EVMC30K mobile fast chargers, which is now a full week old and fully digested by the tape. This is a classic gap-fade setup where thin-tape pricing at $4.04 will be completely overruled by real opening liquidity at 9:30, making the pre-market high an obvious exit liquidity trap. With no fresh catalysts to support the move, the opening auction will likely reverse this marginal gain right back toward yesterday's $3.80 close.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BNTX",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net +0.00 = bull 0.70 - bear 0.70 (buy at >= +0.20). BULL: BNTX is printing a compelling +4.38% pre-market gap to $86.82 on massive, highly sustained volume of 124,231 shares, representing an impressive 28.87x multiple over its baseline average. This heavy footprint occurs despite a recent Morgan Stanley downgrade on December 15, indicating aggressive accumulation that is actively absorbing analyst pessimism and powering a bullish reversal pattern with a 0.7 conviction score. The persistence of heavy bidding into the open signals institutional sponsorship capable of driving immediate intraday continuation. Therefore, we can target a clean continuation move while maintaining a defined risk profile. BEAR: Buying BNTX at today's open ignores a direct institutional headwind: Morgan Stanley's December 15 downgrade to Equal-Weight with a lowered $105 price target, which directly contradicts the optimism of a +4.38% pre-market gap. Furthermore, the pre-market volume of 124,231 shares, while elevated over its baseline, reflects a thin tape where a minor liquidity print can easily distort the price before real opening volume arrives. Because this gap lacks a fresh, positive fundamental catalyst to offset the recent analyst downgrade, it exhibits classic gap-fade and opening-auction reversal failure modes where the initial pre-market markup becomes exit liquidity for trapped bulls.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CVX",
+      "signal": "buy",
+      "confidence": 0.6,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 0.98,
+      "reasoning": "net +0.20 = bull 0.90 - bear 0.70 (buy at >= +0.20). BULL: CVX is displaying a robust gap supported by massive institutional accumulation, evidenced by a pre-market volume of 534,663 shares which is a staggering 65.69x its baseline average. This heavy footprint is directly anchored by the December 17, 2026 headline announcing Chevron's Texas approval for a 2.7 gigawatt power plant in the Permian Basin. The candle structure confirms a high-conviction bullish continuation pattern at 0.85, showing that the bid is holding firm rather than fading. This combination of heavy sustained volume, a concrete operational catalyst, and bullish technical alignment makes CVX a prime candidate for immediate continuation upon the open. BEAR: Buying CVX at a +1.20% pre-market gap based on the December 17 headline 'Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin' walks right into an already priced-in exhaustion structure. While volume is elevated at 534,663 shares, the news of Permian power approval is localized infrastructure permitting rather than an immediate revenue-generating catalyst, making the opening print a classic exit liquidity event. The gap is failing to build further ahead of the bell, pointing to an opening-auction reversal where real institutional liquidity at 9:30 will overrule the thin pre-market tape and fade the move.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "HCAI",
+      "signal": "hold",
+      "confidence": 0.125,
+      "take_profit_pct": 1.44,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.75 = bull 0.10 - bear 0.85 (buy at >= +0.20). BULL: There is nothing here to build a genuine bull case on, as HCAI is gapping down 21.43% on weak volume of 388,307 shares, representing just 0.27x of its baseline average. The candle structure explicitly reads as exhaustion with a bearish conviction of 0.85, and the recent Yahoo headline from Dec. 16, 2026, highlighting previously reported first-half 2026 revenues, fails to provide any active buying catalyst to reverse this selloff. With a fading pre-market footprint and no supportive volume signature, any long entry here would be purely speculative and forced. BEAR: HCAI is exhibiting a severe gap-down of -21.43% to $2.86 with a thin pre-market volume of only 388,307 shares\u2014just 0.27x its baseline average\u2014making this price action highly vulnerable to thin-tape pricing and an opening-auction reversal when real institutional liquidity arrives. The Dec. 16, 2026 Yahoo headline regarding Huachen AI Parking Management Technology highlighting previously reported first-half 2026 revenue of $2.473 million is stale information recycled from prior disclosures, offering no fresh fundamental catalyst to support the current sell-off. Compounding this, the candle agent assigns an exhaustion structure with a bearish bias and 0.85 conviction, indicating the downward move is fully extended and that buying this gap at the open acts as pure exit liquidity.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bear: cited 2.473e+06 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "KMX",
+      "signal": "hold",
+      "confidence": 0.55,
+      "take_profit_pct": 3.0,
+      "stop_loss_pct": 1.5,
+      "reasoning": "net +0.10 = bull 0.90 - bear 0.80 (buy at >= +0.20). BULL: KMX is displaying an exceptional pre-market footprint backed by an earnings beat reported on 2026-12-17, driving a +7.55% gap to $53.15. Volume is extraordinary at 72,233 shares, which is 95.45x its baseline average, confirming strong institutional sponsorship rather than a thin retail blip. The candle structure reads as a high-conviction bullish continuation pattern (0.9 conviction), indicating that buying pressure is sustaining itself rather than fading before the open. This heavy, validated volume combined with the concrete earnings catalyst makes buying the open for an intraday-to-multi-day continuation a robust play. BEAR: The +7.55% gap on KMX is vulnerable to an opening-auction reversal and gap fade because the underlying catalyst carries a glaring flaw: the ChartMill headline from 2026-12-17 explicitly notes an 'Earnings Beat Lifts Shares Despite Inline Revenue'. Inline revenue against a backdrop of prior non-prime auto loan liquidations means top-line growth is stagnant, leaving the pre-market price of $53.15 inflated by a narrow earnings beat rather than robust demand. With pre-market volume sitting at a modest 72,233 shares, thin-tape pricing has exaggerated the move before real institutional size hits the opening cross. Buying this gap at the open provides immediate exit liquidity for sellers looking to offload shares into a headline-driven overreaction.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "LEN",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 2.62,
+      "stop_loss_pct": 1.5,
+      "reasoning": "net -0.05 = bull 0.45 - bear 0.50 (buy at >= +0.20). BULL: Lennar shares are down nearly 8% in pre-market trading following the December 17, 2026 headline 'Lennar Shares Fall Nearly 8% as Fourth-Quarter Earnings and Revenue Miss Estimates', accompanied by heavy volume of 227,667 shares (24.94x the baseline average). While the candle structure reads bearish with a gap-down continuation pattern, this extreme volume signature confirms heavy institutional absorption of the bad news right out of the gate. Buying this sharp -7.41% gap-down allows us to capture an oversold bounce as panic selling exhausts itself near the lowest prices seen since 2022. The strong fundamental sell-off creates a classic capitulation entry for a mean-reversion swing trade. BEAR: Lennar is suffering from a massive 7.41% gap down to $64.75 driven by an actual fundamental miss reported on December 17, 2026, where fourth-quarter earnings and revenue missed estimates. However, the pre-market volume of 227,667 shares (24.94x baseline) shows extreme selling pressure that has already been heavily front-run, risking an opening-auction reversal where real institutional liquidity at 9:30 AM might absorb the panic selling. Buying this gap-down continuation with a conviction of 0.9 risks catching a falling knife right at a macro warning level not seen since 2011, making the open an exit liquidity trap for late bears rather than a fresh entry.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MLKN",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: MillerKnoll is down 16.01% pre-market to $13.90 on heavy volume of 67,678 shares, over 13 times its baseline average, following the December 17, 2026 Fiscal Q2 earnings release and call where it missed estimates. While the candle structure points bearish with a gap down continuation pattern, this massive volume spike and steep selloff often create an oversold exhaustion bounce opportunity at the open. Buying here relies on a mean-reversion snapback after initial panic selling exhausts itself against the $13.90 handle. Although the structural conviction leans bearish, the extreme volume footprint indicates institutional clearing that can facilitate a sharp relief rally. BEAR: MillerKnoll is gapping down 16.01% to $13.90 following the ChartMill report 'MillerKnoll (NASDAQ:MLKN) Misses Fiscal Q2 Estimates, Shares Tumble After Hours' on December 16, backed up by fresh December 17 earnings call transcripts. While the fundamental miss is real, buying this gap at the open invites a classic gap-fade and exhaustion structure trap where the heavy lifting occurred in after-hours trading and pre-market volume of 67,678 shares is fading. The candle structure confirms a bearish gap down continuation pattern with high conviction, signaling that the initial panic reaction is already fully priced in by the opening bell. Entering long here treats thin-tape pre-market liquidation as an actionable discount, offering no durable catalyst for a bounce once real opening liquidity arrives.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MRK",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 0.98,
+      "reasoning": "net +0.15 = bull 0.85 - bear 0.70 (buy at >= +0.20). BULL: MRK displays an exceptional pre-market footprint backed by 1,010,574 shares traded, representing a massive 170.15x surge over its baseline average volume, which confirms institutional accumulation rather than thin noise. This price action is directly catalyzed by the December 17, 2026 headline announcing that Merck and Moderna's Phase 2 INTerpath-005 trial evaluating Intismeran Autogene Plus KEYTRUDA in muscle-invasive urothelial cancer met criteria to support clinical program expansion. The candle structure corroborates this fundamental catalyst with a bullish reversal pattern and a strong 0.7 conviction score, signaling clear continuation potential at the open. BEAR: MRK is gapping up +3.41% to $138.85 on the back of the December 17, 2026 headline regarding Merck and Moderna's Phase 2 INTerpath-005 trial evaluating Intismeran Autogene Plus KEYTRUDA in urothelial cancer. However, this is an early-stage Phase 2 milestone expansion rather than a commercial approval or definitive survival win, making it a classic headline-driven gap that is already priced in by the time the bell rings. Furthermore, the pre-market volume of 1,010,574 shares, while elevated relative to its baseline average, shows signs of exhaustion as the price stalls below $139 ahead of the open, creating a classic opening-auction reversal setup where early retail buyers act as exit liquidity for institutional distribution into the gap.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MRNA",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.6,
+      "reasoning": "net +0.15 = bull 0.85 - bear 0.70 (buy at >= +0.20). BULL: The 22% gap on 117x volume is unequivocally driven by the December 17th announcement regarding the successful Phase 2 INTerpath-005 trial results for the Moderna/Merck collaboration. This level of institutional participation indicates massive re-rating of the company's oncology pipeline, far outweighing the cautionary 'exhaustion' pattern cited by the candle agent. The extreme volume suggests genuine accumulation rather than retail speculation, providing a high-conviction foundation for a breakout above current pre-market levels. As the clinical program expansion confirms a clear path to market, investors are likely to sustain this bid throughout the session. BEAR: MRNA is trading up 22.15% to $269.74 on heavy volume, driven by today's headline regarding the Merck and Moderna Phase 2 INTerpath-005 Trial Expansion for Intismeran Autogene Plus KEYTRUDA. Despite the clinical milestone, the candle agent flags an exhaustion pattern with a bearish bias at 0.5 conviction, indicating the gap has stopped building right into the open and the reaction is essentially finished. Furthermore, the 4.89 million share pre-market volume relative to the thin baseline average warns that the gap is already fully priced in by early participants, leaving the opening auction vulnerable to becoming prime exit liquidity as real institutional size hits the tape at 9:30 and triggers a classic gap fade.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "TEM",
+      "signal": "hold",
+      "confidence": 0.525,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net +0.05 = bull 0.90 - bear 0.85 (buy at >= +0.20). BULL: TEM prints an exceptional volume signature with 428,251 pre-market shares, representing an overwhelming 11.53x relative to its baseline average, driven by recent institutional attention including Cantor Fitzgerald's 66% upside target highlighted on December 14. The candle structure confirms a high-conviction 0.85 bullish continuation bias, anchored by heavy, sustained accumulation following a month of consolidation. This aggressive pre-market participation and holding bid position the stock for a powerful continuation move immediately at the open. BEAR: TEM's 8.09% gap to $63.09 on 428k shares is classic retail exit liquidity driven entirely by stale opinion pieces rather than hard corporate catalysts, specifically riding the coat-tails of the December 14th Cantor Fitzgerald price target piece and Seeking Alpha sentiment. With zero primary news releases from Tempus AI itself over the last week, this pre-market markup represents thin-tape chasing of analyst commentary that already addressed a 23% monthly drawdown. Buying the open here invites a swift gap fade as institutional sellers use the pre-market liquidity to unload into the optimistic continuation pattern before real opening auction volume breaks the thin tape.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ]
+}

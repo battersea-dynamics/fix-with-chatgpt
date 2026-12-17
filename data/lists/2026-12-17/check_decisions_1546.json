@@ -1,0 +1,241 @@
+{
+  "generated_at": "2026-12-17T15:51:26-05:00",
+  "submit": true,
+  "decisions": [
+    {
+      "symbol": "IHS",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 0.98,
+      "reasoning": "net +0.00 = bull 0.70 - bear 0.70 (buy at >= +0.20). BULL: IHS is seeing explosive volume today at 17.61x normal while holding near its highs at $8.49, supported by fresh catalysts including a merger agreement extension headline on 2026-12-17 and valuation reports highlighting an earnings discount. The stock has maintained rank 1 across 5 consecutive observations over 120 minutes with a negligible drawdown of only 0.12% from its observed high. This combination of heavy relative volume persistence and active corporate developments provides a strong foundation for near-term momentum continuation. BEAR: Buying IHS today at $8.49 faces immediate failure modes driven by severe volume exhaustion and merger uncertainty. While the fresh 2026-12-17 headline regarding the 'Extension of the End Date under the Merger Agreement' keeps the stock on scanner radar with a massive 17.61x relative volume, the internal momentum metrics show active deterioration with a rel_volume_rate_per_30m collapsing to 0.6615 and a negative price acceleration of -0.2353 percentage points. Furthermore, the stock is showing zero net return since first seen 120 minutes ago and has slipped into a mixed setup with a drawdown from its observed high. Entering here means buying into fading participation while dealing with a prolonged and uncertain merger timeline.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SKIL",
+      "signal": "hold",
+      "confidence": 0.55,
+      "take_profit_pct": 7.81,
+      "stop_loss_pct": 3.12,
+      "reasoning": "net +0.10 = bull 0.85 - bear 0.75 (buy at >= +0.20). BULL: Skillsoft exhibits exceptional intraday momentum, trading up 48.90% to $5.43 with a relative volume of 3.05x normal and sitting +195.30% above its 20-day moving average. The tape displays robust persistence across 12 consecutive observations spanning 330 minutes, achieving an overall return of 24.37% since first seen with zero drawdown from its observed high of $5.435. Furthermore, recent fundamental catalysts provide underlying support, highlighted by Yahoo reporting on December 10, 2026, that Skillsoft raised its fiscal 2027 adjusted EBITDA outlook on cost efficiencies following its Q3 earnings release. BEAR: Buying SKIL at $5.43 after a massive 48.90% day gain and a 195.30% extension from its 20-day moving average exposes a buyer to extreme chasing risk, especially since the primary fundamental catalyst\u2014Skillsoft's Q3 2027 earnings release and upward guidance revision\u2014occurred 7 calendar days prior on December 10, meaning this dramatic repricing is likely reacting to stale news or late-stage retail momentum. Furthermore, the intraday participation shows clear signs of volume exhaustion, with a low relative volume rate of 0.1757 per 30 minutes and a negative price acceleration of -0.7581 percentage points despite 330 minutes of elapsed session time. Entering at the exact observed high of the day with zero drawdown buffer leaves no room for error as late buyers act as exit liquidity for earlier participants.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "IP",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 1.62,
+      "stop_loss_pct": 0.98,
+      "reasoning": "net -0.20 = bull 0.50 - bear 0.70 (buy at >= +0.20). BULL: International Paper presents a persistent tape-only continuation case supported by 12 consecutive scan observations over 330 minutes on 2026-12-17, achieving a 2.18% return since first seen and a 0.0% drawdown from its observed high of $29.295. While fresh same-day headlines on 2026-12-17 mention split analyst views and a fair value trim, they also highlight a potential 24% undervaluation following its spin-off and new renewable power funding. The intraday technical development shows strong resilience with 6 positive observed intervals and a price acceleration of 0.6154 percentage points, confirming persistent buying interest despite below-average relative volume of 0.55x. We trade the confirmed tape persistence while keeping a moderate confidence level due to the mixed fundamental analyst backdrop. BEAR: Buying IP today at $29.30 presents a classic non-confirming volume trap, evidenced by a relative volume of just 0.55x normal and a low rel_volume_rate_per_30m of 0.0517 while the price grinds higher by +2.18% since first seen. Furthermore, the news catalyst on 2026-12-17 features mixed analyst views trimming fair values ('International Paper (IP) Stock Gets Fair Value Trim As Analyst Views Stay Split') alongside skepticism over recent structural changes ('DS Smith plc: Not Enticed By The Spin'). With score momentum actively declining by -0.1084 despite holding rank 3, participation is far too thin to support continuation over a multi-day holding window.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "WOLF",
+      "signal": "buy",
+      "confidence": 0.675,
+      "take_profit_pct": 9.38,
+      "stop_loss_pct": 3.75,
+      "reasoning": "net +0.35 = bull 0.85 - bear 0.50 (buy at >= +0.20). BULL: Wolfspeed is experiencing massive institutional accumulation and positive momentum today, surging 37.25% to $29.70 on a colossal relative volume of 4.97x normal. This explosive price action is directly backed by a major same-session headline on 2026-12-17 announcing a strategic securities purchase agreement and joint development agreement with Micron Technology, Inc. Furthermore, the intraday tape confirms extreme resilience across 12 consecutive observations spanning 330 minutes, maintaining a zero drawdown from its observed high of $29.70 and generating a positive return of 5.6564% since first seen. With strong fundamental catalyst backing and sustained high-volume persistence, WOLF presents a high-conviction momentum buying opportunity. BEAR: Buying WOLF at today's close of $29.70 means chasing an extreme extension of +48.80% above its 20-day moving average on a 37.25% single-day surge backed by 4.97x relative volume. While the primary catalyst\u2014a same-session securities purchase and joint development agreement with Micron Technology\u2014is entirely fresh, the tape already shows early signs of exhaustion with price acceleration dropping to -1.3777 percentage points and a rel-volume rate cooling to 0.2355 per 30 minutes. Entering now leaves a buyer vulnerable to an immediate mean-reversion pullback as the initial euphoria over the Micron headline peaks and profit-taking sets in.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MLKN",
+      "signal": "hold",
+      "confidence": 0.275,
+      "take_profit_pct": 3.16,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.45 = bull 0.40 - bear 0.85 (buy at >= +0.20). BULL: MillerKnoll is seeing massive liquidity today with relative volume at 6.24x its 20-day average, suggesting a high-conviction market re-evaluation following its Fiscal Q2 earnings release. While the price is down significantly, the stock has shown signs of stabilization with positive price acceleration of 0.62% in the most recent interval. With the stock trading 32.55% below its 20-day moving average, it is deeply oversold, providing a classic mean-reversion setup for traders looking for a bounce off today's post-earnings floor. The strong volume confirms that institutional participants are actively absorbing the supply, potentially setting the stage for a short-term recovery as the market digests the Q2 snapshot. BEAR: MLKN is suffering from a massive 21.75% sell-off following a negative fiscal Q2 earnings report released today, leaving the stock trading 32.55% below its 20-day moving average. The momentum data confirms a clear failure mode, with the stock failing to recover from its intraday high and suffering a persistent drawdown of 1.52%. Because the selling pressure is tied directly to poor earnings results that have triggered institutional outflows and high relative volume, attempting to catch a falling knife here offers no technical support or fundamental catalyst for a rebound.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "PPCB",
+      "signal": "hold",
+      "confidence": 0.275,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 3.45,
+      "reasoning": "net -0.45 = bull 0.40 - bear 0.85 (buy at >= +0.20). BULL: PPCB is demonstrating sustained market interest with a 2.26x relative volume surge and a 19.83% gain during today's session, indicating strong institutional or retail participation. Although the price has pulled back from its intraday high, the stock remains 115.96% above its 20-day moving average, signaling a potent shift in momentum that often precedes further volatility in small-cap biotech names. While the catalyst report contains no specific upcoming news to explain the move, the persistence of 12 consecutive observations underscores the structural demand for the stock today. Investors are likely rotating into the name based on the high volume activity, providing a momentum-based setup for a short-term trade. BEAR: PPCB is currently exhibiting clear signs of exhaustion, trading 115.96% above its 20-day moving average while suffering a 14.66% drawdown from its observed session high. The momentum has significantly deteriorated over the last 330 minutes, resulting in a 10.03% loss since it was first flagged and a negative price acceleration of -1.8194%. With no fresh catalysts in the last 24 hours to justify this extreme technical extension, the stock is effectively functioning as exit liquidity for earlier buyers rather than a sustainable breakout.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "KYTX",
+      "signal": "buy",
+      "confidence": 0.7,
+      "take_profit_pct": 11.25,
+      "stop_loss_pct": 4.88,
+      "reasoning": "net +0.40 = bull 0.90 - bear 0.50 (buy at >= +0.20). BULL: KYTX is showing exceptional momentum, reinforced today by an HC Wainwright & Co. analyst reiteration of a $25 price target, which provides significant upside potential from the current $6.28 level. The stock is benefiting from strong institutional interest following the December 15 announcement of FDA acceptance and priority review for Miv-cel. Technically, the stock is demonstrating a 'sustained_continuation' setup with 9 consecutive observations, a 3.56x relative volume increase, and no drawdown from its observed high, signaling powerful buying pressure. With price acceleration at 2.65% and consistent volume expansion, the technical momentum aligns perfectly with the positive regulatory catalyst. BEAR: KYTX is currently trading at a significant 35.99% premium over its 20-day moving average following a two-day reaction to the FDA BLA acceptance news from December 15. The HC Wainwright & Co. reiteration today serves as a catalyst for potential exit liquidity rather than a new fundamental driver, as the core news is already two days old. Furthermore, while the price remains at its observed high, the volume participation is thinning, evidenced by a relative volume rate of only 0.2445 per 30 minutes, indicating that the momentum is increasingly likely to be exhausted as buying interest wanes at these elevated levels.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MEI",
+      "signal": "hold",
+      "confidence": 0.525,
+      "take_profit_pct": 7.5,
+      "stop_loss_pct": 3.44,
+      "reasoning": "net +0.05 = bull 0.80 - bear 0.75 (buy at >= +0.20). BULL: MEI is rallying on significant fundamental news as the company announced an agreement to sell its Hetronic business for approximately $100 million in cash alongside a constructive Analyst/Investor Day held today. The stock is demonstrating high participation with relative volume at 2.34x normal and a sustained 6.82% gain since the first observation. Despite today's 38.1% surge, the stock remains 17.02% below its 20-day moving average, suggesting significant room for mean reversion to the upside as the market digests the improved capital position from the divestiture. The strong volume profile and concrete corporate restructuring catalysts provide a clear fundamental justification for the session's momentum. BEAR: MEI is exhibiting clear signs of chasing and exhaustion, with a 38.10% single-day gain leaving the stock 17.02% below its 20-day moving average, suggesting the move is likely an overreaction to the Hetronic business sale news. The intraday tape shows clear deterioration, as the stock has already drawn down 3.33% from its observed high of $8.10 and has seen a negative return in the most recent interval. Furthermore, the relative volume rate is currently decelerating (-0.0154 change), indicating that market participation is thinning out now that the initial enthusiasm from the Investor Day announcements has been absorbed. Buying at this level creates significant exposure to a mean-reversion move as the market recalibrates the $100M cash sale value against the aggressive intraday price spike.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 1e+08 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "GRAL",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 2.59,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: The significant 8.87% intraday decline presents a tactical entry opportunity following the successful pricing of an upsized $350 million underwritten offering on 2026-12-17, which removes a major overhang on the stock. Despite today's volatility, GRAL maintains strong interest with 4.35x relative volume, suggesting that institutional absorption of the new offering is well underway. The recent FDA approval and positive analyst coverage regarding the 'buy the news' setup suggest that the current price dip is an overreaction to the offering mechanics rather than a fundamental shift in the company's valuation. With the offering now priced, the stock is primed for a reversion toward its 20-day moving average as market participants refocus on the long-term potential of the Galleri platform. BEAR: The stock is currently suffering from the immediate dilutive impact of a fresh, upsized $350 million equity offering announced today, which directly counters the speculative momentum from yesterday's FDA approval news. Evidence of deterioration is clear, with the stock currently sitting 13.11% below its 20-day moving average and experiencing a measurable drawdown of 3.399% from its observed session high. With a relative volume rate per 30 minutes of only 0.2587 and negative price acceleration, the tape confirms that the current selling pressure is systematic as institutional participants digest the new share supply. Buying at this juncture is essentially stepping in front of a supply-side liquidation event where the news of the offering has fundamentally altered the float dynamics.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 3.5e+08 - no matching value in source data",
+        "bear: cited 3.5e+08 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "AGLT",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.6,
+      "reasoning": "net +0.15 = bull 0.85 - bear 0.70 (buy at >= +0.20). BULL: AGLT is showing robust momentum with a 2.18x relative volume spike and a 22.96% gain, supported by a 10-observation track record of sustained, positive development. The stock is reacting positively to recent news, including December 16th reports on the company's growing commercial momentum in physical AI and anticipation for the upcoming Digit 5 showcase at CES 2027. With a drawdown of only 0.1974% from its session high and positive price acceleration of 2.7884 points, the tape indicates consistent buying interest that is currently outpacing market volatility. The stock's position at 53.24% above its 20-day MA confirms a powerful breakout, supported by a broader industry narrative forecasting explosive growth for humanoid robotics through 2030. BEAR: AGLT is suffering from extreme technical overextension, trading 53.24% above its 20-day moving average, which renders the current entry point highly susceptible to a sharp mean-reversion move. Despite the 2.18x relative volume, the lack of any specific, fresh same-session news means this price surge is almost entirely reliant on momentum, with headlines from December 14th already questioning the sustainability of the stock's valuation after a previous 42% jump. With the current drawdown sitting at -0.1974% from the day's high and only 6 of the last 9 observed intervals showing positive returns, the tape is showing early signs of exhaustion that signal a high probability of a local top.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SPWR",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.93,
+      "reasoning": "net +0.00 = bull 0.70 - bear 0.70 (buy at >= +0.20). BULL: SPWR is demonstrating powerful momentum with a 30.43% gain and consistent price acceleration of 6.2165% points, indicating significant buying interest. The stock has shown sustained strength over six consecutive observations, hitting a session high of 6.30 with zero drawdown, supported by 10.2362% total return since being identified. Recent legislative momentum, specifically the December 15th news regarding U.S. representatives introducing legislation to strengthen American solar manufacturing, provides a fundamental tailwind that likely sustains this aggressive breakout. The combination of strong tape behavior and industry-specific policy support makes this a compelling momentum play. BEAR: The 30.43% rally is unsupported by any fresh catalysts, as the most recent news regarding solar manufacturing legislation is already two days old and lacks specific impact on the company. The stock is currently trading 68.22% above its 20-day moving average, a level of extension that significantly increases the probability of a sharp mean-reversion move. Furthermore, the relative volume of 0.34x indicates that this price appreciation is occurring on extremely thin participation, confirming that the move is driven by low-conviction buying rather than sustained institutional interest.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "IAM",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.93,
+      "reasoning": "net -0.05 = bull 0.65 - bear 0.70 (buy at >= +0.20). BULL: IAM is demonstrating exceptional momentum with a 31.60% intraday gain and sustained high volume at 1.42x of its 20-day average. The price action is supported by 7 consecutive observations over 330 minutes, maintaining a significant 9.74% return since the first entry. While the catalyst report contains no specific fundamental driver for today's move, the internal technical strength is clear, with a low drawdown of only 1.27% from its observed high of $25.10 and a positive price acceleration of 1.11% points. This persistent buying interest suggests a strong continuation bias despite the lack of news. BEAR: IAM is currently exhibiting classic exhaustion signals following a +31.60% intraday surge, placing the stock a significant 43.68% above its 20-day moving average. The momentum has clearly stalled, evidenced by a -8.06% return since the previous observation and a drawdown of 1.27% from the observed daily high of $25.10. With no fresh, material catalysts in the news report to justify this massive extension, buyers at current levels are acting as exit liquidity for earlier participants as the price action transitions into a mean-reversion phase.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "GOOGM",
+      "signal": "hold",
+      "confidence": 0.525,
+      "take_profit_pct": 2.62,
+      "stop_loss_pct": 1.65,
+      "reasoning": "net +0.05 = bull 0.55 - bear 0.50 (buy at >= +0.20). BULL: GOOGM is displaying significant institutional accumulation today, evidenced by massive relative volume of 4.96x its 20-day average and a strong 4.52% gain. Market sentiment is shifting positively toward the stock, as highlighted by the December 17 headline 'Alphabet: Why Its Nearly 8% Preferred Dividend Is A Strong Buy,' which provides a fundamental anchor for this price action. Despite the volatility, the stock is holding at its session highs, indicating sustained buying pressure throughout the day. This combination of heavy volume, specific analyst recognition of its dividend value, and price strength suggests momentum is likely to persist into the next session. BEAR: The stock is currently trading at a 4.96x relative volume surge with a 4.52% gain, yet this move coincides with conflicting news headlines that suggest substantial headwinds, specifically the Morningstar report warning that AI Capex growth is set to slow significantly. Entering at these levels means chasing a move that lacks clear fundamental consensus, as investors weigh high dividend appeal against long-term structural spending cuts. With price action pinned near the daily high of 41.891 and no further intraday support to confirm the momentum, the risk of a mean-reversion move is elevated following such a concentrated volume spike. Buying at this point leaves little room for upside if the AI growth concerns begin to dominate the narrative over the dividend enthusiasm.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MRNA",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 5.31,
+      "stop_loss_pct": 2.81,
+      "reasoning": "net -0.05 = bull 0.70 - bear 0.75 (buy at >= +0.20). BULL: Moderna is experiencing a significant catalyst-driven breakout as evidenced by today's 12.25% surge on positive bladder cancer vaccine data. Despite a pullback from intraday highs, the stock maintains exceptionally high relative volume at 3.77x the 20-day average, signaling strong institutional interest and persistence in the move. The positive news regarding the oncology pipeline provides a fundamental justification for the momentum, positioning the stock to capitalize on renewed investor confidence in its broader therapeutic platform. With the stock trading 7.28% above its 20-day moving average, it is demonstrating robust technical strength that suggests the current rally has the fuel to extend further. BEAR: MRNA is currently displaying clear signs of exhaustion, with a significant 10.8% drawdown from its observed high of $277.86 despite the initial optimism surrounding the bladder cancer vaccine news. The momentum data confirms a worsening profile, evidenced by a 5.87% decline from the first observed price and a negative price acceleration of -2.67%. Furthermore, the stock's rank has deteriorated from 10 to 14, indicating that the retail and institutional interest that fueled the morning gap-up is actively fading as the session progresses. Buying at these levels ignores the measurable intra-day distribution, as the 12.23% daily gain is being aggressively sold into by market participants.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "DMRA",
+      "signal": "hold",
+      "confidence": 0.45,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.93,
+      "reasoning": "net -0.10 = bull 0.60 - bear 0.70 (buy at >= +0.20). BULL: DMRA is demonstrating significant resilience as it successfully navigates a major $250 million underwritten public offering announced today, December 17. Despite the dilution typically associated with such offerings, the stock is trading up 5.26% on elevated relative volume of 3.45x, indicating strong institutional absorption of the newly issued shares. Momentum remains constructive with the stock holding a 1.64% gain since its first observation today and maintaining positive interval performance in 4 out of 5 checks, suggesting that the market is viewing this capital raise as a validator for the company's blood cancer program rather than a negative. This ability to command a premium despite increased supply creates a compelling technical setup for continued near-term momentum. BEAR: Buying DMRA at this level is essentially chasing a move that is already extended 26.44% above its 20-day moving average. The recent $250 million public offering announcement on 2026-12-17 creates immediate supply pressure, which typically acts as a cap on further gains in the near term. The intraday momentum is showing clear signs of exhaustion, evidenced by a rank decline from 14 to 15 and a current drawdown of 0.7379% from the observed intraday high of $33.88. Entering now ignores these signs of price fatigue and the dilutive reality of the same-day offering news.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 2.5e+08 - no matching value in source data",
+        "bear: cited 2.5e+08 - no matching value in source data"
+      ]
+    }
+  ],
+  "execution_report": [
+    {
+      "symbol": "IHS",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "SKIL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "IP",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "WOLF",
+      "action": "skipped",
+      "reason": "position size cap exceeded, skipped: 1 share at $29.17 > current cash-based budget ($0.50)"
+    },
+    {
+      "symbol": "MLKN",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "PPCB",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "KYTX",
+      "action": "skipped",
+      "reason": "bid/ask spread too wide: 12.38% (bid $6.29, ask $7.12); 1% max"
+    },
+    {
+      "symbol": "MEI",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "GRAL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "AGLT",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "SPWR",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "IAM",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "GOOGM",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "MRNA",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "DMRA",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    }
+  ]
+}

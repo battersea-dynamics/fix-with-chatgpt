@@ -1,0 +1,1259 @@
+{
+  "date": "2026-12-17",
+  "events": [
+    {
+      "at_et": "2026-12-17T07:46:24-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-17T08:52:21-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 1
+      }
+    },
+    {
+      "at_et": "2026-12-17T09:31:40-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "ACN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARRY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNTX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CVX",
+            "reason": "bid/ask spread too wide: 10.33% (bid $184.94, ask $205.08); 1% max"
+          },
+          {
+            "symbol": "HCAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LEN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TEM",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T10:22:50-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1016.json",
+        "shortlist": [
+          "IP",
+          "PPCB",
+          "WOLF",
+          "SKIL",
+          "MLKN",
+          "BNAI",
+          "MRNA",
+          "USDE",
+          "MEI",
+          "HCAI",
+          "GRAL",
+          "CIFR",
+          "IAM",
+          "KYTX",
+          "FBYD"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USDE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HCAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CIFR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FBYD",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T10:55:40-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1046.json",
+        "shortlist": [
+          "PPCB",
+          "IP",
+          "WOLF",
+          "SKIL",
+          "MLKN",
+          "MRNA",
+          "GRAL",
+          "USDE",
+          "HCAI",
+          "MEI",
+          "KMX",
+          "IAM",
+          "FBYD",
+          "SHAZ",
+          "KYTX"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "bid/ask spread too wide: 3.18% (bid $271.00, ask $279.77); 1% max"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USDE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HCAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMX",
+            "reason": "bid/ask spread too wide: 2.76% (bid $57.48, ask $59.09); 1% max"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FBYD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SHAZ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T11:22:09-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1116.json",
+        "shortlist": [
+          "SKIL",
+          "IP",
+          "WOLF",
+          "PPCB",
+          "MLKN",
+          "MRNA",
+          "GRAL",
+          "MEI",
+          "USDE",
+          "HCAI",
+          "KMX",
+          "BNAI",
+          "FBYD",
+          "IAM",
+          "AGLT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USDE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HCAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FBYD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T11:52:51-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1146.json",
+        "shortlist": [
+          "SKIL",
+          "IP",
+          "WOLF",
+          "PPCB",
+          "MLKN",
+          "MRNA",
+          "GRAL",
+          "MEI",
+          "AGLT",
+          "KYTX",
+          "BNAI",
+          "IAM",
+          "USDE",
+          "KMX",
+          "HCAI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "bid/ask spread too wide: 3.80% (bid $271.00, ask $281.50); 1% max"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "bid/ask spread too wide: 14.35% (bid $6.92, ask $7.99); 1% max"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "bid/ask spread too wide: 14.69% (bid $5.99, ask $6.94); 1% max"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USDE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HCAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T12:22:33-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1216.json",
+        "shortlist": [
+          "SKIL",
+          "WOLF",
+          "IP",
+          "PPCB",
+          "MLKN",
+          "MRNA",
+          "GRAL",
+          "MEI",
+          "AGLT",
+          "KYTX",
+          "USDE",
+          "KMX",
+          "DMRA",
+          "BNAI",
+          "HCAI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "bid/ask spread too wide: 5.27% (bid $28.45, ask $29.99); 1% max"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "position size cap exceeded, skipped: 1 share at $5.99 > current cash-based budget ($0.50)"
+          },
+          {
+            "symbol": "USDE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMX",
+            "reason": "bid/ask spread too wide: 2.20% (bid $55.34, ask $56.57); 1% max"
+          },
+          {
+            "symbol": "DMRA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HCAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T12:51:45-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1246.json",
+        "shortlist": [
+          "SKIL",
+          "WOLF",
+          "IP",
+          "MLKN",
+          "PPCB",
+          "MEI",
+          "MRNA",
+          "GRAL",
+          "KYTX",
+          "AGLT",
+          "USDE",
+          "DMRA",
+          "IAM",
+          "KMX",
+          "BNAI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "position size cap exceeded, skipped: 1 share at $6.01 > current cash-based budget ($0.50)"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USDE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DMRA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T13:21:35-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1316.json",
+        "shortlist": [
+          "SKIL",
+          "IP",
+          "WOLF",
+          "MLKN",
+          "PPCB",
+          "MEI",
+          "MRNA",
+          "GRAL",
+          "KYTX",
+          "AGLT",
+          "USDE",
+          "DMRA",
+          "KMX",
+          "IAM",
+          "SPWR"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USDE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DMRA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMX",
+            "reason": "position size cap exceeded, skipped: 1 share at $56.77 > current cash-based budget ($0.50)"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T13:51:31-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1346.json",
+        "shortlist": [
+          "IHS",
+          "SKIL",
+          "IP",
+          "WOLF",
+          "MLKN",
+          "PPCB",
+          "MEI",
+          "GRAL",
+          "MRNA",
+          "AGLT",
+          "KYTX",
+          "SPWR",
+          "IAM",
+          "USDE",
+          "DMRA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IHS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "position size cap exceeded, skipped: 1 share at $6.02 > current cash-based budget ($0.50)"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USDE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DMRA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T14:21:21-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1416.json",
+        "shortlist": [
+          "IHS",
+          "SKIL",
+          "IP",
+          "WOLF",
+          "MLKN",
+          "PPCB",
+          "KYTX",
+          "MEI",
+          "GRAL",
+          "MRNA",
+          "AGLT",
+          "IAM",
+          "SPWR",
+          "USDE",
+          "KMX"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IHS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "bid/ask spread too wide: 13.53% (bid $6.20, ask $7.10); 1% max"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USDE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMX",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T14:51:11-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1446.json",
+        "shortlist": [
+          "IHS",
+          "SKIL",
+          "IP",
+          "WOLF",
+          "MLKN",
+          "PPCB",
+          "KYTX",
+          "MEI",
+          "GRAL",
+          "AGLT",
+          "IAM",
+          "MRNA",
+          "SPWR",
+          "KMX",
+          "USDE"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IHS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "position size cap exceeded, skipped: 1 share at $29.11 > current cash-based budget ($0.50)"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "position size cap exceeded, skipped: 1 share at $6.14 > current cash-based budget ($0.50)"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "bid/ask spread too wide: 5.13% (bid $7.60, ask $8.00); 1% max"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMX",
+            "reason": "bid/ask spread too wide: 6.28% (bid $55.20, ask $58.78); 1% max"
+          },
+          {
+            "symbol": "USDE",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T15:21:29-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1516.json",
+        "shortlist": [
+          "IHS",
+          "SKIL",
+          "IP",
+          "WOLF",
+          "MLKN",
+          "PPCB",
+          "KYTX",
+          "MEI",
+          "GRAL",
+          "MRNA",
+          "AGLT",
+          "IAM",
+          "SPWR",
+          "DMRA",
+          "KMX"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IHS",
+            "reason": "position size cap exceeded, skipped: 1 share at $8.51 > current cash-based budget ($0.50)"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "bid/ask spread too wide: 2.45% (bid $29.07, ask $29.79); 1% max"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "position size cap exceeded, skipped: 1 share at $6.13 > current cash-based budget ($0.50)"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DMRA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KMX",
+            "reason": "position size cap exceeded, skipped: 1 share at $57.04 > current cash-based budget ($0.50)"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T15:51:26-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-17/shortlist_1546.json",
+        "shortlist": [
+          "IHS",
+          "SKIL",
+          "IP",
+          "WOLF",
+          "MLKN",
+          "PPCB",
+          "KYTX",
+          "MEI",
+          "GRAL",
+          "AGLT",
+          "SPWR",
+          "IAM",
+          "GOOGM",
+          "MRNA",
+          "DMRA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "IHS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WOLF",
+            "reason": "position size cap exceeded, skipped: 1 share at $29.17 > current cash-based budget ($0.50)"
+          },
+          {
+            "symbol": "MLKN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KYTX",
+            "reason": "bid/ask spread too wide: 12.38% (bid $6.29, ask $7.12); 1% max"
+          },
+          {
+            "symbol": "MEI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRAL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GOOGM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MRNA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DMRA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-17T15:51:26-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}

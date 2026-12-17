@@ -1,0 +1,238 @@
+{
+  "generated_at": "2026-12-17T11:22:09-05:00",
+  "submit": true,
+  "decisions": [
+    {
+      "symbol": "SKIL",
+      "signal": "hold",
+      "confidence": 0.525,
+      "take_profit_pct": 7.8,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net +0.05 = bull 0.75 - bear 0.70 (buy at >= +0.20). BULL: Skillsoft (SKIL) is demonstrating immense short-term momentum, surging +38.36% on the session to trade at $5.05 with relative volume at 1.60x normal and sitting +174.38% above its 20-day MA. The tape confirms persistent buyers across three consecutive observations over 60 minutes, showing a 15.56% return since first seen, a rank improvement from 4th to 1st, and zero drawdown from the observed high of $5.05. Furthermore, recent fundamental tailwinds back this explosive price action, highlighted by a Yahoo headline on 2026-12-10 noting that Skillsoft raised its fiscal 2027 adjusted EBITDA outlook on cost efficiencies. BEAR: Buying SKIL today at $5.05 means chasing an extreme extension sitting 174.38% above its 20-day moving average following a 38.36% single-day surge. The primary fundamental catalyst\u2014the Q3 2027 earnings call and the guidance raise on cost efficiencies reported via Yahoo\u2014is now seven calendar days old (days_from_session: -7), meaning the market is reacting to stale news that is fully priced in. Furthermore, the momentum metrics show explicit signs of volume deceleration with a relative volume rate per 30-minute interval of just 0.3191, demonstrating that participation is actively fading while the price is stretched. Entering at this level exposes the buyer to severe mean-reversion risk as late momentum chasers become the exit liquidity for earlier participants.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "IP",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 1.88,
+      "stop_loss_pct": 1.12,
+      "reasoning": "net +0.00 = bull 0.50 - bear 0.50 (buy at >= +0.20). BULL: International Paper presents a compelling value-driven opportunity backed by same-session persistence, having logged 3 consecutive observations over 60 minutes with a return since first seen of plus 1.4475 percent and a tightly controlled drawdown of only 0.2852 percent from its observed high of $29.1682. Fresh catalysts on 2026-12-17 explicitly highlight market debate around a 24 percent undervaluation following recent corporate restructuring and renewable power funding additions. Although relative volume is thin at 0.26x normal, the price action demonstrates admirable resilience and minor upside momentum off the $29.09 print. This sets up a favorable short-term swing trade targeting the recent high structure. BEAR: Buying IP today means entering a stagnant setup characterized by abysmally low participation, with relative volume at 0.26x normal and a per-30-minute volume rate of just 0.0309. The tape shows measurable short-term deterioration including a negative return since the previous scan (-0.2852%), a sharp price acceleration drop of -2.0229 percentage points, and a drawdown from the observed high. Furthermore, fresh same-session headlines from 2026-12-17 highlighting a fair value trim, split analyst views, and post-spin-off confusion offer conflicting signals that fail to provide any clear upside catalyst to sustain buying pressure.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "WOLF",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 6.5,
+      "stop_loss_pct": 2.93,
+      "reasoning": "net -0.05 = bull 0.65 - bear 0.70 (buy at >= +0.20). BULL: WOLF is displaying exceptional explosive momentum today, surging 35.91% to close at $29.41 on massive relative volume of 3.42x normal and sitting 47.34% above its 20-day moving average. The tape confirms persistent buying pressure across 3 consecutive scans over 60 minutes, with a strong return of 4.6247% since first seen and a negligible drawdown of just -0.2036% from its observed high of $29.47. While the company's recent news consists of industry forecasts like the December 14 report highlighting the Silicon Carbide Power Semiconductor Market growing to $10.26 Billion by 2031, the tape-only confirmation provides robust short-term backing for continuation over the coming hours. With strong volume participation and tight consolidation near session highs, the setup justifies entering long with strict risk controls. BEAR: WOLF is trading 47.34% above its 20-day moving average following a massive 35.91% single-day surge backed by no direct company-specific fresh catalyst, relying instead on a generalized sector forecast headline from December 14th. The same-session momentum history reveals measurable deterioration, evidenced by negative price acceleration of -5.04 percentage points and a fading relative volume rate of 0.3691 per 30 minutes alongside a negative return of -0.20% since the previous scan. Buying at these severely extended levels means chasing a move where momentum is already decelerating from its observed high of $29.47.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 1.026e+10 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "PPCB",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 2.59,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: PPCB is surging +30.85% on the day to $4.75, trading at 2.02x relative volume and +135.81% above its 20-day moving average. The catalyst report contains no specific fundamental news explaining the move, as headlines from Benzinga and ChartMill on 2026-12-15 and 2026-12-16 only reference general after-market or top gainer status. Although momentum shows three consecutive observations with a drawdown of 6.81% from the observed high of $5.0975 and negative return since first seen, the heavy volume and massive distance from the 20-day MA confirm intense trading interest. Because the news is missing and recent price development shows retracement, this is a tape-only momentum play. BEAR: PPCB presents a severe chasing and deterioration hazard, trading at $4.75 which is an extreme +135.81% away from its 20-day moving average. The same-session momentum history confirms clear fading, with rank dropping from 1 to 4, a 6.819% drawdown from its observed high of $5.0975, and a negative return of -6.819% since the previous scan. Furthermore, volume participation is actively drying up, evidenced by a low rel_volume_rate_per_30m of 0.1176 and a negative rate change of -0.2102. The lack of any fresh, fundamental company-specific catalyst in the last 7 days leaves this momentum entirely unanchored, relying purely on lagging Benzinga and ChartMill roundups from December 15 and 16 that indicate the move is already fully exposed and maturing.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MLKN",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: MillerKnoll is experiencing a sharp sell-off down 22.63% to $12.80 on 2026-12-17 following its Fiscal Q2 Earnings Snapshot and related pre-market moving headlines on the same session. Despite the severe drop and a -33.31% distance from its 20-day MA, volume is heavily elevated at 2.65x normal, indicating an aggressive flush-out event that frequently precedes oversold relief bounces. The momentum history shows 3 consecutive scans over 60 minutes with a moderate observed high of $13.15 and a limited drawdown of only -2.62% from that high, showing initial stabilization after the news-driven gap down. While the earnings reaction has dragged the stock lower alongside peers like Lennar, the heavy capitulation volume creates a compelling mean-reversion setup for a short-term holding period. BEAR: MillerKnoll is down 22.63% on the session to $12.80 following fresh same-session earnings headlines including 'MillerKnoll: Fiscal Q2 Earnings Snapshot' and mentions alongside downbeat peers like Lennar. The supplied history confirms ongoing deterioration across its short-term observations, showing a 2.62% drawdown from its observed high and negative returns across intervals as relative volume slows to a 0.51x 30-minute rate. Catching this falling knife exposes a long buyer to severe continuation risk as the post-earnings selloff digests fresh downward momentum.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MRNA",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 7.8,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net +0.15 = bull 0.85 - bear 0.70 (buy at >= +0.20). BULL: Moderna surges 25.62% today backed by major catalyst headlines on 2026-12-17, including the Merck cancer vaccine meeting interim efficacy targets in bladder cancer and showing multi-indication promise. The momentum is heavily confirmed by exceptional volume with a relative volume of 2.38x normal and three consecutive observations showing strong persistence with a 5.3591% return since first seen and 0.0% drawdown from the observed high of $277.40. With the stock trading 20.08% above its 20-day moving average and holding its high rank without pullback, the intense buying pressure creates a compelling window to ride further upside over the coming hours to days. BEAR: Buying MRNA at $277.40 after a 25.62% single-day surge driven by fresh same-session headlines like 'Moderna Rockets on a Win Against Bladder Cancer' exposes an immediate chasing vulnerability. The stock is already trading 20.08% above its 20-day moving average, meaning the entire Phase II UC cancer vaccine enthusiasm is fully realized and priced into the opening session. Furthermore, internal momentum data shows severe participation cooling with rel_volume_rate_per_30m dropping to 0.3335 and rel_volume_rate_change falling by -0.1013, indicating that fresh volume is rapidly drying up. With price acceleration dropping sharply by -4.8995 percentage points over the interval snapshots, new buyers stepping in here are serving as exit liquidity for early session participants.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "GRAL",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.3,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: GRAL is experiencing heavy trading activity with relative volume at 2.66x normal alongside fresh headlines regarding its upsized $350 million underwritten offering and recent FDA approval for Galleri. Despite the day's 7.84% drop, momentum history shows 3 consecutive scans with positive price acceleration of 2.85 percentage points and a return since previous of 0.2751%. The recent sell-the-rumor, buy-the-news rating upgrade from SeekingAlpha on 2026-12-16 combined with strong institutional offering participation sets up a compelling dip-buying opportunity for a short-term rebound toward recent highs. BEAR: GRAL faces severe dilution pressure following the same-session 2026-12-17 headline announcing the pricing of an upsized $350 million underwritten offering of common stock and pre-funded warrants. This fresh capital raise directly follows a volatile period where the stock previously jumped on Galleri approval news, leaving the current price down 7.84% on the day at $91.54 and sitting 12.13% below its 20-day moving average. Furthermore, the supplied 30-minute interval data shows volume participation fading with a rel_volume_rate_per_30m of just 0.291 alongside a negative relative volume rate change of -0.2315, confirming that buyers are exhausted while digesting heavy equity supply.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 3.5e+08 - no matching value in source data",
+        "bear: cited 3.5e+08 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "MEI",
+      "signal": "hold",
+      "confidence": 0.55,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.6,
+      "reasoning": "net +0.10 = bull 0.80 - bear 0.70 (buy at >= +0.20). BULL: MEI is rallying hard today with a 27.25% day change, backed by major fresh catalysts including an Investor Day and an agreement announced on 2026-12-17 to sell its Hetronic business to Allgon for ~$100M in cash. The momentum is further reinforced by 3 consecutive observations, an improving rank from 10 to 8, a positive score change of 1.0696, and a minimal drawdown of just -1.5689% from its observed high of $7.33. This combination of strong corporate catalysts and persistent intraday market strength provides an excellent setup to buy the momentum now. BEAR: MEI is up 27.25% on the session following multiple fresh same-session catalysts including an Investor Day, financial outlook, and an agreement to sell its Hetronic business to Allgon for ~$100M in cash. However, buying here faces concrete chasing risks given that the stock is trading 23.54% below its 20-day moving average and has already suffered a 1.57% drawdown from its observed high of $7.33 within just 60 minutes of first observation. Furthermore, relative volume is weak at 0.83x normal with a low rel_volume_rate_per_30m of 0.1965, showing that participation is not confirming the massive intraday percentage jump. Entering a long position after a +27% gap reaction on sub-par volume while the price has already retreated from its session high creates an unappealing risk-reward setup.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "USDE",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 4.6,
+      "stop_loss_pct": 2.59,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: USDE is showing powerful upside momentum with a 16.97% day change and a relative volume of 1.48x normal at a price of $5.17, supported by three consecutive observations and 60 minutes of sustained presence on the scanner. The catalyst report features same-session coverage including a Benzinga headline noting it is moving in pre-market session trading alongside a company statement acknowledging unusual trading activity. Although same-session momentum shows a minor pullback with a 4.61% drawdown from its observed high of $5.42, the elevated relative volume and strong 24.32% distance from its 20-day moving average provide a solid foundation for further upside continuation. Entering at this level captures an active mover with proven intraday participation and clear volatility to support a quick swing trade. BEAR: USDE presents a textbook chasing trap following its +16.97% day change and 24.32% extension above its 20-day MA. The same-session momentum history confirms sharp deterioration, showing consecutive declines of -3.36% and -4.61% from its observed high of $5.42 over a 60-minute span alongside worsening rank and score changes. Furthermore, the fresh same-session Benzinga headline completely undercuts the rally by revealing that the company announced no material development in its business and affairs to justify the unusual trading activity. Buying today means stepping directly in front of an active pullback where the volume pace has already slowed to 0.27x and the headline catalyst is a management denial of fundamental news.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "HCAI",
+      "signal": "hold",
+      "confidence": 0.35,
+      "take_profit_pct": 3.12,
+      "stop_loss_pct": 1.88,
+      "reasoning": "net -0.30 = bull 0.45 - bear 0.75 (buy at >= +0.20). BULL: HCAI is featuring in the premarket stock mover headlines for December 17, 2026, indicating active market attention on the name today. On the tape, it shows 3 consecutive observations and positive recent development with a 2.38% return since the previous scan. The drawdown from its observed high of $2.59 is tightly contained at just 0.39%, showing resilience near session peaks despite an overall down day. With price acceleration at 5.08 percentage points, a short-term bounce play is supported by immediate momentum persistence. BEAR: HCAI is flashing severe volume non-confirmation alongside negative session deterioration, down -29.12% on the day to $2.58 with a relative volume of just 0.28x normal. The same-session momentum history reveals clear signs of exhaustion, with the rank worsening from 9 to 10 and a negative score change of -1.0095 over the observed interval. Furthermore, the fresh same-session headlines from ChartMill and Benzinga on Dec. 17, 2026, identify the stock as a premarket loser, meaning the downward pressure is recognized and ongoing rather than offering a low-risk dip-buying opportunity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "KMX",
+      "signal": "hold",
+      "confidence": 0.55,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.6,
+      "reasoning": "net +0.10 = bull 0.80 - bear 0.70 (buy at >= +0.20). BULL: CarMax is surging +16.43% today following its Q3 fiscal 2027 earnings release on 2026-12-17, where reported adj. EPS of $0.76 and sales of $6.680B significantly beat estimates. This fundamental catalyst is backed by solid intraday persistence, showing 2 consecutive observations and a positive return of +0.75% since being first seen 30 minutes prior. With zero drawdown from its observed high of $57.54 and relative volume at 1.09x normal, buying momentum is firmly supported by fundamental outperformance and immediate price confirmation. BEAR: KMX is surging 16.43% today following fresh Q3 earnings reports released on 2026-12-17, showing an EPS beat of $0.76 against $0.44 estimates. However, buying at $57.54 places the stock 13.97% above its 20-day moving average on a relative volume rate of just 0.207 per 30m, indicating that participation is failing to confirm the magnitude of the gap-up. With the primary earnings catalyst now fully public and the stock trading at its intraday high with zero drawdown so far, entering at this stretched extension leaves little marginal buying power to sustain the upside over a short-term holding window. The combination of an exhaustion gap following a binary event and weak volume velocity makes chasing this move highly vulnerable to an immediate mean-reversion fade.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BNAI",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.60 = bull 0.25 - bear 0.85 (buy at >= +0.20). BULL: BNAI is showing strong intraday momentum with a day change of +20.36% and trading at $17.44, sitting 53.20% above its 20-day moving average. The catalyst report contains no news, earnings, or dividends, meaning this move is driven purely by technical tape action rather than a specific fundamental headline. The momentum history shows only 2 observations with a drawdown of 4.386% from the observed high of $18.24, lacking the consecutive scans and volume confirmation required for a robust multi-leg setup. Given the thin evidence and unconfirmed participation with a relative volume of just 0.22x, this is a tape-only momentum trade with significant uncertainty. BEAR: Buying BNAI at $17.44 carries severe volume-rejection risk, sitting 53.20% above its 20-day moving average on a relative volume of just 0.22x normal, meaning participation has completely dried up while the price remains stretched. Furthermore, the same-session history shows measurable deterioration with a 4.386% drawdown from its observed high of $18.24 just 60 minutes after being first seen, alongside zero positive observed intervals. The catalyst report is completely empty with zero news or events to justify a +20.36% day change, leaving buyers to support an unconfirmed spike without any fundamental backing. This combination of fading volume pace, immediate session drawdown, and a complete absence of a news catalyst makes chasing this entry extremely dangerous.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "FBYD",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: FBYD shows powerful momentum with a +14.97% day change and sitting at $6.76, currently trading +55.30% above its 20-day moving average. The intraday tape confirms persistence across 3 consecutive scans over 60 minutes, featuring a price acceleration of +3.15% points and zero drawdown from its observed high of $6.76. There is nothing in the catalyst report specifically explaining or supporting this move, as recent headlines only reference general industrials sector movement from December 10, 14, and 16. However, the tape-only persistence independently supports buying continuation given the strong positive development and lack of selling pressure. BEAR: Buying FBYD at $6.76 means chasing an extreme extension sitting 55.30% above its 20-day moving average on a day change of +14.97%, while participation actively collapses with a relative volume of just 0.70x and a stagnant rel_volume_rate_per_30m of 0.0501. The momentum history shows clear deterioration across its 60-minute tracking window, managing only one positive observed interval out of two with zero rank improvement from rank 13. Furthermore, the available news consists entirely of stale generalized roundup headlines like Benzinga's Wednesday 12 Industrials Stocks Moving In Wednesday's After-Market Session from 1 day prior, providing no fresh fundamental catalyst to justify chasing this stretched price.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "IAM",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: IAM is demonstrating robust intraday persistence with 3 consecutive observations and positive price development, registering a +20.98% day change and sitting directly at its observed high of $22.78 with 0.0% drawdown. The momentum history shows steady accumulation with a return since first seen of +0.8853% over 60 minutes and positive observed intervals. While the catalyst report contains no fundamental news explaining the move other than a generic Benzinga healthcare mention from 2026-12-16, the tape-only persistence independently confirms strong buying interest despite a lower relative volume of 0.67x normal. The stock trades +32.08% above its 20-day moving average, confirming strong overhead momentum for a short-term continuation trade. BEAR: Buying IAM at $22.78 today exposes a severe volume-confirmation failure, with relative volume running at just 0.67x normal and a low rel_volume_rate_per_30m of 0.183 despite a 20.98% day change. The stock is heavily extended, sitting 32.08% above its 20-day moving average, while momentum visibly decelerates with price acceleration dropping by -0.6206 percentage points and rank slipping from 12 to 14. Furthermore, the only available news is a stale after-market mention from Benzinga 1 calendar day before the session, leaving this outsized advance completely unsupported by fresh catalysts and highly vulnerable to swift mean reversion.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "AGLT",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 6.5,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net -0.20 = bull 0.50 - bear 0.70 (buy at >= +0.20). BULL: AGLT is showing powerful upside momentum, up +15.13% on the day to trade at $11.84 and sitting 43.48% above its 20-day moving average. This price action is supported by strong recent catalysts, including a headline on December 16, 2026 highlighting growing commercial momentum and advances in physical AI, alongside plans to showcase the Digit 5 humanoid robot at CES 2027. Despite a single observation history limiting intraday confirmation metrics, the broader sector forecast and continuous news flow create strong tailwinds for continued upside over the next few days. BEAR: AGLT is trading at $11.84, sitting 43.48% above its 20-day moving average while suffering from volume not confirming the move, evidenced by a sub-par relative volume of 0.86x normal. The recent surge is chasing headlines from December 14\u201316, including 'Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI', meaning this news is 1 to 3 days old and already priced in. Furthermore, prior Yahoo headlines explicitly question whether the stock can justify its price after previous jumps, highlighting lingering valuation concerns. Buying into this extended setup with fading volume participation creates a vulnerable entry for a short-term hold.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ],
+  "execution_report": [
+    {
+      "symbol": "SKIL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "IP",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "WOLF",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "PPCB",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "MLKN",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "MRNA",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "GRAL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "MEI",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "USDE",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "HCAI",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "KMX",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "BNAI",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "FBYD",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "IAM",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "AGLT",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    }
+  ]
+}
