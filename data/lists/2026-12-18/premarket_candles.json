@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-18T08:48:33-05:00",
+  "session_date": "2026-12-18",
+  "reads": {
+    "WGO": {
+      "symbol": "WGO",
+      "pattern": "continuation",
+      "bias": "bearish",
+      "conviction": 0.85
+    },
+    "DRI": {
+      "symbol": "DRI",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.85
+    },
+    "GTE": {
+      "symbol": "GTE",
+      "pattern": "reversal",
+      "bias": "bullish",
+      "conviction": 0.7
+    },
+    "NEXT": {
+      "symbol": "NEXT",
+      "pattern": "reversal",
+      "bias": "bullish",
+      "conviction": 0.7
+    },
+    "TROO": {
+      "symbol": "TROO",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.85
+    },
+    "BB": {
+      "symbol": "BB",
+      "pattern": "reversal",
+      "bias": "bearish",
+      "conviction": 0.7
+    },
+    "NKE": {
+      "symbol": "NKE",
+      "pattern": "reversal",
+      "bias": "bearish",
+      "conviction": 0.85
+    },
+    "U": {
+      "symbol": "U",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.85
+    },
+    "WOLF": {
+      "symbol": "WOLF",
+      "pattern": "exhaustion",
+      "bias": "bearish",
+      "conviction": 0.7
+    },
+    "FIG": {
+      "symbol": "FIG",
+      "pattern": "continuation",
+      "bias": "bearish",
+      "conviction": 0.7
+    },
+    "CCL": {
+      "symbol": "CCL",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.7
+    },
+    "AMC": {
+      "symbol": "AMC",
+      "pattern": "continuation",
+      "bias": "bullish",
+      "conviction": 0.7
+    }
+  }
+}

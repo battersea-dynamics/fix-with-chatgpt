@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-12-18T08:52:01-05:00",
+  "decisions": [
+    {
+      "symbol": "AMC",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net -0.20 = bull 0.50 - bear 0.70 (buy at >= +0.20). BULL: AMC enters the open following negative headlines regarding 'Avengers: Doomsday' reviews on December 17, but is counterbalanced by a Barchart '100%' Buy Opinion on December 16. Despite a flat-to-slightly-negative gap of -0.27%, volume is heavily elevated at 484,966 shares, representing 4.05x the baseline average. The candle structure reads as a continuation with a 0.7 conviction, suggesting that heavy underlying accumulation is absorbing recent negative sentiment. Buying the open capitalizes on this heavy relative volume holding the line near yesterday's close. BEAR: Buying AMC at today's open is a clear trap given that the pre-market price sits at $3.64, essentially flat with a -0.27% gap down despite 484,966 shares of volume. The primary fundamental headline from December 17, 'Rotten 'Avengers: Doomsday' Reviews Lash Walt Disney, AMC Shares', provides a direct macro headwind that undercuts the candle agent's bullish continuation bias. Because the pre-market price has failed to build any upward momentum following this negative review coverage, the thin tape is simply acting as exit liquidity before opening auction real volume takes over. This sets up a classic gap fade failure mode where the pre-market strength is entirely absent and the initial open risks dropping aggressively away from yesterday's $3.65 close.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BB",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: The BlackBerry headline from 2026-12-18 regarding shares falling 3.5% due to fourth-quarter revenue guidance misses despite a Q3 earnings beat creates an overdone negative reaction that heavy pre-market volume of 626,691 shares (5.60x baseline) is actively absorbing. While the candle structure reads bearish with a 0.7 conviction reversal pattern, the sheer weight of liquidity indicates institutional digestion of the guidance news rather than unstructured panic. Buying the open here banks on an exhaustion flush following the Q3 earnings and forward-looking commentary on Nvidia and Qualcomm opportunities, setting up a sharp mean-reversion bounce as weak hands exit. The elevated volume footprint proves genuine participation, offering a tactical risk-reward window for a bounce off support. BEAR: BlackBerry is gapping down 4.44% to $11.19 on 5.60x baseline volume, driven directly by the 2026-12-18 headline revealing that fourth-quarter revenue guidance missed estimates despite a Q3 earnings beat. The candle agent flags an explicit reversal structure with a bearish bias and 0.7 conviction, confirming an exhaustion structure where selling pressure is already peaking in the pre-market tape rather than initiating a durable trend. Buying this gap risks an opening-auction reversal as real market-open liquidity absorbs the initial panic over the Q4 guide, leaving pre-market short-sellers vulnerable to a bounce or making the open a trap. Because the guidance miss is fully transparent and priced into the pre-market print, chasing the gap down at the open offers poor risk-reward.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CCL",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 2.62,
+      "stop_loss_pct": 1.35,
+      "reasoning": "net +0.15 = bull 0.65 - bear 0.50 (buy at >= +0.20). BULL: Carnival displays a notable pre-market volume of 215,393 shares, running at 4.42x its baseline average despite a minor -0.61% negative gap. The Yahoo headline from 2026-12-18 highlighting that Carnival earnings can send cruise stocks sailing higher into 2027 provides a strong fundamental backdrop that helps absorb the broader market weakness seen in futures. Furthermore, the candle agent assigns a bullish continuation structure with a 0.7 conviction, suggesting that buyers are willing to step in and defend the price ahead of the catalyst. This combination of heavy relative volume and sector tailwinds sets up a compelling dip-buying opportunity at the open. BEAR: CCL is printing a minor -0.61% negative gap to $29.16 despite heavy headline chatter, running straight into a macro headwind from falling index futures following Micron earnings on December 18. Furthermore, Benzinga's December 17 report warning that Carnival is likely to report lower Q4 earnings undercuts the bullish speculation found in Yahoo's same-day preview piece. With pre-market volume at 215,393 shares sitting below any explosive threshold and conflicting analyst revisions, this setup is vulnerable to an opening-auction reversal as real institutional liquidity overwhelms the thin tape.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "DRI",
+      "signal": "hold",
+      "confidence": 0.535,
+      "take_profit_pct": 3.16,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net +0.07 = bull 0.92 - bear 0.85 (buy at >= +0.20). BULL: DRI is displaying an exceptionally robust pre-market footprint, gapping up +7.17% to $248.12 on massive volume of 24,228 shares, which represents a staggering 80.76x multiple over its baseline average. This heavy accumulation is directly driven by the December 18, 2026 ChartMill headline noting that Darden Restaurants shares jumped premarket as in-line revenue, an updated outlook, and a new Uber partnership successfully offset an EPS miss. The candle agent confirms this strength with a high-conviction 0.85 bullish continuation structure, signaling that buyers are firmly in control of the tape. Given the sustained buying pressure and concrete fundamental catalysts, the opening print provides an ideal entry for continuation into subsequent sessions. BEAR: Darden's +7.17% gap to $248.12 is completely vulnerable to a classic gap fade because the underlying catalyst is structurally flawed, explicitly described in the December 18 ChartMill headline as offsetting an EPS miss with an Uber partnership and updated outlook. Buying this open provides immediate exit liquidity for smart money looking past headline noise to focus on bottom-line earnings weakness against a broader market backdrop where S&P 500 and Nasdaq futures are already falling after Micron earnings. Furthermore, with pre-market volume at just 24,228 shares, the thin-tape pricing will inevitably collapse under real institutional volume when the opening auction exposes the fragility of the reaction.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "FIG",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: The 2026-12-15 Piper Sandler rating cut and Benzinga headline regarding Figma sliding to a new 52-week low provide clear context for ongoing capitulation. However, the pre-market volume of 262,470 shares represents a massive 5.75x multiple over the baseline average, indicating high-conviction institutional turnover rather than a dead-tape fade. While the candle structure reads bearish with a continuation bias at conviction 0.7, this heavy volume exhaustion near a 52-week low frequently sets up an aggressive mean-reversion bounce as weak hands flush out. A contrarian long entry at the open can capitalize on the washout created by the recent negative headlines. BEAR: Buying FIG at today's open is an exercise in catching a falling knife into an opening-auction reversal, as the stock has already carved out a new 52-week low following Piper Sandler's downgrade on December 15 and SeekingAlpha's warning on December 16 about an eroding moat. The 5.75x pre-market volume surge to 262,470 shares confirms that sellers are aggressively leaning into the ongoing downward continuation pattern rather than capitulating. With the candle structure locked in a bearish bias and conviction at 0.7, this -2.33% gap down to $14.65 is simply the continuation of a well-established fundamental breakdown that will likely face intense selling pressure once real opening liquidity hits the tape.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "GTE",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 3.16,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: GTE is gapping up 7.67% to $10.25 on heavy, sustained pre-market volume of 39,239 shares, which is 11.20x its baseline average. This impressive footprint is fully backed by major fundamental catalysts from December 17, 2026, including the announced $80 million Modified Dutch Auction Tender Offer and the completion of the $1.33 billion sale of its Colombian and Ecuadorian businesses. The candle structure confirms a bullish reversal pattern with a conviction of 0.7, supporting strong continuation into the open as the market absorbs a fully funded, debt-free corporate profile. BEAR: GTE is showing a classic thin-tape pricing trap ahead of the open, with a pre-market volume of only 39,239 shares driving a +7.67% gap to $10.25 that real opening liquidity will easily overrule. The catalysts cited in the December 16 and 17 headlines\u2014including the $1.33 billion asset sale closure and the $80 million modified Dutch auction tender offer\u2014are already fully priced in following multiple simultaneous press releases over the last two days. Furthermore, the pre-market price action has already stopped building off yesterday's close of $9.52, confirming an exhaustion structure where the reaction is finished and the 9:30 open will serve simply as exit liquidity for early positioning.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 8e+07 - no matching value in source data",
+        "bull: cited 1.33e+09 - no matching value in source data",
+        "bear: cited 8e+07 - no matching value in source data",
+        "bear: cited 1.33e+09 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "NEXT",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net +0.15 = bull 0.85 - bear 0.70 (buy at >= +0.20). BULL: NEXT is supported by a fundamental catalyst, specifically the December 17, 2026 headline regarding the strategic Train 6 and RG2 framework agreement and Train 6 SPA with TotalEnergies, which directly inspired a December 18 SeekingAlpha rating upgrade. This catalyst is backed by a robust pre-market volume of 74,179 shares, achieving 6.17x the baseline average, while holding a 6.70% gap at $6.05. Furthermore, the candle structure exhibits a bullish reversal pattern with a 0.7 conviction, indicating that buyers are absorbing supply and setting up strong continuation into the open. BEAR: NEXT is setting up for a classic gap-fade and opening-auction reversal driven by retail chasing yesterday evening's headline 'NextDecade and TotalEnergies Announce Strategic Train 6 and RG2 Framework Agreement'. With pre-market volume sitting at a modest 74,179 shares, the +6.70% print to $6.05 is the product of thin-tape pricing that real opening liquidity at 9:30 will routinely overrule. Furthermore, the follow-up SeekingAlpha rating upgrade 'The Boats Are Coming' published this morning shows that the narrative is already saturated and being handed off to retail as exit liquidity. Buying this open ignores the base rate that structural framework agreements in capital-intensive LNG projects rarely sustain an immediate intraday cash-flow bid.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "NKE",
+      "signal": "hold",
+      "confidence": 0.3,
+      "take_profit_pct": 2.19,
+      "stop_loss_pct": 1.25,
+      "reasoning": "net -0.40 = bull 0.35 - bear 0.75 (buy at >= +0.20). BULL: NKE is trading down pre-market following Q2 results and analyst commentary regarding China resets, shipping delays, and expense cuts highlighted in the December 18, 2026 Yahoo headlines. Despite the bearish candle structure and a gap down to $33.00, volume has surged dramatically to 905,677 shares, representing 9.46x its baseline average. This heavy pre-market volume signature indicates significant institutional rebalancing and capitulation around the recent earnings narrative. Buying the open here banks on an exhaustion flush where the high liquidation volume absorbs the bad news, offering a classic oversold bounce setup. BEAR: NKE is printing a -2.97% pre-market gap down to $33.00 on 9.46x volume, driven by fresh Dec 18, 2026 headlines regarding Citi citing China reset, shipping delays, and tariffs testing the turnaround, alongside Truist warning that expense cuts could negatively impact long-term turnaround potential. However, the candle structure read already flags an exhaustion structure and a bearish reversal conviction of 0.85, confirming that the pre-market downside reaction is being heavily front-run and digested. Buying this dip traps longs as an opening-auction reversal because the fundamental headwinds\u2014from tariffs to structural expense cuts\u2014are already fully priced in by the heavy pre-market tape, leaving the open vulnerable to acting as complete exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "TROO",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 7.19,
+      "stop_loss_pct": 2.59,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: TROO is demonstrating legitimate momentum following the December 15th announcement of a significant US$1 Billion agreement with Aither Group AG, which is now being reinforced by yesterday's strategic alliance with Blockbox. The pre-market volume of 137,715 shares is double the baseline, indicating that institutional interest is reacting to this rapid-fire series of fundamental developments. The 13% gap is holding firmly near the session highs, confirming that buyers are absorbing the potential supply overhang from the recent shelf registration, and the bullish continuation structure suggests further upside as the market digests the scale of these partnerships. BEAR: TROO's 13 percent gap to $3.95 on modest volume of just 137k shares is being propped up by stale momentum from the December 17 strategic alliance headline with Blockbox and the December 15 Aither Group agreement, neither of which provides immediate cash-flow validation. Furthermore, this follows a $100 million shelf registration filed on December 11, giving management an active vehicle to dilute into any strength shown at the open. With pre-market volume barely doubling baseline at 2.02x, the thin tape will be immediately overwhelmed by real opening liquidity, leaving retail buyers as exit liquidity for an opening-auction reversal.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 1e+09 - no matching value in source data",
+        "bear: cited 1e+08 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "U",
+      "signal": "hold",
+      "confidence": 0.435,
+      "take_profit_pct": 2.59,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.13 = bull 0.72 - bear 0.85 (buy at >= +0.20). BULL: The pre-market print shows significant institutional absorption, with volume reaching 417,356 shares, representing 5.81x the baseline average despite a modest +0.27% price gap. This massive turnover completely absorbs the selling pressure from the December 17 headlines regarding Silver Lake reducing its stake and selling $207 million of stock. With the candle agent signaling a bullish continuation structure with 0.85 conviction, the inability of heavy insider distribution to break the stock's pre-market bid indicates strong underlying demand capable of driving a post-open relief rally. BEAR: Unity is showing an anemic 0.27% pre-market gap to $47.50 despite heavy volume of 417,356 shares, signaling a classic thin-tape pricing trap where large institutional sellers are absorbing the thin early liquidity. The fundamental headline pressure from December 17, 2026\u2014revealing that would-be buyer Silver Lake sold $207 million of Unity stock and is actively looking to reduce its stake\u2014creates a massive overhead supply that real opening liquidity at 9:30 will ruthlessly punish. Because the pre-market price has barely budged upward despite 5.81x baseline volume, this setup exhibits the already priced in and opening-auction reversal failure modes, making the open pure exit liquidity for trapped holders.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 2.07e+08 - no matching value in source data",
+        "bear: cited 2.07e+08 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "WGO",
+      "signal": "hold",
+      "confidence": 0.3,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.40 = bull 0.45 - bear 0.85 (buy at >= +0.20). BULL: Winnebago Industries reported its Fiscal Q1 earnings snapshot and first quarter fiscal 2027 results on December 18, 2026, directly precipitating today's -7.70% pre-market gap to $21.22. Although the candle structure reads bearish with a 0.85 conviction, the pre-market volume of 42,675 shares is massive at 115.86x the baseline average, signaling intense institutional digestion of the earnings release. This extreme volume print alongside Wells Fargo's prior Underweight rating and $22 price target cut from December 17 creates a classic exhaustion-flush dynamic where all bad news is heavily priced in right at the open. A strong buying opportunity emerges for a relief bounce as weak hands capitulate into the heavy liquidity. BEAR: WGO is gapping down 7.70% to $21.22 on heavy pre-market volume of 42,675 shares following today's Fiscal Q1 Earnings Snapshot and First Quarter Fiscal 2027 Results. This downward gap directly validates the bearish continuation structure with a conviction of 0.85, compounding the pressure from Wells Fargo maintaining an Underweight rating and lowering its price target to $22 on December 17. Attempting to buy this gap down at the open invites a sharp opening-auction reversal and gap-fade failure mode as institutional selling pressure absorbs the thin morning liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "WOLF",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 4.68,
+      "stop_loss_pct": 2.2,
+      "reasoning": "net -0.20 = bull 0.70 - bear 0.90 (buy at >= +0.20). BULL: WOLF exhibits heavy pre-market volume at 144,469 shares, representing 6.76x its baseline average, driven by monumental catalysts including the 2026-12-18 headlines detailing a $600 million Micron deal and a joint $25 billion AI memory project. Despite a minor pre-market gap-down of -3.04% to $28.68 following recent massive upside surges of 30% to 36.7%, this immense volume footprint signals intense institutional absorption and profit-taking rather than fundamental weakness. Buying the open captures the explosive continuation potential backed by transformational multi-billion-dollar industry partnerships. BEAR: Despite the massive headlines on 2026-12-18 about the $600 Million Micron Deal and $25 Billion AI Memory Project, WOLF is actually trading down 3.04% pre-market to $28.68 from a $29.58 close. This divergence signals a classic exhaustion structure and a gap-fade failure mode, supported by the candle agent's 0.7 conviction bear bias reading. The pre-market volume of 144,469 shares is elevated at 6.76x baseline, but the negative price action relative to such glowing headlines proves the massive news is already priced in and the open acts as instant exit liquidity. Real opening liquidity at 9:30 is primed to savage this fading tape.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 6e+08 - no matching value in source data",
+        "bull: cited 2.5e+10 - no matching value in source data",
+        "bear: cited 6e+08 - no matching value in source data",
+        "bear: cited 2.5e+10 - no matching value in source data"
+      ]
+    }
+  ]
+}
