@@ -1,0 +1,207 @@
+{
+  "generated_at": "2026-12-21T10:23:44-05:00",
+  "submit": true,
+  "decisions": [
+    {
+      "symbol": "CARS",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 0.86,
+      "stop_loss_pct": 0.86,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: CARS is surging on a major, verified catalyst with the December 21, 2026 headline confirming it is to be acquired by Capital One at $17.00 per share in cash for a total value of approximately $993 million. This fundamental merger agreement is powerfully backed by high market participation, trading at $17.02 with a relative volume of 3.26x normal and a massive day change of +32.70%. The stock is holding right at the acquisition price floor with zero drawdown from its observed high of $17.025, offering immediate momentum and exceptional near-term alignment. BEAR: Buying CARS at $17.02 today presents a severe cash-lock trap because the stock is trading directly at Capital One's confirmed acquisition price of $17.00 per share in cash, leaving zero upside. With the deal terms already publicly announced on December 21, 2026, the +32.70% day change and +32.71% extension from the 20-day MA merely reflect an instantaneous merger arbitrage lock rather than organic trading momentum. Entering at a price slightly above the buyout offer offers negative expected return and ties up capital indefinitely awaiting regulatory closing while absorbing deal-break risk for pennies.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 9.93e+08 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "IP",
+      "signal": "hold",
+      "confidence": 0.225,
+      "take_profit_pct": 2.19,
+      "stop_loss_pct": 1.25,
+      "reasoning": "net -0.55 = bull 0.20 - bear 0.75 (buy at >= +0.20). BULL: International Paper presents a value-driven setup following recent market commentary regarding its post-spin-off valuation. While current trading volume is thin and momentum history is insufficient for a technical breakout, the stock is being highlighted as a key player in the growing Middle East and Africa pulp and paper market, projected to reach $22.52 billion by 2031. Analysts remain split on the company's fair value, suggesting the recent price consolidation near $28.90 may offer an attractive entry point for investors looking to capture long-term sector growth. The current lack of immediate negative catalysts provides a stable environment for a mean-reversion play based on its core industry positioning. BEAR: International Paper presents a high-risk dead zone for a short-term trade today, characterized by complete participation failure with a relative volume of just 0.04x normal and an extreme distance from its 20-day moving average at -608.58%. Recent institutional sentiment is actively cooling, highlighted by UBS maintaining a Neutral rating and lowering its price target to $30 on 2026-12-17, alongside split analyst views on fair value trims following corporate spinoff activity. With zero positive observed intervals and dead tape velocity on the session, buying here offers zero momentum confirmation and exposes the trader to immediate stagnation.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 2.252e+10 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "SKIL",
+      "signal": "hold",
+      "confidence": 0.275,
+      "take_profit_pct": 5.2,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net -0.45 = bull 0.25 - bear 0.70 (buy at >= +0.20). BULL: SKIL is demonstrating explosive momentum in today's session, surging +31.89% to close at $6.26 and trading 190.05% above its 20-day moving average. The catalyst report contains no breaking news directly explaining today's move, as recent headlines from ChartMill and Benzinga on 2026-12-18 only highlight past unusual-volume session action. However, the tape shows strong immediate demand with the price sitting precisely at its observed high of $6.265 and zero drawdown. With only a single observation snapshot currently recorded and relative volume at 0.27x, the case rests entirely on ongoing momentum persistence. BEAR: Buying SKIL at $6.26 means chasing an extreme extension sitting +190.05% away from its 20-day moving average alongside a massive +31.89% day change. This explosive gain is occurring on completely unconfirmed participation, evidenced by a relative volume of just 0.27x normal. Furthermore, the news from ChartMill and Benzinga on 2026-12-18 (3 calendar days before the session) points to trailing unusual-volume and session-mover headlines that are already stale and priced into the stock. With zero fresh catalysts today and a relative volume rate of only 0.27x, buying now exposes traders to an immediate snap-back risk as late-stage momentum dries up entirely.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MLYS",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 8.1,
+      "stop_loss_pct": 3.04,
+      "reasoning": "net +0.15 = bull 0.80 - bear 0.65 (buy at >= +0.20). BULL: Mineralys Therapeutics shares are surging today by 5.06% on robust 2.37x relative volume, directly fueled by the major same-session catalyst headline on December 21, 2026, announcing FDA approval for Lohypto (lorundrostat) 25mg and 50mg tablets for the treatment of hypertension with U.S. commercial availability expected in early January 2027. This pivotal regulatory greenlight provides immediate fundamental momentum that completely overturns recent bearish sentiment from prior 52-week lows. With zero drawdown from the observed high at the initial 10:17 ET print, the stock shows strong institutional participation ready to reprice the asset ahead of its upcoming commercial launch. BEAR: MLYS is experiencing a classic 'buy the rumor, sell the news' event, as the stock is reacting to an FDA approval that was released during the same session. Despite the headline news, the stock remains significantly trapped 6.51% below its 20-day moving average, suggesting that today's 5.06% gain is merely a volatility spike within a broader downtrend rather than a trend reversal. Investors buying at this level are providing exit liquidity for institutional holders who were trapped by the recent 52-week lows reported on December 18th. The reliance on this single catalyst to bridge a significant technical gap creates high downside risk if the initial momentum fails to attract sustained volume.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SVAQ",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.75,
+      "stop_loss_pct": 1.65,
+      "reasoning": "net -0.60 = bull 0.30 - bear 0.90 (buy at >= +0.20). BULL: SVAQ presents a deep-value technical bounce opportunity following a severe 51.40% sell-off to $5.03, bringing it 51.15% below its 20-day moving average. While relative volume is currently thin at 0.13x and price action is limited to a single observation, recent fundamental catalysts provide a backdrop for potential recovery, including EigenQ's December 18 announcement appointing Martin Zinny as Post-Closing CFO ahead of an anticipated Nasdaq listing, as well as a December 15 partnership with Carahsoft for quantum-safe cybersecurity. This combination of an oversold valuation and upcoming structural milestones creates room for an aggressive mean-reversion trade. BEAR: Buying SVAQ today is an exceptionally dangerous entry into a collapsing tape, down -51.40% on the session and sitting -51.15% below its 20-day moving average at $5.03. Far from showing institutional participation, the relative volume is a meager 0.13x normal, confirming a complete absence of buying support during this steep descent. The recent news cycle\u2014including the December 18 headline about Martin Zinny as post-closing CFO and the December 15 Carahsoft partnership\u2014is fully public and stale relative to today's severe price destruction, offering no fresh catalyst to reverse the losses. With a single observation snapshot and a low rank of 5, buying here amounts to catching a falling knife in an illiquid, unconfirmed rout.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "JUNS",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.3,
+      "reasoning": "net -0.60 = bull 0.25 - bear 0.85 (buy at >= +0.20). BULL: JUNS trades at $2.15 following a sharp 32.66% single-session drop, while still sitting +74.22% above its 20-day moving average, demonstrating prior upward momentum that may invite a mean-reversion bounce. The catalyst report reflects negative news regarding the termination of a license agreement with PharmAla on December 18, 2026, which explains the downward pressure but also clears out weak holders. With only a single observation recorded at 10:17 ET showing zero drawdown from the observed high of $2.155, the tape lacks multi-interval confirmation. Given the lack of confirming consecutive scans and below-average relative volume at 0.76x, this is a thin, high-risk dip-buy attempt anchored strictly on deep-value extension from the 20-day MA. BEAR: Buying JUNS right now exposes a trader to severe fundamental fallout following the December 18, 2026 headline regarding PharmAla announcing the termination of its license agreement with Jupiter Neurosciences and the return of U.S. rights to ALA-002. Compounding this negative pipeline news, the stock is showing a massive -32.66% day change while sitting 74.22% above its 20-day moving average, creating a highly volatile and unstable technical structure. Furthermore, relative volume is weak at 0.76x normal, indicating that the steep downward price action lacks broad participation to stabilize a bottom. Entering this trade means attempting to catch a falling knife on a broken pharmaceutical licensing catalyst without confirming volume.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ASTS",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 8.12,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net -0.20 = bull 0.50 - bear 0.70 (buy at >= +0.20). BULL: ASTS is experiencing massive upward momentum today, surging +24.45% to $34.99 with volume running at 1.35x normal levels and trading 33.23% above its 20-day moving average. Fresh catalysts from December 20, 2026, including headlines highlighting its public safety readiness program and bullish projections naming it a top space stock for 2027, provide strong fundamental tailwinds to back the intense price action. While the intraday session history is limited to an initial single observation at 10:17 with zero drawdown from its observed high of $34.995, the powerful combination of a massive daily breakout and specific public safety catalysts makes this a compelling momentum buy. BEAR: ASTS is trading up 24.45% on the session and sits 33.23% above its 20-day moving average on 1.35x relative volume, reflecting an extreme extension with minimal immediate same-session history (single observation at rank 7). The catalyst stack consists entirely of opinion and analysis headlines published 1 to 2 days prior (such as the Yahoo pieces from December 20 and 19 discussing long-term ownership through 2030 and public safety readiness), meaning no fresh, material company announcement justifies this sharp gap-like extension today. Buying into this setup means chasing a 33% MA stretch driven by retail-oriented speculation rather than an immediate, tangible event, leaving the stock highly vulnerable to a sharp mean-reversion pull over a multi-hour or few-day holding window.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "VKTX",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 5.2,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: Viking Therapeutics presents an aggressive mean-reversion and buyout-speculation opportunity following a severe 22.18% single-session drop to $30.18, sitting 12.23% below its 20-day moving average. Recent headlines from December 15 through December 18 highlight ongoing M&A chatter, including a 28% rally over four sessions driven by buyout speculation alongside peers in the weight-loss drug space. With relative volume ticking at 1.13x normal participation, sellers may be overextending on light same-session continuation history, offering an attractive entry for a violent snapback. The setup carries high volatility, supported by recent sector interest and media coverage regarding cash needs and valuation. BEAR: VKTX is experiencing a severe single-day collapse of -22.18% to $30.18, sitting -12.23% below its 20-day moving average on 1.13x relative volume. The recent catalysts, including buyout speculation covered in the Yahoo headline on 2026-12-15 and SeekingAlpha's 2026-12-18 report on Novo Nordisk's Glemway approval, appear to be unwinding rapidly as traders exit froth. Buying into this sharp downward momentum risks catching a falling knife where fading buyout enthusiasm meets heavy liquidation pressure.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "XE",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.6,
+      "reasoning": "net +0.15 = bull 0.85 - bear 0.70 (buy at >= +0.20). BULL: XE is surging by +10.83% on December 21, 2026, backed by major headline catalysts including a high-profile partnership with Vistra and Amazon to advance a 1-gigawatt advanced nuclear project in PJM. Volume is confirming this momentum with a relative volume of 1.17x normal, and the price is trading at $10.54, sitting 23.16% above its 20-day moving average. Even though intraday historical snapshots are currently limited to a single initial observation at 10:17 with zero drawdown from its high, the immense fundamental weight of the same-session SMR announcement provides exceptional backing for immediate continuation. Buyers can ride this high-impact nuclear energy catalyst with a clear tailwind. BEAR: Buying XE today exposes a long position to severe extension risk, with the stock trading 23.16% above its 20-day moving average on a 10.83% single-day surge to $10.54. While the multi-headline catalyst regarding the Amazon, Vistra, and X-energy 1-gigawatt advanced nuclear project is completely fresh from the 2026-12-21 trading session, this monumental news has already triggered an immediate intraday gap response that leaves late buyers vulnerable to a classic news-driven flush. Furthermore, relative volume is resting at a modest 1.17x normal, indicating that the aggressive price extension lacks overwhelming participation to sustain further upside over a multi-hour holding window. With insufficient session history and an entry point sitting right at the initial high of 10.54, any cooling of the PJM nuclear headlines will quickly invite mean reversion back toward the moving average.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ZDGE",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.60 = bull 0.25 - bear 0.85 (buy at >= +0.20). BULL: ZDGE presents a deep-value technical bounce opportunity following an extreme single-session drawdown of 30.23% to $2.10 on December 21, 2026, resting well below its 20-day moving average. The recent news flow includes a Yahoo article on December 16, 2026, highlighting key takeaways for long-term investors, which helps contextualize the company's baseline fundamentals amidst broader market fear. With only a single observation recorded at 10:17 ET showing zero drawdown from its observed high of $2.10, the setup relies heavily on mean-reversion potential rather than active tape confirmation. Because the relative volume of 0.35x normal shows weak immediate participation and momentum history lacks multi-interval persistence, this remains a speculative oversold bounce candidate. BEAR: ZDGE is suffering a severe collapse down -30.23% on the session to $2.10, sitting 15.22% below its 20-day moving average while trading on severely anemic volume at just 0.35x normal. The catalyst report shows no company-specific earnings or fresh news releases today to justify or anchor this massive drop, leaving the tape completely unsupported by fresh catalysts. Attempting to catch this falling knife exposes a buyer to severe downward momentum with zero volume confirmation to indicate a bottom.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "RETO",
+      "signal": "hold",
+      "confidence": 0.275,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net -0.45 = bull 0.25 - bear 0.70 (buy at >= +0.20). BULL: RETo Eco-Solutions, Inc. recently announced a share consolidation on December 17, 2026, which was featured among small-cap heavy turnover and most-active stock reports. Trading at $6.35, the equity sits deep below its 20-day moving average, presenting a potential mean-reversion setup following corporate restructuring actions. However, same-session momentum history remains limited to a single observation with a relative volume of 0.61x, indicating a lack of immediate volume confirmation or persistent price acceleration. Because the tape does not yet show confirmed multi-period participation, this case relies entirely on post-consolidation interest and remains highly speculative. BEAR: Buying RETO today at $6.35 presents severe structural risks due to a complete lack of volume confirmation and stale structural headlines. The relative volume is currently dead at 0.61x normal, and the stock is sitting 97.11% below its 20-day moving average alongside a 4 calendar day old Yahoo headline regarding a 'Share Consolidation' on December 17, 2026. With only a single observation snapshot available and no positive volume pace or active momentum, entering this position amounts to buying an illiquid micro-cap post-consolidation move with zero immediate participation.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "NWCL",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 2.27,
+      "reasoning": "net -0.20 = bull 0.50 - bear 0.70 (buy at >= +0.20). BULL: NWCL offers a compelling momentum-rebound play following recent high-impact headlines, including the December 16, 2026 launch of its advanced reactor demo and a massive 61% surge two calendar days before the session on December 19, 2026. Despite a sharp single-session pullback of -12.68% to $3.10, the stock remains up +14.18% above its 20-day moving average, demonstrating a broader structural uptrend. With only a single observation recorded at 10:17 showing zero drawdown from the observed high of $3.10, the immediate selling pressure may be presenting a sharp dip-buying opportunity for a bounce. The confluence of recent nuclear sector catalysts and lingering elevated price levels relative to its moving average provides a solid foundation for a short-term recovery. BEAR: NWCL is currently trading down 12.68% on the session to $3.10 while sitting +14.18% above its 20-day moving average, accompanied by a weak relative volume of 0.64x normal. The primary upside catalysts are multiple days old, notably the December 16 reactor demo headline and the December 18 Q3 EPS report showing a wider loss of $(0.49), meaning the market has already digested these developments. Furthermore, with only a single observation point at rank 14 and no subsequent follow-through volume, buying into this session risks catching a fading momentum wave where participation is actively drying up.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "PSQL",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 6.5,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net -0.20 = bull 0.50 - bear 0.70 (buy at >= +0.20). BULL: PSQL is experiencing significant momentum after soaring 54.1% over the prior week, backed by a fresh headline on 2026-12-21 showing Pasqual was selected by FPT to deploy its 140 Qubit Orion Gamma Quantum Computer in Vietnam. Despite a current day pullback of 14.98% to $6.30, the stock remains 30.00% above its 20-day moving average and benefits from recent fundamental catalysts including its MoU announcement with HUMAIN. This creates a compelling dip-buying opportunity for a continuation bounce following a week of massive market interest. BEAR: Buying PSQL today means stepping into a severe retracement after a massive multi-day hype cycle, with the stock plunging 14.98% to $6.30 during the session despite the fresh 2026-12-21 headline about the FPT deployment. Furthermore, relative volume is severely depressed at 0.41x normal, confirming that buyers have completely abandoned participation even as the price sits an extended 30.00% above its 20-day moving average. Entering this trade ignores clear volume non-confirmation and immediate downside momentum following the prior 54.1% weekly surge documented on December 20.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ],
+  "execution_report": [
+    {
+      "symbol": "CARS",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "IP",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "SKIL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "MLYS",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "SVAQ",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "JUNS",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "ASTS",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "VKTX",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "XE",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "ZDGE",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "RETO",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "NWCL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "PSQL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    }
+  ]
+}
