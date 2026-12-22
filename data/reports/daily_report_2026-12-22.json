@@ -1,0 +1,1315 @@
+{
+  "date": "2026-12-22",
+  "events": [
+    {
+      "at_et": "2026-12-22T07:46:22-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-22T08:51:54-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 0
+      }
+    },
+    {
+      "at_et": "2026-12-22T09:31:41-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AMRZ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BTGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLEX",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GILD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LEGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PEPG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QCOM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T10:21:36-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1016.json",
+        "shortlist": [
+          "CGEM",
+          "CSBR",
+          "BIOA",
+          "SKIL",
+          "MP",
+          "RETO",
+          "AGLT",
+          "ATER",
+          "PEPG",
+          "EUDA",
+          "USAR",
+          "KODK",
+          "LEGN",
+          "AXTI",
+          "ZBAO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PEPG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LEGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AXTI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ZBAO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T10:51:41-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1046.json",
+        "shortlist": [
+          "CGEM",
+          "MP",
+          "CSBR",
+          "BIOA",
+          "SKIL",
+          "RETO",
+          "EUDA",
+          "USAR",
+          "KODK",
+          "ATER",
+          "AGLT",
+          "PEPG",
+          "LEGN",
+          "FLO",
+          "PPCB"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "USAR",
+            "action": "submitted",
+            "order": {
+              "symbol": "USAR",
+              "qty": 2,
+              "est_cost": 11.26,
+              "entry_ref": 5.63,
+              "take_profit": 6.14,
+              "remaining_take_profit_pct": 9.06,
+              "stop_loss": 5.41,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261222-105141-USAR",
+              "analysis_price": 5.708,
+              "live_price_change_pct": -1.37
+            },
+            "broker": {
+              "id": "5703cc47-007b-4a3b-874f-a11e0ccbd91b",
+              "client_order_id": "ta-20261222-105141-USAR",
+              "symbol": "USAR",
+              "qty": "2",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 6.14,
+              "stop_loss": 5.41,
+              "legs": [
+                "b8689d22-adb7-45e0-9cdb-d1c05ebf723a",
+                "28181f6f-8501-47eb-9ac7-0f8633223194"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PEPG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LEGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T11:22:32-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1116.json",
+        "shortlist": [
+          "CGEM",
+          "SKIL",
+          "BIOA",
+          "MP",
+          "CSBR",
+          "EZPW",
+          "ATER",
+          "RETO",
+          "FLO",
+          "EUDA",
+          "AGLT",
+          "KODK",
+          "PEPG",
+          "LEGN",
+          "PPCB"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZPW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PEPG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LEGN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T11:52:19-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1146.json",
+        "shortlist": [
+          "SKIL",
+          "CGEM",
+          "BIOA",
+          "MP",
+          "CSBR",
+          "EUDA",
+          "RETO",
+          "FLO",
+          "EZPW",
+          "ATER",
+          "AGLT",
+          "USAR",
+          "PEPG",
+          "DPC",
+          "KODK"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZPW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PEPG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DPC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T12:21:35-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1216.json",
+        "shortlist": [
+          "SKIL",
+          "CGEM",
+          "BIOA",
+          "MP",
+          "CSBR",
+          "RETO",
+          "FLO",
+          "EZPW",
+          "EUDA",
+          "DPC",
+          "AGLT",
+          "ATER",
+          "USAR",
+          "KODK",
+          "PEPG"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZPW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DPC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PEPG",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T12:51:52-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1246.json",
+        "shortlist": [
+          "SKIL",
+          "CGEM",
+          "BIOA",
+          "MP",
+          "CSBR",
+          "RETO",
+          "FLO",
+          "EZPW",
+          "AGLT",
+          "USAR",
+          "EUDA",
+          "DPC",
+          "ATER",
+          "KODK",
+          "PEPG"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZPW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DPC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PEPG",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T13:21:36-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1316.json",
+        "shortlist": [
+          "SKIL",
+          "CGEM",
+          "BIOA",
+          "MP",
+          "CSBR",
+          "RETO",
+          "FLO",
+          "AGLT",
+          "EZPW",
+          "EUDA",
+          "USAR",
+          "DPC",
+          "ATER",
+          "PEPG",
+          "KODK"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZPW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DPC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PEPG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T13:51:55-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1346.json",
+        "shortlist": [
+          "SKIL",
+          "CGEM",
+          "BIOA",
+          "MP",
+          "CSBR",
+          "RETO",
+          "FLO",
+          "USAR",
+          "EZPW",
+          "AGLT",
+          "DPC",
+          "ATER",
+          "KODK",
+          "PEPG",
+          "SPWR"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZPW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DPC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PEPG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T14:21:35-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1416.json",
+        "shortlist": [
+          "SKIL",
+          "CGEM",
+          "MP",
+          "BIOA",
+          "RETO",
+          "CSBR",
+          "FLO",
+          "USAR",
+          "AGLT",
+          "EZPW",
+          "DPC",
+          "UCAR",
+          "PPCB",
+          "ATER",
+          "SPWR"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "MP",
+            "action": "submitted",
+            "order": {
+              "symbol": "MP",
+              "qty": 3,
+              "est_cost": 126.84,
+              "entry_ref": 42.28,
+              "take_profit": 45.79,
+              "remaining_take_profit_pct": 8.3,
+              "stop_loss": 40.68,
+              "confidence": 0.675,
+              "client_order_id": "ta-20261222-142134-MP",
+              "analysis_price": 42.01,
+              "live_price_change_pct": 0.64
+            },
+            "broker": {
+              "id": "ab49fe8f-abe2-426f-9dc0-0eeb907598cf",
+              "client_order_id": "ta-20261222-142134-MP",
+              "symbol": "MP",
+              "qty": "3",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 45.79,
+              "stop_loss": 40.68,
+              "legs": [
+                "8715aaef-31d9-4056-8c7f-c2abe42c92aa",
+                "d771b10b-e078-4800-99e2-bb52ee6f9cbb"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZPW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DPC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UCAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T14:51:38-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1446.json",
+        "shortlist": [
+          "SKIL",
+          "CGEM",
+          "BIOA",
+          "CSBR",
+          "RETO",
+          "FLO",
+          "EZPW",
+          "USAR",
+          "AGLT",
+          "ATER",
+          "DPC",
+          "PPCB",
+          "OIA",
+          "UCAR",
+          "KODK"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZPW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DPC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OIA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UCAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T15:21:30-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1516.json",
+        "shortlist": [
+          "SKIL",
+          "CGEM",
+          "BIOA",
+          "RETO",
+          "CSBR",
+          "FLO",
+          "EZPW",
+          "PPCB",
+          "USAR",
+          "AGLT",
+          "DPC",
+          "OIA",
+          "ATER",
+          "KODK",
+          "UCAR"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZPW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DPC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OIA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UCAR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T15:51:59-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1547",
+        "shortlist_file": "data/lists/2026-12-22/shortlist_1547.json",
+        "shortlist": [
+          "SKIL",
+          "CGEM",
+          "BIOA",
+          "MP",
+          "RETO",
+          "CSBR",
+          "FLO",
+          "EZPW",
+          "DPC",
+          "USAR",
+          "CYPH",
+          "AGLT",
+          "KODK",
+          "ATER",
+          "OIA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CGEM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BIOA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EZPW",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "DPC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KODK",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OIA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-22T15:51:59-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}

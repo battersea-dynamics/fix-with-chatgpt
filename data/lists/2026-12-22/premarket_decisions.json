@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-22T08:51:54-05:00",
+  "decisions": [
+    {
+      "symbol": "AGLT",
+      "signal": "hold",
+      "confidence": 0.3,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net -0.40 = bull 0.45 - bear 0.85 (buy at >= +0.20). BULL: Agility Robotics is seeing heavy pre-market volume of 282,234 shares, over 4x its baseline average, following a massive 57% rally over the past 3 days and recent news regarding $300 million in committed orders for Digit 5 deliveries as highlighted in the December 20 and 22 headlines. Although the pre-market gap is down 7.45% to $14.97 and the candle structure signals an exhaustion pattern with bearish bias, this high-volume flush after a parabolic run often shakes out weak retail longs before a secondary continuation. Buyers stepping in at the open can capitalize on extreme liquidity and residual momentum from the commercialization reports. The take profit targets a partial mean reversion, while the stop loss guards against opening volatility following the gap-down. BEAR: AGLT is suffering from an exhaustion structure following a parabolic run, with the candle reader confirming a bearish 0.7 conviction exhaustion pattern as the stock gaps down -7.45% to $14.97 from yesterday's $16.17 close. The Yahoo headline from Dec 22, 'What\u2019s Behind Agility Robotics\u2019 (AGLT) Eye-Popping 57% Rally in Just 3 Days?', highlights a classic parabolic blow-off top that has officially run out of steam. Combined with the Dec 21 short squeeze speculation, the pre-market volume of 282,234 shares indicates late-stage profit-taking where the opening bell will serve as exit liquidity rather than a dip-buying opportunity.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 3e+08 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "AMRZ",
+      "signal": "hold",
+      "confidence": 0.565,
+      "take_profit_pct": 5.31,
+      "stop_loss_pct": 1.88,
+      "reasoning": "net +0.13 = bull 0.88 - bear 0.75 (buy at >= +0.20). BULL: AMRZ is showing immense institutional backing with a pre-market volume of 351,979 shares, which is 23.07 times its baseline average, driving a +5.72% gap to $45.82. This heavy accumulation is directly fueled by today's 2026-12-22 Yahoo headlines confirming that Elliott Management sees room for sharper focus and is taking a position. The candle structure completely supports continuation with a bullish reversal pattern rated at a high 0.85 conviction. With UBS having previously raised its price target to $55 on December 15, this activist involvement provides a genuine, sustained catalyst to break higher at the open. BEAR: The 5.72% gap on AMRZ is entirely anchored to today's breaking headlines regarding Elliott Management seeing room for sharper focus, but activist headlines of this nature frequently trigger immediate pre-market exhaustion where the open acts as peak exit liquidity. Even with heavy volume at 351,979 shares, the gap has stopped building past the $45.82 mark, leaving the stock vulnerable to an opening-auction reversal when institutional sellers step in to unload against retail FOMO. Buying at this level invites a brutal gap fade as the single-day catalyst fails to provide sustainable continuation beyond the initial morning headline burn.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BTGO",
+      "signal": "hold",
+      "confidence": 0.275,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.45 = bull 0.40 - bear 0.85 (buy at >= +0.20). BULL: BTGO opens with a moderate +7.47% gap on 34,956 shares, representing 3.66x its baseline pre-market volume, supported by a bullish reversal candle structure with a 0.7 conviction rating. However, a review of the recent news headlines reveals no specific company catalyst or fresh announcement tied directly to BTGO within the last seven days. While the volume signature shows respectable participation relative to baseline, the lack of a fundamental catalyst leaves the move reliant entirely on technical gap mechanics. Consequently, this is a generic volume expansion requiring caution rather than an exceptional setup. BEAR: The +7.47% gap is fueled by a stale Nasdaq compliance headline from December 16, which has long been digested by the market, making this an 'already priced in' setup. The pre-market volume of 34,956 shares is insufficient to validate a reversal move, pointing to 'thin-tape pricing' that will likely collapse once institutional liquidity enters at the 9:30 open. With no fresh catalysts and a move that has effectively stopped building, this trade is a classic 'gap fade' candidate where the pre-market high serves as a liquidity trap for late retail buyers.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CGEM",
+      "signal": "hold",
+      "confidence": 0.275,
+      "take_profit_pct": 2.75,
+      "stop_loss_pct": 1.93,
+      "reasoning": "net -0.45 = bull 0.45 - bear 0.90 (buy at >= +0.20). BULL: CGEM is experiencing a severe pre-market gap-down of -13.22% to $7.69 on massive, highly anomalous volume of 661,388 shares, representing a staggering 642x multiple over its baseline average. This intense volume footprint follows the December 21, 2026 headline regarding Cullinan Therapeutics hosting a webcast for updated clinical results of CLN-978, alongside HC Wainwright & Co. reiterating a Buy rating and a $35 price target just days prior. Despite the candle agent labeling the structure as an exhaustion pattern with a bearish conviction of 0.9, such extreme liquidity absorption often marks a capitulation flush where weak hands are violently shaken out before a sharp relief bounce. Buying at the open allows for capturing an oversold reversion toward the pre-market value area as institutional buyers step in to defend the multi-target clinical pipeline. BEAR: Buying CGEM at the open ignores a brutal 13.22% gap down to $7.69 on heavy volume of 661,388 shares, alongside an explicit exhaustion candle pattern with a 0.9 conviction bias. The December 21st headline about hosting a webcast for updated clinical results on CLN-978 has completely failed to provide support, suggesting the market is reacting negatively to the data or treating it as already priced in. Opening long here walks directly into an exhaustion structure where real morning liquidity will punish anyone trying to catch a falling knife.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "FLEX",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net -0.35 = bull 0.35 - bear 0.70 (buy at >= +0.20). BULL: Flex is experiencing a notable downside gap of -5.73% to $82.50 on exceptionally heavy pre-market volume of 112,174 shares, representing 17.23x its baseline average. Reviewing the recent news reveals no direct company-specific headline today explaining this sell-off, though the broader context includes peer movement such as Jabil soaring 21% on December 17 and an article titled What Flex Doubters Overlooked published on December 20. The candle agent reads a bearish continuation structure with high conviction, meaning the aggressive volume footprint points to forced institutional selling or a capitulation washout rather than a dead-tape drift. Buying this opening flush offers a tactical mean-reversion opportunity as exhausted sellers clear out and value buyers step in to absorb the heavy liquidity. BEAR: FLEX is showing a -5.73% gap down to $82.50 on 17.23x baseline volume, accompanied by a bearish continuation candle structure with a high 0.85 conviction reading. The news block contains no company-specific earnings or operational catalyst dated for today, with the most recent relevant mentions being the Yahoo article 'What Flex Doubters Overlooked' from December 20 and broader sector headlines like Jabil's surge on December 17. Because no fresh catalyst explains this downside break, the gap is vulnerable to thin-tape pricing and an opening-auction reversal where real liquidity at 9:30 challenges the pre-market print.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "FLO",
+      "signal": "hold",
+      "confidence": 0.45,
+      "take_profit_pct": 2.59,
+      "stop_loss_pct": 1.26,
+      "reasoning": "net -0.10 = bull 0.75 - bear 0.85 (buy at >= +0.20). BULL: FLO is displaying a genuine pre-market expansion backed by volume running at 5.78x its baseline average, reaching 78,530 shares while holding a +5.48% gap at $4.81. While the recent news block includes negative headlines regarding product recalls on December 16 and 20, the company also announced amendments to its credit agreements on December 21, which appears to have stabilized liquidity concerns and sparked aggressive short-covering or institutional re-positioning. The candle agent rates the structure with a high conviction of 0.85, confirming a continuation bias that favors buying into the opening strength. This heavy and sustained volume signature provides a reliable footprint for a continuation trade into the regular session. BEAR: Buying FLO at the open ignores a severe fundamental headwind and relies on an illiquid pre-market tape. The December 20 headline regarding a major bread recall across Walmart, Costco, Aldi, and Target due to aluminum fragments directly threatens consumer safety and brand trust, making the +5.48% gap higher on a mere 78,530 shares an exhaustion structure and thin-tape pricing trap. Furthermore, the December 21 credit agreement amendments signal financial restructuring needs rather than growth, confirming this gap will likely fade upon meeting real opening liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "GILD",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 3.12,
+      "stop_loss_pct": 1.25,
+      "reasoning": "net +0.15 = bull 0.90 - bear 0.75 (buy at >= +0.20). BULL: Gilead demonstrates an exceptional pre-market footprint with 242,110 shares traded, representing a massive 58.21x multiple over its baseline average volume. This heavy accumulation is directly underpinned by the December 21, 2026 headline regarding Tentarix announcing Gilead\u2019s exercise of an option to acquire an immuno-oncology program, alongside major multi-catalyst focus like its $7.8B cancer bet. The candle structure confirms a bullish continuation bias with a strong 0.85 conviction score, showing that buyers are aggressively supporting the +3.43% gap to $161.00. This combination of heavy sustained institutional volume, a specific corporate catalyst, and clean continuation structure provides a high-probability setup for immediate upside at the open. BEAR: Gilead is riding a wave of heavy retail-facing headlines from December 21, including 'Gilead's $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant' and the Tentarix option exercise, but these catalysts are already fully digested by the thin 242k pre-market volume print. The gap-fade failure mode is heavily in play here because the +3.43% pre-market extension to $161.00 relies entirely on backward-looking weekend hype rather than fresh institutional buying. With the candle structure showing an 0.85 conviction reading on a continuation pattern that is already stalling out, the open will act as exit liquidity for early momentum chasers before real opening liquidity overrules the tape.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "LEGN",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 3.38,
+      "stop_loss_pct": 2.25,
+      "reasoning": "net -0.25 = bull 0.25 - bear 0.50 (buy at >= +0.20). BULL: LEGN is experiencing a sharp gap down of -11.42% to $17.30 on heavy pre-market volume of 379,205 shares, which is 10.27x its baseline average. No specific breaking news headline from the past week explains this severe drop, as recent coverage has focused positively on 5-year CARVYKTI data and LB2501 trial insights from December 18-19. Despite the candle agent reading a bearish reversal structure with 0.85 conviction, the massive volume spike relative to normal baseline activity indicates heavy liquidation that may present an oversold exhaustion bounce opportunity at the open. However, because the structure is fundamentally bearish and lacks a clear bullish catalyst to reverse the momentum, the case is weak and speculative. BEAR: LEGN is opening down 11.42% at $17.30 on 10.27x baseline volume, but this aggressive pre-market markdown directly contradicts the positive fundamental backdrop highlighted in its December 19 Yahoo headline on 5-year CARVYKTI data and fresh LB2501 trial details. With the candle agent signaling an exhaustion/reversal structure at 0.85 conviction, this gap down looks less like a fundamental repricing and more like a thin-tape washout that real opening liquidity will reject. Buying the dip here risks stepping directly in front of an opening-auction reversal where trapped early shorts cover or real buyers absorb the artificial pre-market flush.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "MP",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 3.16,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: MP Materials is showing an exceptional pre-market volume of 483,972 shares, representing a massive 12.30x multiple over its baseline average, driven by the Dec 22, 2026 headline regarding China's mineral curbs. Although the initial jump saw some fading action, the candle structure exhibits a strong bullish reversal bias with a conviction rating of 0.85, confirming active institutional accumulation. This heavy participation footprint and geopolitical catalyst support a robust opening continuation trade as supply chain concerns re-price the stock higher. BEAR: The 4.80% gap in MP is directly undermined by its own headline, 'MP Materials Jumps On China\u2019s Mineral Curbs, Then Fades,' published today on 2026-12-22. The headline itself explicitly documents the exact gap fade failure mode in real-time, showing that the headline reaction has already peaked and started rolling over before the opening bell. Despite 483,972 shares of pre-market volume, the explicit mention of the move fading means the thin-tape pricing has already served as exit liquidity for early chasers. Buying this open ignores the self-admitted reversal baked into the morning news flow.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "PEPG",
+      "signal": "hold",
+      "confidence": 0.425,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 2.01,
+      "reasoning": "net -0.15 = bull 0.70 - bear 0.85 (buy at >= +0.20). BULL: PEPG is showing a legitimate volume footprint today, trading 269,597 shares which is 101.48x its baseline average, driving a +16.21% pre-market gap to $5.09. While the recent 2026-12-21 Yahoo headline regarding the Cell Penetrating Peptide-PMO Conjugate market forecast only broadly profiles PepGen alongside competitors, the sheer volume scale points to genuine institutional interest rather than a random retail blip. The candle structure read identifies a bullish reversal pattern with a 0.7 conviction, supporting continuation at the open. This volume-backed momentum makes it a strong candidate for an immediate morning continuation trade. BEAR: PEPG is a textbook candidate for a gap fade and thin-tape pricing trap this morning, opening up +16.21% at $5.09 on a mere 269,597 shares. The only fundamental headlines are routine industry forecasts like Yahoo's December 21 report on peptide-PMO markets and generic low-priced stock roundups, leaving the move completely unsupported by any company-specific clinical or financial catalyst. With pre-market volume fading relative to its baseline multiple and no fresh operational news to sustain buying, the thin-tape pricing will inevitably collapse under real opening liquidity at 9:30, turning today's open into immediate exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "QCOM",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: QCOM is experiencing a heavy volume pre-market session with 991,531 shares traded, representing 26.47x its baseline average, driven by the December 22, 2026 Yahoo headline 'Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill'. Despite the bearish continuation structure read and the -3.38% gap down to $159.57, this massive institutional-scale volume footprint signals capitulation or a flush-out event that often sets up an aggressive relief bounce at the open. Buying into this heavy liquidity allows for a tactical mean-reversion trade as panic selling gets absorbed near current levels. BEAR: QCOM is gapping down 3.38% to $159.57 on massive volume of 991,531 shares, driven directly by today's headline 'Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill'. However, this regulatory panic creates a textbook gap-fade and thin-tape pricing trap where the pre-market selloff overreacts to macro legislation before real opening liquidity arrives. Buying into this open exposes you to an opening-auction reversal because the 0.85 conviction bearish continuation pattern is already fully priced into the thin tape, leaving no fresh sellers at 9:30.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "USAR",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.27,
+      "reasoning": "net +0.15 = bull 0.85 - bear 0.70 (buy at >= +0.20). BULL: USAR shows heavy pre-market volume of nearly 2 million shares, representing 4.90x its baseline average and signaling genuine institutional interest ahead of the open. This accumulation is directly backed by the Dec 21, 2026 Yahoo headline, The Pentagon's Ban on Chinese Rare-Earth Magnets Starts Jan. 1. Here's the Stock With the Most to Gain -- and It's Down About 80%, providing a powerful macro catalyst just days before implementation. The candle agent confirms a bullish reversal pattern with a 0.7 conviction, demonstrating that buyers are stepping in to defend the depressed valuation. Given the sustained volume signature and upcoming policy tailwind, the stock has strong continuation potential at the open. BEAR: USAR is displaying a textbook already priced in failure mode ahead of the upcoming January 1 Pentagon ban highlighted in the December 21 Yahoo article. With the stock already down about 80 percent, this modest 2.31 percent pre-market gap on 1.96 million shares represents exhausted retail buying reacting to recycled weekend opinion pieces rather than fresh institutional accumulation. Despite a 4.90x baseline volume multiple, the price action has completely stalled at $5.32 relative to yesterday's $5.20 close, confirming that the reaction to the headline is finished and the open will serve as exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ]
+}
