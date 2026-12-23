@@ -1,0 +1,1399 @@
+{
+  "date": "2026-12-23",
+  "events": [
+    {
+      "at_et": "2026-12-23T07:46:39-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-23T08:51:55-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 2
+      }
+    },
+    {
+      "at_et": "2026-12-23T09:31:35-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [
+          {
+            "symbol": "USAR",
+            "action": "submitted",
+            "order": {
+              "symbol": "USAR",
+              "qty": 24,
+              "est_cost": 145.68,
+              "entry_ref": 6.07,
+              "take_profit": 6.44,
+              "remaining_take_profit_pct": 6.1,
+              "stop_loss": 5.92,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261223-093135-USAR",
+              "analysis_price": 5.96,
+              "live_price_change_pct": 1.85
+            },
+            "broker": {
+              "id": "345af427-8289-48b1-936a-9f498ed690de",
+              "client_order_id": "ta-20261223-093135-USAR",
+              "symbol": "USAR",
+              "qty": "24",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 6.44,
+              "stop_loss": 5.92,
+              "legs": [
+                "14dc3a65-a75c-466a-9f3a-9aadf34b6523",
+                "34513542-e7fd-4e9f-9e0b-9f1d28853cd9"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "ALM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CMPS",
+            "reason": "bid/ask spread too wide: 14.95% (bid $9.72, ask $11.29); 1% max"
+          },
+          {
+            "symbol": "CODI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "KBH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 11
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T10:22:23-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1016.json",
+        "shortlist": [
+          "RETO",
+          "SKIL",
+          "NUAI",
+          "HUBG",
+          "CSBR",
+          "USAR",
+          "EUDA",
+          "ALOY",
+          "MP",
+          "ATER",
+          "ALM",
+          "PPCB",
+          "UUUU",
+          "AGLT",
+          "FEAM"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "MP",
+            "action": "submitted",
+            "order": {
+              "symbol": "MP",
+              "qty": 3,
+              "est_cost": 128.55,
+              "entry_ref": 42.85,
+              "take_profit": 44.46,
+              "remaining_take_profit_pct": 3.76,
+              "stop_loss": 41.87,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261223-102222-MP",
+              "analysis_price": 43.37,
+              "live_price_change_pct": -1.2
+            },
+            "broker": {
+              "id": "51cb1cf9-f727-4830-9f9a-cacfd54c107d",
+              "client_order_id": "ta-20261223-102222-MP",
+              "symbol": "MP",
+              "qty": "3",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 44.46,
+              "stop_loss": 41.87,
+              "legs": [
+                "b5c125b4-5b10-42c2-9527-037a34244f8c",
+                "b5f508d0-ceec-449b-9a3a-400f33edfa6c"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FEAM",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T10:52:00-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1046.json",
+        "shortlist": [
+          "RETO",
+          "SKIL",
+          "HUBG",
+          "USAR",
+          "CSBR",
+          "NUAI",
+          "ALOY",
+          "ATER",
+          "ALM",
+          "PPCB",
+          "AGLT",
+          "SA",
+          "EUDA",
+          "UUUU",
+          "BNAI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T11:21:46-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1116.json",
+        "shortlist": [
+          "RETO",
+          "USAR",
+          "SKIL",
+          "ALOY",
+          "HUBG",
+          "NUAI",
+          "CSBR",
+          "ALM",
+          "TOP",
+          "BNAI",
+          "UUUU",
+          "EUDA",
+          "AGLT",
+          "PPCB",
+          "ATER"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "ALOY",
+            "action": "submitted",
+            "order": {
+              "symbol": "ALOY",
+              "qty": 6,
+              "est_cost": 28.92,
+              "entry_ref": 4.82,
+              "take_profit": 5.08,
+              "remaining_take_profit_pct": 5.39,
+              "stop_loss": 4.67,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261223-112146-ALOY",
+              "analysis_price": 4.79,
+              "live_price_change_pct": 0.63
+            },
+            "broker": {
+              "id": "67d1641f-4417-4110-bde3-d37e296941f1",
+              "client_order_id": "ta-20261223-112146-ALOY",
+              "symbol": "ALOY",
+              "qty": "6",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 5.08,
+              "stop_loss": 4.67,
+              "legs": [
+                "fd260e56-22c0-490d-a09f-3e8eba92eb18",
+                "c0722aef-ea3c-4f30-ac9a-5b037fe83a37"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T11:52:13-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1146.json",
+        "shortlist": [
+          "RETO",
+          "USAR",
+          "SKIL",
+          "HUBG",
+          "MP",
+          "NUAI",
+          "CSBR",
+          "ALM",
+          "TOP",
+          "UUUU",
+          "BNAI",
+          "PPCB",
+          "AGEN",
+          "EUDA",
+          "ATER"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "MP",
+            "action": "submitted",
+            "order": {
+              "symbol": "MP",
+              "qty": 3,
+              "est_cost": 133.83,
+              "entry_ref": 44.61,
+              "take_profit": 47.46,
+              "remaining_take_profit_pct": 6.39,
+              "stop_loss": 43.42,
+              "confidence": 0.65,
+              "client_order_id": "ta-20261223-115212-MP",
+              "analysis_price": 44.95,
+              "live_price_change_pct": -0.76
+            },
+            "broker": {
+              "id": "74af3608-5015-410b-8b3c-7c980b14ff58",
+              "client_order_id": "ta-20261223-115212-MP",
+              "symbol": "MP",
+              "qty": "3",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 47.46,
+              "stop_loss": 43.42,
+              "legs": [
+                "d20c74c7-3e61-4478-aec6-8429d540d40d",
+                "246b0be0-d252-4dbe-acfb-304612832164"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "position size cap exceeded, skipped: 1 share at $6.73 > current cash-based budget ($0.66)"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGEN",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T12:22:03-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1216.json",
+        "shortlist": [
+          "RETO",
+          "USAR",
+          "SKIL",
+          "HUBG",
+          "TOP",
+          "CSBR",
+          "NUAI",
+          "ALM",
+          "UUUU",
+          "CTY",
+          "PPCB",
+          "ATER",
+          "EUDA",
+          "AGLT",
+          "BNAI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CTY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T12:51:35-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1246.json",
+        "shortlist": [
+          "RETO",
+          "USAR",
+          "SKIL",
+          "HUBG",
+          "TOP",
+          "CSBR",
+          "ALM",
+          "UUUU",
+          "NUAI",
+          "CTY",
+          "PPCB",
+          "EUDA",
+          "SA",
+          "ATER",
+          "AGLT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "ALM",
+            "action": "submitted",
+            "order": {
+              "symbol": "ALM",
+              "qty": 3,
+              "est_cost": 28.95,
+              "entry_ref": 9.65,
+              "take_profit": 10.49,
+              "remaining_take_profit_pct": 8.7,
+              "stop_loss": 9.31,
+              "confidence": 0.675,
+              "client_order_id": "ta-20261223-125135-ALM",
+              "analysis_price": 9.62,
+              "live_price_change_pct": 0.31
+            },
+            "broker": {
+              "id": "a097c9ba-89e1-4017-8b18-4f08a46fac33",
+              "client_order_id": "ta-20261223-125135-ALM",
+              "symbol": "ALM",
+              "qty": "3",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 10.49,
+              "stop_loss": 9.31,
+              "legs": [
+                "12c255cf-4685-4a12-a75b-eeac3f78fd4c",
+                "20d4374b-58f6-40a5-a948-474286c38f28"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CTY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T13:22:11-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1316.json",
+        "shortlist": [
+          "RETO",
+          "USAR",
+          "ALOY",
+          "SKIL",
+          "HUBG",
+          "TOP",
+          "UUUU",
+          "CSBR",
+          "NUAI",
+          "CTY",
+          "EUDA",
+          "ATER",
+          "SA",
+          "AGLT",
+          "PPCB"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CTY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T13:51:26-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1346.json",
+        "shortlist": [
+          "RETO",
+          "ALOY",
+          "USAR",
+          "SKIL",
+          "HUBG",
+          "TOP",
+          "UUUU",
+          "CSBR",
+          "CTY",
+          "NUAI",
+          "AGLT",
+          "EUDA",
+          "ATER",
+          "PPCB",
+          "SA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CTY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T14:21:39-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1416.json",
+        "shortlist": [
+          "RETO",
+          "USAR",
+          "ALOY",
+          "SKIL",
+          "HUBG",
+          "NUAI",
+          "TOP",
+          "UUUU",
+          "CSBR",
+          "CTY",
+          "AGLT",
+          "ATER",
+          "SA",
+          "EUDA",
+          "PPCB"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "position size cap exceeded, skipped: 1 share at $6.81 > current cash-based budget ($2.28)"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CTY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T14:51:49-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1446.json",
+        "shortlist": [
+          "RETO",
+          "USAR",
+          "ALOY",
+          "SKIL",
+          "HUBG",
+          "TOP",
+          "UUUU",
+          "CSBR",
+          "NUAI",
+          "CTY",
+          "AGLT",
+          "EUDA",
+          "PPCB",
+          "ATER",
+          "SA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CTY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T15:22:11-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1516.json",
+        "shortlist": [
+          "RETO",
+          "USAR",
+          "ALOY",
+          "SKIL",
+          "HUBG",
+          "UUUU",
+          "NUAI",
+          "TOP",
+          "CSBR",
+          "CTY",
+          "AGLT",
+          "EUDA",
+          "SA",
+          "PPCB",
+          "ATER"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "position size cap exceeded, skipped: 1 share at $6.96 > current cash-based budget ($2.28)"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CTY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SA",
+            "reason": "bid/ask spread too wide: 3.90% (bid $24.40, ask $25.37); 1% max"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T15:51:43-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-23/shortlist_1546.json",
+        "shortlist": [
+          "RETO",
+          "ALOY",
+          "SKIL",
+          "USAR",
+          "HUBG",
+          "NUAI",
+          "UUUU",
+          "CSBR",
+          "TOP",
+          "SA",
+          "AGLT",
+          "EUDA",
+          "BNAI",
+          "PPCB",
+          "CYPH"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HUBG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NUAI",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "UUUU",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SA",
+            "reason": "bid/ask spread too wide: 18.16% (bid $21.43, ask $25.71); 1% max"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-23T15:51:43-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}
