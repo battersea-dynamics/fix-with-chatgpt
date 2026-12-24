@@ -1,0 +1,677 @@
+{
+  "date": "2026-12-24",
+  "events": [
+    {
+      "at_et": "2026-12-24T07:46:35-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "13:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-24T08:51:51-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 0
+      }
+    },
+    {
+      "at_et": "2026-12-24T09:31:31-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "CLRO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CMRC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GLNG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "METC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PMT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RLMD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SVAQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WYFI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XIFR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-24T10:21:42-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-24/shortlist_1016.json",
+        "shortlist": [
+          "RETO",
+          "CMRC",
+          "XIFR",
+          "AGLT",
+          "EUDA",
+          "TOP",
+          "SKIL",
+          "ATER",
+          "PPCB",
+          "IAM",
+          "WYFI",
+          "PLAY",
+          "CSBR",
+          "CLRO",
+          "QMCO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CMRC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XIFR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WYFI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CLRO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QMCO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-24T10:51:59-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-24/shortlist_1046.json",
+        "shortlist": [
+          "RETO",
+          "CMRC",
+          "XIFR",
+          "AGLT",
+          "SPWR",
+          "TOP",
+          "SKIL",
+          "QXL",
+          "ATER",
+          "PPCB",
+          "EUDA",
+          "CSBR",
+          "PLAY",
+          "IAM",
+          "CLRO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CMRC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XIFR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CLRO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-24T11:21:22-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-24/shortlist_1116.json",
+        "shortlist": [
+          "RETO",
+          "CMRC",
+          "XIFR",
+          "AGLT",
+          "SPWR",
+          "SKIL",
+          "TOP",
+          "ATER",
+          "PPCB",
+          "QXL",
+          "EUDA",
+          "CSBR",
+          "PLAY",
+          "CLRO",
+          "QMCO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CMRC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XIFR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CLRO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QMCO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-24T11:51:44-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-24/shortlist_1146.json",
+        "shortlist": [
+          "RETO",
+          "CMRC",
+          "XIFR",
+          "AGLT",
+          "SKIL",
+          "ATER",
+          "TOP",
+          "PPCB",
+          "SPWR",
+          "EUDA",
+          "QXL",
+          "CSBR",
+          "PLAY",
+          "QMCO",
+          "AIIO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CMRC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XIFR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QMCO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AIIO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-24T12:21:47-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-24/shortlist_1216.json",
+        "shortlist": [
+          "RETO",
+          "CMRC",
+          "XIFR",
+          "AGLT",
+          "FLD",
+          "SPWR",
+          "SKIL",
+          "ATER",
+          "TOP",
+          "PPCB",
+          "QXL",
+          "EUDA",
+          "MOVE",
+          "CSBR",
+          "PLAY"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CMRC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XIFR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAY",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-24T12:51:48-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1247",
+        "shortlist_file": "data/lists/2026-12-24/shortlist_1247.json",
+        "shortlist": [
+          "RETO",
+          "CMRC",
+          "XIFR",
+          "FLD",
+          "AGLT",
+          "SPWR",
+          "ATER",
+          "TOP",
+          "SKIL",
+          "PPCB",
+          "EUDA",
+          "QXL",
+          "CSBR",
+          "MOVE",
+          "PLAY"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "RETO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CMRC",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XIFR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AGLT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SPWR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ATER",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TOP",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PPCB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EUDA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSBR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "MOVE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "PLAY",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-24T12:51:48-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 6,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}
