@@ -1,0 +1,235 @@
+{
+  "generated_at": "2026-12-28T14:51:24-05:00",
+  "submit": true,
+  "decisions": [
+    {
+      "symbol": "EHGO",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 5.1,
+      "stop_loss_pct": 3.0,
+      "reasoning": "net -0.35 = bull 0.45 - bear 0.80 (buy at >= +0.20). BULL: EHGO shows strong momentum today with a 22.09% gain, sitting at $4.20 and trading at 2.79x normal relative volume while maintaining rank 1 across 10 consecutive observations. The catalyst report contains no news explaining today's specific move, but the stock previously appeared in postmarket gainers headlines on December 24, demonstrating persistent interest. Despite a pullback of 6.4588% from its observed high of $4.49, the price remains 101.70% above its 20-day MA, confirming robust participation and room to run for short-term swing traders. BEAR: EHGO is displaying clear intraday exhaustion after a +22.09% surge, having pulled back 6.46% from its observed high of $4.49 down to $4.20 across 270 minutes. The session momentum history confirms measurable deterioration, showing negative returns since first seen (-5.5118%) and consecutive downward intervals that indicate buying pressure has stalled. Furthermore, the distance from its 20-day MA stands at +101.70%, leaving the stock severely overextended while volume participation dries up with a meager rel_volume_rate_per_30m of 0.0127. Buying here means acting as late exit liquidity for the postmarket momentum identified on December 24 and December 28 without any fresh fundamental catalyst to sustain the current valuation.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "USAR",
+      "signal": "hold",
+      "confidence": 0.55,
+      "take_profit_pct": 7.8,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net +0.10 = bull 0.80 - bear 0.70 (buy at >= +0.20). BULL: USAR is surging today with a powerful 14.93 percent gain to $7.00, backed by heavy relative volume of 3.36x normal and strong intraday persistence shown across 10 consecutive observations over 270 minutes, culminating in a 7.69 percent gain since first seen. This upward momentum is directly fueled by fresh same-session catalysts on December 28, 2026, including Yahoo headlines reporting that USAR, MP, and UUUU shares jumped overnight following Trump's China chip move and retail speculation that major tech suppliers could back domestic sources. With the price holding firmly near its observed high of $7.01, showing a negligible drawdown of just 0.07 percent and a rank improvement to 2, the tape confirms robust continuation potential for a short-term swing. BEAR: USAR is surging +14.93% on the day and sitting +12.33% above its 20-day moving average entirely driven by speculative retail headlines regarding Trump's China chip move, as explicitly noted in Yahoo's same-session headlines on 2026-12-28. ChartMill's same-session headline explicitly warns that this rare earth rebound looks speculative as earnings quality lags. Furthermore, the same-session momentum history reveals clear signs of exhaustion with price acceleration dropping to -2.57 percentage points and a relative volume rate per 30 minutes slowing to just 0.302, showing participation is fading rapidly even as the stock trades near its day's high of $7.01.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CM",
+      "signal": "buy",
+      "confidence": 0.6,
+      "take_profit_pct": 1.88,
+      "stop_loss_pct": 0.9,
+      "reasoning": "net +0.20 = bull 0.70 - bear 0.50 (buy at >= +0.20). BULL: CM demonstrates strong momentum persistence supported by an exceptional relative volume of 5.33x normal alongside a fresh same-session headline on December 28 stating the stock still looks reasonable at today's price. Furthermore, an upcoming ex-dividend date on December 29 with a $0.9525 rate creates near-term buying interest. The session history confirms persistence across 4 consecutive scans over 90 minutes, maintaining a tight drawdown of only -0.0498 percent from its observed high of $105.36. BEAR: Buying CM today exposes the position to an immediate mechanical headwind with the ex-dividend date scheduled for 2026-12-29, exactly 1 calendar day after the session, which will introduce a downward price adjustment that can trip stops. Furthermore, the same-session momentum shows measurable deterioration across the 30-minute intervals: the rank dropped from 2 to 3 (-1 rank improvement), the score dropped by -0.9091, and relative volume rate sits at an anemic 0.0249 per 30m despite the heavy headline relative volume of 5.33x. This divergence indicates that participation is fading rapidly while the price sags 0.33% on the day from its observed high. The fresh Yahoo headline 'CIBC (TSX:CM) Stock Still Looks Reasonable At Today\u2019s Price' from session date 2026-12-28 offers no new operational catalyst, leaving the stock vulnerable to profit-taking against this stalling intraday tape.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SGLY",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 5.74,
+      "stop_loss_pct": 2.36,
+      "reasoning": "net +0.00 = bull 0.65 - bear 0.65 (buy at >= +0.20). BULL: SGLY is demonstrating powerful momentum today, trading at $5.13 with a massive 20.99% day change and sitting at its exact observed high of the session with 0.0% drawdown. The tape confirms persistent strength through 10 consecutive scans over 270 minutes, showing a return since first seen of 11.4007%, an acceleration of 4.2972 percentage points, and rank improvement of 2 spots up to rank 4 alongside volume expanding at 1.14x normal. While the catalyst report contains no fresh same-session headlines explaining the move beyond a 4-day-old mention from ChartMill on 2026-12-24 noting SGLY among market movers, the robust internal session metrics independently confirm persistent buying pressure and volume participation. Therefore, the continuation pattern supports an immediate long entry with a disciplined risk framework. BEAR: SGLY is flashing extreme extension risk, trading 73.14% above its 20-day moving average alongside a 20.99% single-session gain to reach an observed high of $5.13. The catalyst report offers no fundamental driver for today's price action, showing only generic mover headlines from December 24, which are four calendar days old and provide zero fresh justification for buying here. Although the stock shows current high-rank persistence with zero drawdown from its observed high, entering at this extreme vertical displacement from the 20-day average exposes a buyer to severe mean-reversion vulnerability.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "FLD",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: Fold Holdings (FLD) is seeing strong positive momentum, evidenced by a 22.45% day change and a price sitting 72.89% above its 20-day moving average at $12.00. The stock is backed by recent fundamental catalysts from 4 calendar days before the session on 2026-12-24, including being highlighted as a postmarket gainer by ChartMill and receiving a fair value boost from analysts reworking expectations on Yahoo. While relative volume is low at 0.23x and the session shows a minor pullback with a 3.3256% drawdown from its observed high of $12.4128, the stock has maintained 10 consecutive observations over 270 minutes with a solid 7.5269% return since first seen. This combination of fundamental analyst support and strong intraday persistence provides a viable setup for a short-term continuation trade. BEAR: Buying FLD right now means chasing a +22.45% day gain that has already stretched the price 72.89% above its 20-day moving average on exhausted momentum. The underlying catalysts\u2014such as the December 24 Yahoo headline regarding analyst fair value adjustments and postmarket mover status\u2014are four calendar days old and fully digested by the market, leaving zero fresh fundamental fuel for today's session. Furthermore, the intraday tape shows clear evidence of deterioration: relative volume is anemic at 0.23x normal, price acceleration has turned negative at -1.48 percentage points, and the stock is currently drawing down 3.33% from its observed high while sliding in rank.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "JUNS",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: JUNS is demonstrating persistence over 10 consecutive observations across 270 minutes since first seen, achieving a 5.49% return from first seen alongside zero drawdown from its observed high of $3.745. The catalyst report contains no news explaining or supporting this specific move, making this a pure tape-driven setup relying strictly on intraday continuation mechanics. Despite a relative volume of only 0.08x normal, the price remains well-elevated at +141.66% above its 20-day moving average. This tape-only case offers modest continuation potential backed by positive price development, but lacks volume confirmation or fundamental catalysts. BEAR: Buying JUNS today is highly hazardous due to severe volume non-confirmation and clear tape deterioration. Despite trading at $3.75 and sitting +141.66% away from its 20-day MA, relative volume has completely dried up to a negligible 0.08x normal with a microscopic volume rate per 30m of 0.0014. Furthermore, the intraday mechanics show undeniable exhaustion: rank slipped from 5 to 6, price acceleration has plummeted by -2.19% points, and the catalyst report contains zero company-specific news to justify or support the current extension. Entering this position now exposes the buyer to an aggressive mean-reversion trap on an illiquid, dying move.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "NUCL",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: Eagle Nuclear Energy's fresh headline from today, 2026-12-28, regarding its definitive all-stock deal to acquire Noble Plains Uranium and add 5,965 acres across Wyoming provides a fundamental catalyst that could spark a strong recovery bounce. Despite the session's steep -25.99% day change and a drawdown of -5.75% from its observed high of $2.78, NUCL maintains an elevated relative volume of 1.36x normal and sits 8.33% above its 20-day moving average at $2.62. With 10 consecutive snapshot observations over 270 minutes confirming active market attention to the acquisition news, the deeply oversold conditions offer an attractive entry for a short-term mean-reversion trade. The combination of major strategic expansion news and persistent high volume creates a compelling tactical window for a sharp upside correction. BEAR: Eagle Nuclear Energy's same-session announcement of a definitive all-stock deal to acquire Noble Plains Uranium has triggered an acute negative reaction, with NUCL down 25.99% to $2.62. The session history shows persistent deterioration across 270 minutes since first seen, featuring a drawdown of 5.75% from its observed high of $2.78 and only 2 positive observed intervals out of 9. Furthermore, relative volume has stalled at 1.36x normal with a low rate-per-30m of 0.0453 and a falling participation pace of -0.0554, confirming that selling pressure is dominating this all-stock dilution event without defensive buying support.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "RNW",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 1.88,
+      "stop_loss_pct": 1.12,
+      "reasoning": "net +0.00 = bull 0.50 - bear 0.50 (buy at >= +0.20). BULL: RNW trades at $6.96 supported by heavy relative volume reaching 3.79x normal levels. The stock is backed by fundamental momentum from S&P Global's Corporate Sustainability Assessment published on 2026-12-22 ranking ReNew as the world's highest-scoring electric utility. Although same-session momentum shows a minor pullback of 0.2865 percent from its observed high of $6.98 across 4 consecutive scans, volume expansion and leadership in sustainability provide a solid foundation for near-term continuation. The combination of elevated participation and institutional-grade ESG recognition justifies entering a long position with structured risk controls. BEAR: RNW presents a stagnant price action combined with stale headline catalysts that fail to drive fresh accumulation during the current session. The stock's positive news, such as its ranking in S&P Global's Corporate Sustainability Assessment, was published 6 days ago on 2026-12-22, rendering the catalyst old and already priced in by the market. Furthermore, same-session momentum shows measurable deterioration with a negative return of -0.2865% since first seen and zero positive observed intervals across 30-minute snapshots. With day change flat at +0.00% despite an elevated relative volume of 3.79x, high participation is failing to translate into price appreciation, pointing directly to a distribution dynamic where heavy volume absorbs buying interest without progress.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "EGG",
+      "signal": "hold",
+      "confidence": 0.55,
+      "take_profit_pct": 2.62,
+      "stop_loss_pct": 1.12,
+      "reasoning": "net +0.10 = bull 0.60 - bear 0.50 (buy at >= +0.20). BULL: EGG displays compelling intraday persistence today with 10 consecutive scans over 270 minutes, showing a positive return since first seen of 0.9789% and 6 positive observed intervals out of 9. Volume is robust at 2.96x normal alongside a minimal drawdown of just -0.149% from its observed high of $13.42, demonstrating tight consolidation near session peaks. While the catalyst report reveals no immediate breaking news today aside from an Enigmatig partnership headline on 2026-12-22, the tape itself confirms strong momentum and buying pressure. With price sitting +11.34% above its 20-day MA at $13.40, the continuation setup is fully backed by volume and steady upward progression. BEAR: Buying EGG today at $13.40 means chasing a stock that is already stretched 11.34% above its 20-day moving average on relative volume of 2.96x. Furthermore, the only available news headline, 'Enigmatig Bridges Singapore and Thailand With Inaugural NUS Internship Program', is from 2026-12-22 (6 calendar days before the session) and is entirely stale relative to today's price action. With no fresh catalysts and a score change of -0.3776 alongside a stagnant rank of 9, the tape shows participation is stalling out at highs. Entering at this level leaves buyers vulnerable to mean reversion as the stale headline fully loses any remaining momentum.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "IMTX",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 3.38,
+      "stop_loss_pct": 2.03,
+      "reasoning": "net -0.25 = bull 0.40 - bear 0.65 (buy at >= +0.20). BULL: IMTX trades at $6.25 with robust relative volume reaching 3.02x normal despite a modest day change of -2.95%. The same-session momentum history shows 2 consecutive scans over 30 minutes with a positive return of 0.40% since first seen and zero drawdown from its observed high of $6.25. Note that the catalyst report contains no recent earnings, dividends, or news to explain this move, leaving it as a pure tape-driven setup. Because there are only 2 consecutive observations rather than the required 3 for higher confidence confirmation, this tape-only case remains a coin flip. BEAR: Buying IMTX today exposes a trader to significant uncertainty driven by a complete absence of fresh catalyst news in the provided report to justify its 3.02x relative volume rate. Furthermore, the stock is showing measurable tape deterioration with a negative day change of -2.95% and sitting -4.53% below its 20-day moving average while holding stagnant at rank 10 with a declining score change of -0.4704. With a very weak volume rate per 30 minutes of just 0.0602 and a falling_knife_rebound setup lacking fundamental headline backing, entering long right now risks catching a dropping asset with fading participation.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BILI",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.60 = bull 0.25 - bear 0.85 (buy at >= +0.20). BULL: BILI trades down 8.07 percent today to $12.31 amid broader market moving lower in the same US trading-session date headline from Benzinga, presenting an oversold dip-buying opportunity that builds on recent valuation interest like the December 25 Yahoo report questioning if it has fallen too far below its cash flow value. Although relative volume is elevated at 2.52x normal, the tape shows weak persistence with 10 consecutive observations revealing a negative return of 2.88 percent since first seen, 9 observed intervals with only 1 positive interval, and a drawdown of 2.88 percent from the observed high of $12.675. Nothing in the catalyst report provides a positive fundamental catalyst to drive an immediate reversal, making this a purely speculative dip-buying setup with modest conviction. BEAR: Buying BILI today means stepping directly in front of an 8.07% collapse on 2.52x relative volume, compounded by fresh same-session Benzinga headlines confirming broad pre-market downward pressure alongside an insider's recent $31 million stock sale on December 21. The intraday momentum history reveals clear deterioration across 270 minutes since first seen at 10:17 ET, showing 9 observed intervals with 8 negative returns and a persistent drawdown of -2.88% from the day's high of $12.675. With volume participation fading to a meager 0.0944 relative volume rate per 30-minute interval and zero positive interval momentum to arrest the slide, any entry here is attempting to catch a falling knife in a name actively bleeding cash-flow confidence and leadership shares.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bear: cited 3.1e+07 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "SKIL",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.60 = bull 0.25 - bear 0.85 (buy at >= +0.20). BULL: Skillsoft (SKIL) presents an interesting value proposition following recent attention from bargain hunters, as highlighted by Yahoo's headline on 2026-12-23. Despite a sharp single-session drop of -20.75% to $3.78, the stock maintains a healthy distance of +31.39% above its 20-day moving average and has persisted across 10 consecutive scan observations. However, with relative volume languishing at 0.23x and a negative return of -2.57% from its observed high of $3.88, participation remains weak and unconfirmed by the tape today. The fundamental catalyst from five days prior suggests residual interest, but the absence of volume support limits confidence in an immediate reversal. BEAR: Buying SKIL today means walking directly into a severe momentum collapse backed by non-confirming volume and stale promotional headlines. Despite sitting 31.39% above its 20-day moving average, the stock suffered a brutal 20.75% day change on relative volume of just 0.23x normal, proving total lack of institutional sponsorship. Furthermore, the 270-minute intraday observation window shows persistent deterioration with a return since first seen of -2.57% and relative volume rate dwindling to a negligible 0.0043 per 30 minutes. The only available news consists of a dated Yahoo piece from 5 calendar days prior ('Here Is Why Bargain Hunters Would Love Fast-paced Mover Skillsoft (SKIL)') which has long been fully priced in, leaving late buyers as exit liquidity for an exhausted extension.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "AGLT",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 4.6,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: Agility Robotics (AGLT) has recently enjoyed massive momentum, fueled by headlines like the December 23, 2026 report on moving Digit into commercial deployments ahead of its SPAC listing, and Yahoo's December 25 piece on Santa delivering big gains. Despite today's 10.25% pullback to $16.03, the stock remains 46.63% above its 20-day moving average, showing strong medium-term strength. The intraday tape records 10 consecutive observations over 270 minutes with 4 positive intervals and a minor 5.54% drawdown from its observed high of $16.97. Entering now offers a compelling rebound opportunity capitalizing on recent high-profile catalysts and underlying trend persistence. BEAR: AGLT is suffering a sharp intraday reversal, down -10.25% on the session while sitting 46.63% above its 20-day moving average, creating a dangerous chasing and exhaustion profile. The same-session momentum history shows clear deterioration with a 5.54% drawdown from the observed high and relative volume running at just 0.90x normal, indicating that participation is entirely failing to confirm the prior extension. Furthermore, the supportive headlines\u2014such as 'Santa Delivers Big Gains for Agility Robotics (AGLT) Investors' from 3 calendar days ago on 2026-12-25 and the commercial deployment updates\u2014are now days old and fully digested by the market, leaving late buyers as exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BFLY",
+      "signal": "hold",
+      "confidence": 0.35,
+      "take_profit_pct": 2.19,
+      "stop_loss_pct": 1.56,
+      "reasoning": "net -0.30 = bull 0.45 - bear 0.75 (buy at >= +0.20). BULL: Butterfly Network (BFLY) is showing resilience with 3 consecutive observations over 60 minutes and a positive return of 1.1055% since first seen, despite a wider day change of -11.44%. The stock maintains a relative volume of 1.34x and an observed high of $5.0399 with a minimal drawdown of just -0.1964% from that high. While the catalyst report contains no specific breaking news today besides a recent Yahoo headline from 2026-12-24 discussing buyer sentiment, the tape itself confirms steady persistence after its first appearance at 13:47 ET. This structural stability following an oversold gap offers a compelling risk-reward entry for a short-term bounce. BEAR: BFLY is already in the middle of a steep sell-off, down -11.44% on the day and sitting 15.56% below its 20-day moving average. The same-session momentum history reveals clear deterioration, with price acceleration plunging by -1.501 percentage points and relative volume pace drying up to a meager 0.1078 per 30-minute interval with a -0.2195 rate change. Furthermore, the only catalyst available is a stale Yahoo headline from 2026-12-24 titled 'What Butterfly Network (BFLY) Buyers Were Betting On', which is 4 calendar days old and offers no fresh fundamental support for today's price action. Buying into this falling knife means catching a downtrend with fading volume and zero active catalysts.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "UUUU",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.27,
+      "reasoning": "net +0.00 = bull 0.70 - bear 0.70 (buy at >= +0.20). BULL: Energy Fuels (UUUU) is surging today with a 6.00% daily gain to $7.16, backed by a strong relative volume of 1.46x and same-session news highlighting that UUUU shares jumped following Trump\u2019s China chip move on 2026-12-28. Furthermore, the stock rocketed 14.2% higher for the week as noted in headlines from 2026-12-26, showing clear momentum and sector tailwinds. Despite a minor drawdown of 1.38% from its observed high of $7.255, the robust volume and fresh geopolitical catalysts provide strong upside continuation potential over the next few days. BEAR: Buying UUUU at $7.16 exposes a buyer to clear chasing vulnerabilities, as the stock is already extended 22.72% above its 20-day moving average on a +6.00% day change driven entirely by speculative same-session retail headlines regarding Trump's China chip move. ChartMill explicitly notes that this rare earth stocks rebound 'looks speculative as earnings quality lags,' meaning fresh capital is buying an overextended headline rather than fundamental value. Furthermore, same-session momentum shows measurable intraday deterioration with a return of -1.3784% from its observed high of $7.255 after 270 minutes, indicating that the initial gap-up is fading. Entering at this level means taking on high exhaustion risk right as retail momentum stalls out.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ],
+  "execution_report": [
+    {
+      "symbol": "EHGO",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "USAR",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "CM",
+      "action": "skipped",
+      "reason": "position size cap exceeded, skipped: 1 share at $105.49 > current cash-based budget ($4.02)"
+    },
+    {
+      "symbol": "SGLY",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "FLD",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "JUNS",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "NUCL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "RNW",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "EGG",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "IMTX",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "BILI",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "SKIL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "AGLT",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "BFLY",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "UUUU",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    }
+  ]
+}
