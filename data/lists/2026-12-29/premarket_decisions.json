@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-29T08:52:08-05:00",
+  "decisions": [
+    {
+      "symbol": "AVAH",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 3.12,
+      "stop_loss_pct": 1.56,
+      "reasoning": "net -0.05 = bull 0.70 - bear 0.75 (buy at >= +0.20). BULL: AVAH displays a solid pre-market volume signature of 7,315 shares, representing a 25.22x multiple over its baseline average, pushing the stock up +6.02% to $14.10 from a $13.30 close. This move is supported by recent fundamental catalysts, notably RBC Capital's December 22 reiteration of an Outperform rating and a $17 price target, highlighting expected benefits from California PDN rate hikes. The candle structure reads as a bullish continuation with a 0.7 conviction, confirming that buyers are sustaining interest rather than fading. This combination of heavy relative volume, positive analyst backing, and constructive gap action provides a reliable setup for an opening long trade. BEAR: AVAH is setting up a classic gap-fade and thin-tape pricing failure mode at today's open, driven by stale news. The only fundamental catalyst on the tape is the December 22 RBC Capital note discussing the California PDN rate hike and maintaining a $17 price target, which is nearly a full week old and fully digested by the market. Meanwhile, the pre-market volume of just 7,315 shares is a thin tape that will be easily overridden by institutional liquidity at 9:30, rendering the +6.02% gap to $14.10 illusory. With no fresh catalysts and a volume signature that fails to back up the continuation bias, buying the open serves merely as exit liquidity for earlier longs.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "HDB",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 0.94,
+      "stop_loss_pct": 0.62,
+      "reasoning": "net -0.50 = bull 0.25 - bear 0.75 (buy at >= +0.20). BULL: HDB is trading down 1.42% in the pre-market with volume at 21,592 shares, which represents nearly 7x its baseline average. No specific headline directly explains today's gap down, though the Fintel filing from December 22 noted a scheduled board meeting for financial results and trading window closure. Despite the bearish candle structure read and reversal pattern conviction of 0.85, the elevated volume footprint shows active participation rather than a dead tape. A contrarian long entry at the open relies on this heightened volume soaking up the selling pressure and initiating a mean-reversion bounce. However, with the structural bias pointing firmly downward and no fresh catalyst today, the case remains highly speculative. BEAR: The pre-market gap-down of -1.42% to $27.68 is driven primarily by exhaustion structure and thin-tape pricing, with volume sitting at a modest 21,592 shares and exhibiting an opening-auction reversal risk. The only recent fundamental catalyst is the December 22nd Fintel filing announcing a board meeting and trading window closure, an administrative event that is completely stale and already priced in by the market. With the candle agent signaling a bearish reversal at 0.85 conviction, this lower print is simply an extension of routine drift rather than a durable trend, making buying the open an exercise in catching a falling knife on thin liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "HNRG",
+      "signal": "hold",
+      "confidence": 0.175,
+      "take_profit_pct": 1.44,
+      "stop_loss_pct": 0.86,
+      "reasoning": "net -0.65 = bull 0.20 - bear 0.85 (buy at >= +0.20). BULL: There is no recent news headline in the provided data that explains this pre-market move, as the only headline refers to Talen Stock on December 22, 2026, leaving HNRG with no specific company catalyst. The pre-market data shows a negative gap of 3.22% with 10,022 shares of volume, which is 5.81x the baseline average, but the candle structure explicitly reads as a bearish reversal with a high conviction of 0.85. Because the structure is distinctly bearish and there is no positive fundamental story to anchor a buy thesis, attempting to go long here relies entirely on weak generic gap-fading mechanics rather than strong supportive evidence. Therefore, this is a low-conviction setup with no specific positive catalyst. BEAR: HNRG is exhibiting a classic gap-down exhaustion structure with a bearish conviction score of 0.85, matching an opening-auction reversal where pre-market direction fails at the open. The volume signature of just 10,022 shares is entirely dependent on thin-tape pricing, meaning this pre-market depth is insufficient to hold the $9.77 print once real liquidity hits at 9:30. Furthermore, there is zero fresh news backing this downward gap; the only recent headline is an irrelevant Yahoo opinion piece from December 22 ('Is Talen Stock Paying You Enough For The Swings?'), proving this move is starved of a durable catalyst and primed to fade or trap opening buyers.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "IONQ",
+      "signal": "hold",
+      "confidence": 0.54,
+      "take_profit_pct": 3.3,
+      "stop_loss_pct": 1.5,
+      "reasoning": "net +0.08 = bull 0.88 - bear 0.80 (buy at >= +0.20). BULL: IONQ is gapping +6.70% to $31.55 on heavy pre-market volume of 1,880,863 shares, representing 3.44x its baseline average, driven by the December 29, 2026 headline regarding its S&P MidCap 400 Index inclusion. This structural index addition forces mandatory passive institutional buying that easily justifies the momentum. The candle agent reads a reversal gap with a high bullish conviction of 0.85, confirming that the overnight bid is sustained rather than a fleeting spike. Buying the open captures this persistent institutional accumulation as the broader market digests the index rebalancing flow. BEAR: The +6.70% gap to $31.55 is driven almost entirely by a classic index inclusion event, specifically the 'IonQ Soars 6% After Hours on S&P MidCap 400 Index Inclusion' headline from December 29, 2026. Index inclusion pumps are the textbook definition of already-priced-in event risk; passive buying occurs at the close, meaning this morning's open is purely exit liquidity for pre-market participants. While volume is elevated at 1.88M shares, broader macro headwinds highlighted in the same morning's 'S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage' news create an opening-auction reversal hazard as real institutional liquidity arrives to sell strength into a slipping broader tape.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "LI",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 2.93,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net +0.00 = bull 0.70 - bear 0.70 (buy at >= +0.20). BULL: Li Auto shows a solid pre-market volume of 101,675 shares, representing 7.61x its baseline average, which indicates genuine institutional interest following the December 23 headline regarding its AI chip unit spinoff after a 1.625 billion yuan investment. The price has gapped up +2.14% to $12.29 and maintains a bullish continuation structure with a conviction score of 0.7. This sustained accumulation footprint above yesterday's close of $12.03 supports a momentum play for the open. Therefore, buying at the open offers a high-probability setup to capture near-term continuation as the market absorbs the structural spin-off news. BEAR: Li Auto's meager +2.14% pre-market gap on 101,675 shares is a textbook setup for a gap fade, driven by stale December 23rd headlines regarding its AI chip unit spin-off and peer comparisons that are already fully absorbed by the market. With zero fresh catalysts to justify sustained buying, this thin-tape pricing of $12.29 will likely face an opening-auction reversal the moment institutional liquidity hits the tape at 9:30. The gap has clearly stopped building, meaning the reaction to last week's news is finished and chasing this open leaves buyers as exit liquidity.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 1.625e+09 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "RGTI",
+      "signal": "hold",
+      "confidence": 0.55,
+      "take_profit_pct": 4.23,
+      "stop_loss_pct": 1.62,
+      "reasoning": "net +0.10 = bull 0.80 - bear 0.70 (buy at >= +0.20). BULL: Rigetti is backed by a tangible structural catalyst today, specifically the December 29, 2026 headline announcing the deployment and C-DAC acceptance of India's largest operational quantum computer, a 108-qubit system. This fundamental milestone is powerfully validated by the pre-market footprint, printing heavy and sustained volume at 746,579 shares (3.18x the baseline average). Combined with a bullish reversal candle structure rated at 0.7 conviction, the tape shows genuine institutional accumulation overcoming minor overhead doubt. BEAR: Rigetti's pre-market gap to $10.56 is a textbook opening-auction reversal setup driven by the December 29th headline 'Rigetti Deploys India's Largest Operational Quantum Computer: 108-Qubit System Accepted by C-DAC'. While international deployment is positive, the modest 3.23% gap and 746,579 share volume represent an unconvincing response to major news, indicating thin-tape pricing that real opening liquidity will routinely overrule. Compounding this risk, conflicting headlines on the exact same morning\u2014such as 'Why Investors Are Dumping Rigetti Computing (RGTI) Ahead of 2027'\u2014show deeply divided sentiment that makes this gap vulnerable to an immediate fade once the regular session opens.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SGLY",
+      "signal": "hold",
+      "confidence": 0.45,
+      "take_profit_pct": 6.9,
+      "stop_loss_pct": 2.59,
+      "reasoning": "net -0.10 = bull 0.75 - bear 0.85 (buy at >= +0.20). BULL: SGLY demonstrates a massive, genuine pre-market footprint with 1.94 million shares traded, representing an extraordinary 52.53x relative volume over its baseline average, while holding a 20.24% gap at $6.12. The candle structure explicitly confirms continuation with a high conviction bias of 0.85, showing that institutional accumulation is active rather than fading. Reviewing the available news, there are no specific fundamental headlines explaining this exact move beyond routine unusual volume mentions from December 28 and December 24, indicating that the bull case relies entirely on the pure, forceful technical footprint of heavy pre-market buying. Despite the absence of a distinct fundamental news catalyst in the provided feed, the raw volume magnitude and structural persistence validate the opening momentum for an immediate continuation trade. BEAR: SGLY is flashing classic exhaustion and already-priced-in failure modes based on its lack of fresh fundamental catalysts and reliance on recycled momentum. The latest available news consists entirely of lagging ChartMill mentions from December 28 and December 24 noting unusual volume and market mover status, with zero substantive corporate developments explaining why the stock should gap up +20.24% to $6.12. Furthermore, while pre-market volume of nearly 2 million shares looks high against its baseline, the complete absence of a new fundamental headline means this gap is purely driven by retail momentum chasing stale ChartMill leaderboard lists. Buying this thin-tape pre-market pricing at the open hands early momentum traders easy exit liquidity right before the inevitable gap fade takes hold.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "TLS",
+      "signal": "hold",
+      "confidence": 0.55,
+      "take_profit_pct": 3.12,
+      "stop_loss_pct": 1.56,
+      "reasoning": "net +0.10 = bull 0.85 - bear 0.75 (buy at >= +0.20). BULL: Telos (TLS) exhibits a compelling pre-market footprint backed by recent analyst support, notably B. Riley Securities reiterating a Buy and raising their price target to $16 on December 23, followed by a fair value lift on December 25. Today's pre-market volume reaches 14,704 shares, representing 3.42x the baseline average, confirming sustained accumulation rather than a random tick. The pre-market gap holds firm at +1.98% to $12.34, perfectly aligned with the candle agent's bullish continuation pattern and high conviction read of 0.9. This structural alignment of analyst momentum, heavy relative volume, and clean continuation architecture provides a high-probability setup for an opening long position. BEAR: The pre-market move in TLS is a textbook already-priced-in gap built on stale analyst chatter from the B. Riley Securities reiteration on December 23 and the Yahoo fair value lift on December 25. With pre-market volume sitting at a meager 14,704 shares, the 1.98% gap to $12.34 is a product of thin-tape pricing that real opening liquidity will routinely overrule. Furthermore, the absence of fresh catalysts means the reaction to the analyst target hike to $16 is entirely finished, turning today's open into prime exit liquidity for early holders before a classic gap fade.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "UA",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 2.93,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net +0.00 = bull 0.70 - bear 0.70 (buy at >= +0.20). BULL: Under Armour is backed by a specific fundamental catalyst following the December 28 headline where Fairfax Financial disclosed a $23.3M stock buy, driving institutional sponsorship. The pre-market footprint shows sustained interest with volume printing at 22,718 shares, a robust 7.42x multiple over the 3,062 baseline average. Furthermore, the candle structure read indicates a bullish reversal pattern with a 0.7 conviction, confirming that buyers are stepping in to support the gap up to $4.15 from yesterday's $4.05 close. BEAR: The pre-market gap of +2.47% to $4.15 on 22,718 shares is built entirely on the Yahoo headline from December 28, 2026 regarding Fairfax Financial disclosing a $23.3M stock buy. This catalyst is already stale and fully priced in, leaving the thin-tape pre-market pricing vulnerable to a classic gap fade once real liquidity hits at the open. Furthermore, with pre-market volume fading relative to the initial headline reaction, this minor 10-cent move represents standard exit liquidity rather than a durable trend.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "UTI",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 2.59,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: UTI displays a genuine pre-market footprint with volume printing at 9,388 shares, representing a robust 10.99x multiple over its baseline average, driving a +5.63% gap to $28.52. The candle structure read confirms a bullish continuation pattern with a high conviction score of 0.9, suggesting that buying pressure is building effectively into the open. Notably, a review of the recent news block reveals no specific headline explaining this move for UTI, as the available articles pertain entirely to other tickers. However, the sheer weight of the relative volume and the clean structural continuation support a long position to capture immediate opening momentum. BEAR: The pre-market move in UTI is suffering from an absolute vacuum of stock-specific catalysts, with zero headlines mentioning Universal Technical Institute in the recent news block; the only semiconductor and private market articles provided discuss entirely different tickers like UCTT and HLNE. This is a classic thin-tape pricing illusion, where a meager pre-market volume of just 9,388 shares has pushed the stock up 5.63% off a $27.00 close into $28.52 without any institutional sponsorship or verified news. Because real opening liquidity at 9:30 will completely overwhelm this thin retail tape, this setup exhibits textbook gap-fade failure characteristics where the open will mark the absolute high of the day.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "XPEV",
+      "signal": "hold",
+      "confidence": 0.575,
+      "take_profit_pct": 4.23,
+      "stop_loss_pct": 1.62,
+      "reasoning": "net +0.15 = bull 0.85 - bear 0.70 (buy at >= +0.20). BULL: XPEV shows a compelling pre-market footprint backed by heavy volume of 526,172 shares, representing 3.77x its baseline average, and a solid 5.18% gap to $9.54. This active buying is directly catalyzed by today's 2026-12-29 headlines regarding the strategic partnership with Senior Auto and Joynext to accelerate the commercial adoption of its Turing AI Chip beyond passenger vehicles. The candle structure strongly reinforces this momentum with a bullish reversal pattern and a high conviction score of 0.85. With the volume footprint sustaining the gap into the open, buyers have a clear fundamental and technical basis to push for continuation. BEAR: XPEV opens up 5.18% at $9.54 on 526k shares, but the simultaneous December 29 headlines tell a conflicting story of exhaustion, highlighted by the Yahoo piece titled 'XPeng (XPEV) is Running Out of Momentum.' Furthermore, the partnership news regarding the Turing AI chip with Joynext and Senior Auto is offset by broader macroeconomic headwinds from December 28 showing EV stocks and Nio falling 5% amid impending fourth-quarter delivery reports and chip curbs. This sets up a classic opening-auction reversal where thin pre-market liquidity driven by vague chip announcements will face immediate institutional selling pressure from real opening liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "YOU",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 3.16,
+      "stop_loss_pct": 1.44,
+      "reasoning": "net -0.20 = bull 0.65 - bear 0.85 (buy at >= +0.20). BULL: YOU is demonstrating a high-conviction breakout with 22.24x its baseline pre-market volume, indicating institutional participation is driving this move. The gap is holding firmly near the $60.60 level, suggesting buyers are absorbing supply rather than fading the move. While the recent December 28th headline regarding investor attention is generic and does not point to a specific material event, the pure technical footprint of volume-backed continuation confirms this is a momentum-led move rather than a fluke. The structural strength on the daily chart supports a bullish breakout follow-through. BEAR: The +4.27% pre-market gap in YOU is entirely unsupported by any hard fundamental catalyst, resting instead on a generic Yahoo opinion piece from December 28 titled 'CLEAR Secure, Inc. (YOU) is Attracting Investor Attention: Here is What You Should Know' that offers zero new earnings or operational data. With only 30,325 pre-market shares trading on this stale retail attention, the thin tape leaves the price vulnerable to an immediate opening-auction reversal when institutional volume hits at 9:30. This classic gap-fade failure mode means today's open will act as prime exit liquidity rather than a continuation structure.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ]
+}

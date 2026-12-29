@@ -1,0 +1,1259 @@
+{
+  "date": "2026-12-29",
+  "events": [
+    {
+      "at_et": "2026-12-29T07:46:25-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-29T08:52:08-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 0
+      }
+    },
+    {
+      "at_et": "2026-12-29T09:31:37-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "AVAH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HDB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HNRG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IONQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "LI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RGTI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "TLS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UTI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "XPEV",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YOU",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T10:22:49-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1016.json",
+        "shortlist": [
+          "SGLY",
+          "CRML",
+          "JUNS",
+          "GRML",
+          "ALOY",
+          "YAAS",
+          "CLRO",
+          "USAR",
+          "ABUS",
+          "EHGO",
+          "IONQ",
+          "QMCO",
+          "SKIL",
+          "CCOI",
+          "UAMY"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CLRO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IONQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QMCO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UAMY",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T10:52:41-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1046.json",
+        "shortlist": [
+          "SGLY",
+          "CRML",
+          "JUNS",
+          "GRML",
+          "ABUS",
+          "ALOY",
+          "YAAS",
+          "USAR",
+          "CCOI",
+          "EHGO",
+          "CYPH",
+          "IONQ",
+          "SKIL",
+          "CLRO",
+          "UAMY"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IONQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CLRO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UAMY",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T11:21:54-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1117",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1117.json",
+        "shortlist": [
+          "SGLY",
+          "CRML",
+          "JUNS",
+          "ABUS",
+          "GRML",
+          "CYPH",
+          "CCOI",
+          "YAAS",
+          "ALOY",
+          "USAR",
+          "EHGO",
+          "CLRO",
+          "IONQ",
+          "ARQQ",
+          "QMCO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CLRO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IONQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QMCO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T11:51:33-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1146.json",
+        "shortlist": [
+          "SGLY",
+          "ABUS",
+          "CRML",
+          "JUNS",
+          "YAAS",
+          "GRML",
+          "CCOI",
+          "CYPH",
+          "EHGO",
+          "ALOY",
+          "USAR",
+          "SKIL",
+          "NVA",
+          "IONQ",
+          "CLRO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NVA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IONQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CLRO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T12:21:34-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1216.json",
+        "shortlist": [
+          "SGLY",
+          "ABUS",
+          "CRML",
+          "JUNS",
+          "YAAS",
+          "GRML",
+          "CCOI",
+          "USAR",
+          "EHGO",
+          "ALOY",
+          "CYPH",
+          "SKIL",
+          "FLD",
+          "IONQ",
+          "NVA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IONQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NVA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T12:51:42-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1246.json",
+        "shortlist": [
+          "SGLY",
+          "ABUS",
+          "CRML",
+          "JUNS",
+          "CCOI",
+          "YAAS",
+          "GRML",
+          "USAR",
+          "EHGO",
+          "SKIL",
+          "ALOY",
+          "CYPH",
+          "FLD",
+          "CLRO",
+          "IONQ"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CLRO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "IONQ",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T13:21:57-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1317",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1317.json",
+        "shortlist": [
+          "SGLY",
+          "ABUS",
+          "CRML",
+          "JUNS",
+          "CCOI",
+          "YAAS",
+          "GRML",
+          "USAR",
+          "EHGO",
+          "SKIL",
+          "ALOY",
+          "FLD",
+          "CYPH",
+          "NVA",
+          "HLIT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NVA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HLIT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T13:51:56-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1346.json",
+        "shortlist": [
+          "SGLY",
+          "ABUS",
+          "CRML",
+          "JUNS",
+          "CCOI",
+          "YAAS",
+          "GRML",
+          "EHGO",
+          "USAR",
+          "FLD",
+          "SKIL",
+          "ALOY",
+          "CYPH",
+          "NVA",
+          "CLRO"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NVA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CLRO",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T14:21:30-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1416.json",
+        "shortlist": [
+          "SGLY",
+          "ABUS",
+          "CRML",
+          "JUNS",
+          "YAAS",
+          "CCOI",
+          "GRML",
+          "USAR",
+          "EHGO",
+          "FLD",
+          "SKIL",
+          "CYPH",
+          "ALOY",
+          "NVA",
+          "HLIT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NVA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "HLIT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T14:51:47-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1446.json",
+        "shortlist": [
+          "SGLY",
+          "ABUS",
+          "CRML",
+          "JUNS",
+          "FLD",
+          "CCOI",
+          "YAAS",
+          "GRML",
+          "EHGO",
+          "USAR",
+          "SKIL",
+          "ALOY",
+          "CYPH",
+          "WYFI",
+          "NVA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WYFI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NVA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T15:21:44-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1516.json",
+        "shortlist": [
+          "SGLY",
+          "ABUS",
+          "CRML",
+          "JUNS",
+          "FLD",
+          "YAAS",
+          "CCOI",
+          "GRML",
+          "USAR",
+          "EHGO",
+          "SKIL",
+          "ALOY",
+          "CYPH",
+          "WYFI",
+          "NVA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WYFI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NVA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T15:52:47-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-29/shortlist_1546.json",
+        "shortlist": [
+          "SGLY",
+          "ABUS",
+          "CRML",
+          "JUNS",
+          "FLD",
+          "YAAS",
+          "CCOI",
+          "USAR",
+          "GRML",
+          "SKIL",
+          "EHGO",
+          "ALOY",
+          "CYPH",
+          "WYFI",
+          "BNAI"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ABUS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "YAAS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CCOI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "USAR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "GRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EHGO",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ALOY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "WYFI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BNAI",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-29T15:52:47-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}

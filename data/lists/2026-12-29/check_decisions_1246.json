@@ -1,0 +1,236 @@
+{
+  "generated_at": "2026-12-29T12:51:42-05:00",
+  "submit": true,
+  "decisions": [
+    {
+      "symbol": "SGLY",
+      "signal": "hold",
+      "confidence": 0.3,
+      "take_profit_pct": 6.0,
+      "stop_loss_pct": 3.0,
+      "reasoning": "net -0.40 = bull 0.40 - bear 0.80 (buy at >= +0.20). BULL: SGLY is showing massive relative strength today, trading up 32.42% to $6.74 while maintaining rank 1 across 6 consecutive observations. Relative volume is extraordinary at 6.71x normal, confirming intense participation despite an observed-high drawdown of 7.95% over the 150-minute tracking window. There is no specific news catalyst explaining the move in the report, leaving this strictly as a momentum play driven by tape persistence and elevated volume. With the stock sitting 123.48% above its 20-day moving average, the strong volume backing the move provides a speculative foundation for continuation. BEAR: Buying SGLY today at $6.74 is an active chase into a severely extended chart sitting 123.48% above its 20-day moving average on a 32.42% daily gain. The same-session momentum history shows clear deterioration from the observed high of $7.3225, with a drawdown of 7.9549% and consecutive negative intervals including a 3.2999% drop since the previous scan. Furthermore, volume participation is rapidly cooling with a rel_volume_rate_per_30m of just 0.2969 alongside a negative rate change of -0.1339, leaving late buyers as exit liquidity while the momentum stalls.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ABUS",
+      "signal": "hold",
+      "confidence": 0.3,
+      "take_profit_pct": 5.0,
+      "stop_loss_pct": 3.12,
+      "reasoning": "net -0.40 = bull 0.35 - bear 0.75 (buy at >= +0.20). BULL: Arbutus Biopharma is experiencing extreme high-volume volatility on 2026-12-29 with relative volume surging to 4.74x normal alongside a SeekingAlpha headline from 5 calendar days prior on 2026-12-24 discussing a $67 million dividend changing the buyback math. Despite the session's 20.81% drop to $3.04 and a 10.57% drawdown from its observed high of $3.405, the tape shows early signs of a bounce with a 4.46% return since the previous observation across 6 consecutive scans. This oversold bounce setup offers a short-term mean-reversion opportunity for aggressive traders willing to play extreme volume extremes. Confidence is capped low due to the severe downward price pressure and the distance from the 20-day moving average. BEAR: ABUS is down 20.81% on the session and trades 26.36% below its 20-day moving average with volume participation collapsing to a rel_volume_rate_per_30m of just 0.3092. The SeekingAlpha headline from 2026-12-24 regarding the $67 million dividend and buyback math is five calendar days old, leaving the steep selloff without a fresh same-session news catalyst to justify buying. Furthermore, the intraday observations confirm severe technical deterioration, with a drawdown of 10.57% from the observed high and negative score changes reflecting persistent selling pressure.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bull: cited 6.7e+07 - no matching value in source data",
+        "bear: cited 6.7e+07 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "CRML",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 7.5,
+      "stop_loss_pct": 3.12,
+      "reasoning": "net -0.05 = bull 0.70 - bear 0.75 (buy at >= +0.20). BULL: Critical Metals (CRML) is seeing strong momentum today, up 20.09% to $4.21 with a heavy relative volume of 3.25x normal and staying resilient within the top ranks across six consecutive observations over 150 minutes. This massive session activity is backed by a fresh December 29, 2026 headline noting that multiple analysts expect the stock to double or even triple after plunging 50% earlier in the year, compounding positive sentiment around rare earth and critical metal export restrictions. Despite a minor drawdown of 3.56% from its observed high of $4.37, the sustained high relative volume and analyst interest provide strong near-term upside potential. BEAR: Buying CRML today means chasing an asset trading 56.65% above its 20-day moving average on a 20.09% single-day surge driven by speculative analyst headlines published on the session date. Same-session momentum data reveals clear internal deterioration following that initial push, showing a 2.99% drawdown from the first seen price across 150 minutes and consecutive negative interval returns. Furthermore, relative volume velocity has slowed to a meager 0.12 rate per 30 minutes, confirming that buying participation is evaporating while the price remains heavily extended.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "JUNS",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 3.0,
+      "stop_loss_pct": 2.4,
+      "reasoning": "net -0.50 = bull 0.30 - bear 0.80 (buy at >= +0.20). BULL: JUNS is exhibiting notable upside momentum with a day change of +16.93% and sitting +162.30% above its 20-day moving average, demonstrating aggressive buyer interest. The intraday tape shows 6 consecutive observations spanning 150 minutes since first seen at 10:17 ET, accompanied by positive price acceleration of +1.98 percentage points. Nothing in the catalyst report explains or supports this move, as the news feed contains no company-specific headlines for JUNS within the last 7 days. Because this is a tape-only move lacking fundamental news and showing a drawdown of -5.90% from its observed high of $4.66 alongside thin relative volume of 0.33x, the case relies strictly on sustained short-term technical persistence. BEAR: JUNS is exhibiting clear traits of chasing and volume non-confirmation, sitting 162.30% above its 20-day moving average while trading on an anemic relative volume of just 0.33x normal. The same-session momentum history confirms sharp deterioration, showing a 4.88% drawdown from first seen over 150 minutes and a retreat of 5.90% from its observed high of $4.66 down to the current $4.38 price. Furthermore, the catalyst report contains zero company-specific news for JUNS over the last 7 days to justify a +16.93% day change, leaving the advance unsupported by any fresh fundamental driver. Buying here means entering an overextended, low-volume tape that is already actively rolling over from its intraday highs.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CCOI",
+      "signal": "hold",
+      "confidence": 0.125,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.75 = bull 0.10 - bear 0.85 (buy at >= +0.20). BULL: Cogent Communications (CCOI) has experienced an extreme sell-off of -35.29% on the session, bringing the price down to $2.71 alongside a SeekingAlpha rating downgrade headline on 2026-12-28 citing debt concerns. Nothing in the catalyst report supports buying; the news is purely negative, and the momentum history shows zero positive observed intervals across 5 snapshots with a 17.78% drawdown from the observed high of $3.29. Although the rank improved by 2 spots to rank 5, the price acceleration and relative volume rate provide no confirming persistence for a recovery. This is a severe downtrend lacking any positive tape development or supportive news, making it a forced case with no solid bullish evidence. BEAR: Buying CCOI today means stepping directly in front of a catastrophic -35.29% day drop driven by fresh fundamental damage, specifically a SeekingAlpha rating downgrade on 2026-12-28 citing 'Too Much Debt, Too Little Time'. The tape confirms ongoing deterioration with 0 positive observed intervals, a continuous drawdown of -17.78% from the observed high, and volume failing to confirm any bounce at a relative volume rate of just 0.1945 per 30 minutes. Attempting to catch this falling knife into a multi-day hold carries severe risk of further debt-fueled capitulation.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "YAAS",
+      "signal": "hold",
+      "confidence": 0.175,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.3,
+      "reasoning": "net -0.65 = bull 0.20 - bear 0.85 (buy at >= +0.20). BULL: YAAS is showing strong momentum today with a day change of +30.60% and trading 39.79% above its 20-day moving average at $5.25. The tape shows 6 consecutive scan observations since first being seen at 10:17 ET, holding a positive return of 1.3514% since first seen despite a modest 3.8462% pullback from its observed high of $5.46. There is nothing in the catalyst report explaining or supporting this move, meaning this is a pure tape-driven opportunity rather than a news-backed event. Because the relative volume is very light at 0.05x normal and the latest interval shows negative price acceleration, this tape-only setup lacks volume confirmation and independent persistence, resulting in a low confidence score. BEAR: YAAS presents a high-risk chasing trap with completely unconfirmed volume, showing a relative volume of just 0.05x normal alongside a tiny rel_volume_rate_per_30m of 0.0062 while sitting +39.79% above its 20-day moving average. The tape displays measurable same-session deterioration over 150 minutes, featuring a drop from its observed high of $5.46 to a current price of $5.25 (-3.84% drawdown in the latest interval), rank dropping from 5 to 6, and a severe price acceleration loss of -4.38 percentage points. Furthermore, there is zero catalyst news in the report to justify a +30.60% day change, leaving the move entirely unsupported by fundamental developments and vulnerable to an aggressive mean-reversion fade.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "GRML",
+      "signal": "hold",
+      "confidence": 0.35,
+      "take_profit_pct": 3.12,
+      "stop_loss_pct": 2.5,
+      "reasoning": "net -0.30 = bull 0.45 - bear 0.75 (buy at >= +0.20). BULL: Greenland Mines (GRML) enters the session holding a +9.98% day change at $4.46 with relative volume at 2.78x normal, backed by fresh headlines from December 28 urging the semiconductor industry to diversify rare earth supply chains amid China export concerns, following an application on December 23 to expand its Skaergaard exploration license by 107 square kilometers. Despite a pullback of 13.60% from its observed high of $5.168 across 6 consecutive scan observations, the ongoing volume participation and strategic rare earth supply narratives provide a fundamental tailwind for buyers looking at multi-day continuation. The current technical position shows price holding +6.82% above its 20-day moving average, creating a favorable risk-reward window for a bounce. BEAR: Buying GRML today is a clear case of chasing an intraday reversal that has already decomposed significantly from its highs. Despite the 1-day-old headlines from December 28 urging chipmakers to diversify rare earth supplies, the stock has suffered a severe 13.60% drawdown from its observed high of $5.168 down to $4.46 over a 150-minute span. Furthermore, momentum has distinctly deteriorated with consecutive negative interval returns, a drop in rank to 7, and a weak relative volume rate per 30-minute interval of just 0.1089. Entering at this level means buying into active intraday distribution where participation is fading and the initial news-driven pop has completely unwound.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "USAR",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 4.6,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: USAR is catching strong sector tailwinds, supported by headlines on 2026-12-28 such as USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions, which keeps rare earth names in high demand. The stock currently trades at $7.12 with relative volume at 2.47x normal and sits 14.08% above its 20-day moving average despite a 5.0% drawdown from its observed high of $7.50. Although intraday momentum has cooled after 6 consecutive scans showing a 5.0% pullback from first-seen levels, the broader fundamental catalyst and elevated relative volume provide a compelling foundation for buyers looking for continuation. BEAR: USAR is suffering from severe chasing risk after surging 30% in five trading sessions driven by headlines published on December 28 regarding China's export restrictions, meaning the macro catalyst is already fully public and priced in. Furthermore, the session history confirms acute intraday deterioration: after hitting an observed high of $7.50, the stock has drawn down 5.0% to $7.12, posting a negative return of -5.0% since first seen across 5 observed intervals with declining price acceleration and a fading volume rate of 0.1943. Buying today means stepping directly in front of this measured momentum exhaustion and fading participation while being extended 14.08% above its 20-day moving average.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "EHGO",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 2.3,
+      "reasoning": "net -0.60 = bull 0.25 - bear 0.85 (buy at >= +0.20). BULL: EHGO shows baseline momentum despite a -13.24% daily drop, maintaining a position 65.00% above its 20-day moving average at $3.67. The catalyst report contains no breaking news specific to today's session to explain the pullback, with recent headlines only noting postmarket action five days prior on December 24. While price development shows a 3.44% drawdown from its observed high of $3.8008 across 6 consecutive observations, relative volume remains thin at 0.11x normal. The case relies entirely on tape action without fundamental catalyst support. BEAR: Buying EHGO today means stepping in front of a steep -13.24% session decline while relative volume sits nearly dead at 0.11x normal. The tape shows clear deterioration with a negative return of -0.2717% since first seen and a drawdown of -3.4414% from its observed high of $3.8008, all compounded by a dismal relative volume rate of 0.001 per 30 minutes. Furthermore, the fundamental catalyst backdrop is stale, relying on postmarket mover mentions from 5 calendar days prior on Dec. 24 and generic small-cap roundup headlines from Dec. 28 with no fresh same-session news to support a bounce. Entering this trade offers zero volume confirmation while chasing an over-extended price sitting 65.00% above its 20-day moving average.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SKIL",
+      "signal": "hold",
+      "confidence": 0.35,
+      "take_profit_pct": 3.12,
+      "stop_loss_pct": 1.88,
+      "reasoning": "net -0.30 = bull 0.45 - bear 0.75 (buy at >= +0.20). BULL: Skillsoft (SKIL) presents a tape-driven momentum opportunity on 2026-12-29, trading up 15.53% on the day to $4.55 and sitting 52.82% above its 20-day moving average. The same-session history independently confirms persistence through 5 observations, 3 consecutive scans, a return since first seen of 2.6336%, and a zero drawdown from its observed high of $4.5518 alongside rank improvement. While the catalyst report contains no breaking same-session earnings or direct news to explain the move other than a Yahoo mention six days prior on 2026-12-23 highlighting it as a fast-paced mover for bargain hunters, the strict tape confirmation justifies a measured long entry. We establish a structured trade targeting a 5.0% take profit and a 3.0% stop loss to manage high volatility. BEAR: Buying SKIL today means chasing an asset that is already trading 52.82% above its 20-day moving average while suffering from severe volume non-confirmation, evidenced by a relative volume of just 0.13x normal and a slowing rel_volume_rate_per_30m of 0.0072 with a negative rate change of -0.0057. Furthermore, the momentum is showing concrete internal deterioration through negative price acceleration (-0.6497 percentage points), and the only recent company-specific catalyst is a stale Yahoo headline from 2026-12-23 (6 days prior) discussing bargain hunters rather than any fresh fundamental news driving today's +15.53% surge. This combination of extreme moving average extension, fading participation, negative price acceleration, and lack of a fresh catalyst makes entering here a high-risk proposition where late retail buyers act as exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ALOY",
+      "signal": "hold",
+      "confidence": 0.275,
+      "take_profit_pct": 6.9,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.45 = bull 0.40 - bear 0.85 (buy at >= +0.20). BULL: ALOY presents an interesting buy-the-dip opportunity following the December 28 headline that Nasdaq granted Greenland Mines an additional 180-day period to regain compliance, removing immediate delisting fears. Despite a pullback from its observed high of $6.0744 resulting in a 12.66% drawdown, the stock is still trading up 5.05% on the session at $5.30 with elevated relative volume of 1.69x normal. While the same-session history shows a consecutive scan count of six observations over 150 minutes with negative price acceleration, the underlying volume and the regulatory compliance extension provide a fundamental cushion for a potential mean reversion. Traders can target a recovery toward recent highs while utilizing a strict stop loss below current support. BEAR: Buying ALOY today at $5.30 means chasing an extreme extension sitting +30.89% above its 20-day moving average on fading momentum. The same-session history shows severe deterioration with a 12.66% drawdown from the observed high of $6.0744 and five out of six consecutive scans recording a score and rank drop. Furthermore, the primary catalyst\u2014a Benzinga headline from 1 day before the session (2026-12-28) about Nasdaq granting Greenland Mines a 180-day compliance period\u2014is already public and being aggressively sold into rather than accumulated.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CYPH",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 3.12,
+      "stop_loss_pct": 1.88,
+      "reasoning": "net -0.50 = bull 0.25 - bear 0.75 (buy at >= +0.20). BULL: Nothing in the catalyst report explains or supports this move, as no headlines specifically reference CYPH in the provided news window. The bull case rests entirely on the tape, which shows a strong session with a 14.42% day change to $15.71 and relative volume at 1.11x normal. However, across five consecutive observations over 120 minutes, the price has pulled back slightly by -0.82% from first seen, with a drawdown of -6.15% from its observed high of $16.74. Because the price acceleration shows a positive 2.17 percentage point bounce but volume rates are tapering, this represents a low-confidence tape-only setup that lacks confirming news. BEAR: CYPH is showing clear signs of chasing and internal tape deterioration during the session, trading 18.18% above its 20-day moving average while down 6.15% from its observed high of $16.74. Over 120 minutes across 5 consecutive scans, the stock has shown negative momentum with a return of -0.8207% since first seen and a worsening rank dropping from 11 to 12. Furthermore, participation is rapidly fading with a low rel_volume_rate_per_30m of 0.0763 and a rate change of -0.0221, compounded by a complete absence of any fresh company-specific catalyst in the news report to justify holding this elevated price.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "FLD",
+      "signal": "hold",
+      "confidence": 0.35,
+      "take_profit_pct": 3.12,
+      "stop_loss_pct": 1.88,
+      "reasoning": "net -0.30 = bull 0.45 - bear 0.75 (buy at >= +0.20). BULL: Fold Holdings (FLD) is showing strong immediate momentum with a 6.95% day change and sitting at $12.00, backed by recent headlines from December 24, 2026, highlighting that the stock received a fair value boost as analysts rework expectations and was recognized as a postmarket gainer. The session history shows 2 consecutive scans over 30 minutes with a positive return since first seen of 0.2506% and zero drawdown from its observed high of $12.00. However, relative volume is currently thin at 0.25x normal, reflecting an unconfirmed participation level that warrants careful risk management despite the positive price development. BEAR: Buying FLD at $12.00 today requires chasing an extreme extension sitting +69.87% above its 20-day moving average while volume completely fails to confirm the move at a meager 0.25x relative volume. The primary catalysts from Yahoo and ChartMill\u2014including the fair value boost and postmarket gainer mention\u2014are five calendar days old from December 24, 2026, meaning the initial reaction is already fully behind the tape. Furthermore, with an anemic relative volume rate of 0.0121 per 30 minutes, there is zero institutional participation backing this residual upward drift, leaving late buyers exposed as exit liquidity for the pre-holiday movers.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CLRO",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 2.93,
+      "reasoning": "net -0.05 = bull 0.65 - bear 0.70 (buy at >= +0.20). BULL: CLRO is demonstrating strong momentum on the session, surging +14.84% to $4.44 while trading at 1.10x normal volume and sitting +10.57% above its 20-day moving average. The bull case is directly bolstered by a major corporate catalyst from December 23, 2026, announcing a patent issuance for its merger partner Cortigent and plans to rename the combined company Cortigent Neurotech under ticker symbol 'CRGT'. Although intraday observations show a modest drawdown of -1.4523% from its observed high of $4.51 over 150 minutes, the fundamental restructuring catalyst and clear upside participation provide concrete backing for further near-term continuation. With solid volume confirmation and a transformative merger catalyst in play, the stock has tangible room to run higher. BEAR: CLRO presents a classic chasing hazard, trading 10.57% above its 20-day moving average on a 14.84% day gain with only a modest 1.10x relative volume confirmation. The primary catalyst\u2014the ClearOne and Vivani Medical patent issuance and upcoming merger rename to Cortigent Neurotech\u2014occurred on December 23, 2026, which is 6 calendar days before the current session, meaning the news is largely priced in and stale. Furthermore, same-session momentum shows measurable deterioration with a return of -1.45% since being first seen 150 minutes ago, currently pulling back from an observed high of $4.51 to $4.44.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "IONQ",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 5.31,
+      "stop_loss_pct": 2.81,
+      "reasoning": "net -0.05 = bull 0.70 - bear 0.75 (buy at >= +0.20). BULL: IONQ is trading higher by 9.71% today on strong relative volume of 1.42x normal, supported by a major fundamental catalyst: a Benzinga headline on December 29, 2026 confirming that IonQ's entry into the S&P MidCap 400 is set for January 4. Although the session momentum shows a drawdown of 4.11% from its observed high of $33.83 across 6 consecutive observations, the fundamental index inclusion catalyst provides powerful structural buying pressure. With price holding +4.54% above its 20-day moving average at $32.44, the stock has strong underlying momentum to resume its upward trajectory as institutional index funds position ahead of the January inclusion date. BEAR: Buying IONQ at today's +9.71% extension means chasing a move driven entirely by the S&P MidCap 400 index entry headline slated for January 4, which is already fully digested by the market. The intraday tape shows measurable deterioration: after peaking at an observed high of $33.83, the stock has drawn down 4.11% with six consecutive scans showing zero positive observed intervals and a worsening rank dropping from 14 to 15. Furthermore, relative volume rate is meager at 0.0668 with a negative rate change of -0.0307, signaling that participation is rapidly fading while the price sits 4.54% above its 20-day moving average.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ],
+  "execution_report": [
+    {
+      "symbol": "SGLY",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "ABUS",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "CRML",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "JUNS",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "CCOI",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "YAAS",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "GRML",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "USAR",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "EHGO",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "SKIL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "ALOY",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "CYPH",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "FLD",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "CLRO",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "IONQ",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    }
+  ]
+}
