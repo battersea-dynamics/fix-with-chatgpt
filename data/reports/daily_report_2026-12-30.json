@@ -1,0 +1,1315 @@
+{
+  "date": "2026-12-30",
+  "events": [
+    {
+      "at_et": "2026-12-30T07:46:38-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": true
+      }
+    },
+    {
+      "at_et": "2026-12-30T08:52:46-05:00",
+      "type": "premarket_chain",
+      "detail": {
+        "ok": true,
+        "decisions": 12,
+        "buys": 1
+      }
+    },
+    {
+      "at_et": "2026-12-30T09:31:43-05:00",
+      "type": "premarket_execution",
+      "detail": {
+        "ok": true,
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "AHRT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AKAM",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BORR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NOG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NRG",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "OKTA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "QXL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RPD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RSKD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SHAZ",
+            "reason": "numeric evidence verification failed; refusing to trade"
+          },
+          {
+            "symbol": "TENB",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 12
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T10:21:52-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1016",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1016.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "BORR",
+          "CRML",
+          "SES",
+          "EIGQ",
+          "EDHL",
+          "NWCL",
+          "NFE",
+          "BB",
+          "ARQQ",
+          "JUNS",
+          "NCT",
+          "FLD"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BORR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EIGQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NCT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T10:51:35-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1046",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1046.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "SES",
+          "JUNS",
+          "EIGQ",
+          "BORR",
+          "NWCL",
+          "CRML",
+          "EDHL",
+          "BB",
+          "NFE",
+          "ARQQ",
+          "S",
+          "RBRK"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EIGQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BORR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T11:21:41-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1116",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1116.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "SES",
+          "EDHL",
+          "JUNS",
+          "CRML",
+          "NWCL",
+          "BORR",
+          "BB",
+          "EIGQ",
+          "NFE",
+          "ARQQ",
+          "FLD",
+          "S"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BORR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EIGQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "ARQQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T11:51:53-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1146",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1146.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "EDHL",
+          "SES",
+          "NWCL",
+          "CRML",
+          "JUNS",
+          "BORR",
+          "NFE",
+          "BB",
+          "EIGQ",
+          "S",
+          "SKIL",
+          "FLD"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BORR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EIGQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T12:21:56-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1216",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1216.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "EDHL",
+          "NWCL",
+          "SES",
+          "SKIL",
+          "NFE",
+          "CRML",
+          "BB",
+          "JUNS",
+          "BORR",
+          "S",
+          "EIGQ",
+          "AVPT"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "S",
+            "action": "submitted",
+            "order": {
+              "symbol": "S",
+              "qty": 4,
+              "est_cost": 164.64,
+              "entry_ref": 41.16,
+              "take_profit": 42.7,
+              "remaining_take_profit_pct": 3.74,
+              "stop_loss": 40.22,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261230-122156-S",
+              "analysis_price": 41.18,
+              "live_price_change_pct": -0.05
+            },
+            "broker": {
+              "id": "52039c7d-141a-4afa-9b0f-44354f3c50ce",
+              "client_order_id": "ta-20261230-122156-S",
+              "symbol": "S",
+              "qty": "4",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 42.7,
+              "stop_loss": 40.22,
+              "legs": [
+                "80359bfe-43e9-4e06-9df3-1089a757a11a",
+                "c13d7612-1ada-42db-8c04-3cb0b5ee1a58"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BORR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EIGQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVPT",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T12:52:01-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1246",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1246.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "EDHL",
+          "NWCL",
+          "SES",
+          "SKIL",
+          "NFE",
+          "CRML",
+          "BB",
+          "AVPT",
+          "JUNS",
+          "EIGQ",
+          "BORR",
+          "FLD"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EIGQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BORR",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T13:21:37-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1316",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1316.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "EDHL",
+          "NWCL",
+          "SKIL",
+          "SES",
+          "NFE",
+          "CRML",
+          "AVPT",
+          "JUNS",
+          "BB",
+          "EIGQ",
+          "FLD",
+          "BORR"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EIGQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BORR",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T13:51:41-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1346",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1346.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "EDHL",
+          "NWCL",
+          "SES",
+          "NFE",
+          "AVPT",
+          "SKIL",
+          "CRML",
+          "BB",
+          "JUNS",
+          "EIGQ",
+          "FLD",
+          "S"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [
+          {
+            "symbol": "AVPT",
+            "action": "submitted",
+            "order": {
+              "symbol": "AVPT",
+              "qty": 8,
+              "est_cost": 179.2,
+              "entry_ref": 22.4,
+              "take_profit": 23.24,
+              "remaining_take_profit_pct": 3.75,
+              "stop_loss": 21.89,
+              "confidence": 0.6,
+              "client_order_id": "ta-20261230-135141-AVPT",
+              "analysis_price": 22.5322,
+              "live_price_change_pct": -0.59
+            },
+            "broker": {
+              "id": "e63430b3-0375-403b-8393-d44d1155022e",
+              "client_order_id": "ta-20261230-135141-AVPT",
+              "symbol": "AVPT",
+              "qty": "8",
+              "side": "buy",
+              "status": "pending_new",
+              "take_profit": 23.24,
+              "stop_loss": 21.89,
+              "legs": [
+                "f59af0ac-f460-4326-97ff-dc485397a639",
+                "231eb4e6-82fd-4ace-b7c4-90213515571e"
+              ]
+            }
+          }
+        ],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EIGQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 1,
+          "skipped": 14
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T14:21:41-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1416",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1416.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "EDHL",
+          "NFE",
+          "SKIL",
+          "NWCL",
+          "SES",
+          "CRML",
+          "JUNS",
+          "BB",
+          "EIGQ",
+          "FLD",
+          "S",
+          "RBRK"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EIGQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "RBRK",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T14:51:12-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1446",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1446.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "EDHL",
+          "SES",
+          "NFE",
+          "SKIL",
+          "NWCL",
+          "JUNS",
+          "CRML",
+          "BB",
+          "FLD",
+          "UA",
+          "S",
+          "EIGQ"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EIGQ",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T15:36:54-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1516",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1516.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "EDHL",
+          "SES",
+          "NFE",
+          "AVPT",
+          "SKIL",
+          "JUNS",
+          "NWCL",
+          "CRML",
+          "BB",
+          "FLD",
+          "EIGQ",
+          "UA"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EIGQ",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UA",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T15:51:36-05:00",
+      "type": "daytime_cycle",
+      "detail": {
+        "ok": true,
+        "cycle_id": "1546",
+        "shortlist_file": "data/lists/2026-12-30/shortlist_1546.json",
+        "shortlist": [
+          "SGLY",
+          "CSAI",
+          "CYPH",
+          "EDHL",
+          "SES",
+          "NFE",
+          "AVPT",
+          "NWCL",
+          "SKIL",
+          "JUNS",
+          "BB",
+          "CRML",
+          "FLD",
+          "UA",
+          "S"
+        ],
+        "catalyst_prescan": {
+          "ok": true,
+          "warnings": []
+        },
+        "orders": [],
+        "guard_skips": [
+          {
+            "symbol": "SGLY",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CSAI",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CYPH",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "EDHL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SES",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NFE",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "AVPT",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "NWCL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "SKIL",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "JUNS",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "BB",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "CRML",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "FLD",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "UA",
+            "reason": "signal is 'hold'"
+          },
+          {
+            "symbol": "S",
+            "reason": "signal is 'hold'"
+          }
+        ],
+        "counts": {
+          "orders": 0,
+          "skipped": 15
+        }
+      }
+    },
+    {
+      "at_et": "2026-12-30T15:51:36-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": true,
+        "exec_done": true,
+        "daytime_cycles_attempted": 12,
+        "final_daytime_slot_attempted": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "generated_at": "2026-12-30T12:21:56-05:00",
+  "submit": true,
+  "decisions": [
+    {
+      "symbol": "SGLY",
+      "signal": "hold",
+      "confidence": 0.25,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.50 = bull 0.35 - bear 0.85 (buy at >= +0.20). BULL: SGLY is showing heavy institutional participation with relative volume surging to 3.74x normal and a day change of +24.34%, maintaining rank 1 across 5 consecutive observations. Although nothing in the catalyst report explains the move beyond generic premarket mover headlines on 2026-12-30, the price has reached an observed high of $9.21 before pulling back to $7.72, creating a mean-reversion buying opportunity after a 16.16% drawdown. With momentum extending 120 minutes since first seen and the stock sitting +144.87% above its 20-day moving average, the tape shows persistent buyers defending the name despite intraday volatility. BEAR: SGLY is a classic example of chasing, as the stock has already suffered a 16.16% drawdown from its observed high of $9.21 within the last two hours. The relative volume rate is deteriorating with a negative change of 12.16%, confirming that participation is fading as the stock pushes away from its 20-day moving average by an extreme 144.87%. With no specific company-level news to justify today's volatility, buyers at the current $7.72 level are acting as exit liquidity for those who entered much earlier in the session.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CSAI",
+      "signal": "hold",
+      "confidence": 0.125,
+      "take_profit_pct": 1.15,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.75 = bull 0.10 - bear 0.85 (buy at >= +0.20). BULL: Nothing in the catalyst report explains or supports this move, as no specific news headlines exist for CSAI. Furthermore, the tape-only case fails to meet persistence criteria because relative volume is exceptionally thin at 0.23x normal, the stock is down 14.50% on the day with a 13.86% drawdown from its observed high, and it has sustained negative returns across consecutive observations. Consequently, this is a forced setup with weak participation and severe downward momentum. BEAR: Buying CSAI today represents a classic chasing trap following a severe -14.50% drop, sitting +226.82% above its 20-day moving average with a low relative volume of just 0.23x. The same-session momentum history confirms sharp deterioration, showing a 120-minute drawdown of -13.86% from its observed high of $4.04 and five consecutive scans of waning price acceleration. Furthermore, the news catalog contains no fresh company-specific catalysts for today, leaving the stock vulnerable to further mean-reversion collapse as participation completely dries up.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CYPH",
+      "signal": "hold",
+      "confidence": 0.425,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net -0.15 = bull 0.55 - bear 0.70 (buy at >= +0.20). BULL: CYPH demonstrates strong intraday persistence, trading at $20.30 with a massive +26.48% day change and 1.38x relative volume. The same-session momentum history confirms participation across 5 consecutive scans and 120 minutes since first seen, showing a positive return of +4.10% from first seen and a minimal drawdown of only -0.80% from its observed high of $20.46. Note that nothing in the catalyst report explains or supports this move, as the available news headlines from December do not mention CYPH; this is a pure tape-driven momentum play. Backed by confirming volume development and sustained persistence, the technical setup supports a continued upward push over the next few hours to days. BEAR: CYPH is trading at a massive extension, sitting 53.48% above its 20-day moving average alongside a 26.48% day change, while the catalyst report contains zero company-specific news to justify the valuation surge. Although the stock has managed consecutive scans, its internal metrics reveal fading participation, shown by a low rel_volume_rate_per_30m of 0.0582 and a negative rel_volume_rate_change of -0.0259. Furthermore, its score has ticked down by -0.1891 while sitting stagnant at rank 3, and it has already pulled back 0.7956% from its observed high of $20.4628. Buying here means chasing an extended tape with zero fundamental backing and clear signs of cooling volume pace.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "EDHL",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 2.36,
+      "stop_loss_pct": 1.69,
+      "reasoning": "net -0.20 = bull 0.45 - bear 0.65 (buy at >= +0.20). BULL: EDHL presents a compelling tape-driven continuation opportunity backed by robust relative volume at 3.55x normal, despite the session day change of -5.18%. The momentum history shows 5 consecutive scans over 120 minutes with a positive return since first seen of 0.5006% and zero drawdown from the observed high of $8.05. Notably, the catalyst report contains no news or earnings events, meaning this is a pure volume and price persistence play rather than a news-driven spike. Because of the tape persistence and lack of fundamental anchors, confidence remains capped while offering a clean technical bounce setup. BEAR: EDHL is trading down -5.18% on the day to $8.05 while showing a complete lack of any news catalysts in the past 7 days to support or explain the price action. Despite a relative volume of 3.55x normal, the 30-minute interval metrics reveal waning participation, with the relative volume rate per 30m dropping to 0.4575 and a rel_volume_rate_change of -0.2588. Buying into a down day with no fundamental catalyst and deteriorating volume pace creates a high-uncertainty trap where the downward momentum can easily persist. Without fresh company developments to anchor a reversal, entering this position is effectively speculating on an unconfirmed bounce in a weak tape.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "NWCL",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: NWCL shows notable intraday momentum with a 20.11% day change to $4.42, sitting at the observed high with 0.0% drawdown. The tape history demonstrates persistent buying development across 5 consecutive scans over 120 minutes, yielding a 4.8636% return since first seen and a positive rank improvement from 6 to 5. Nothing in the catalyst report specifically explains this move, as the only recent news from December 28 references other big moving stocks. However, the tape-only persistence criteria are met with at least three consecutive observations, positive price development, and zero drawdown from the high. BEAR: NWCL is trading up +20.11% on the session and sits a massive +60.22% above its 20-day moving average, yet relative volume is only 0.73x normal with a thin 30-minute rate of 0.0348, showing that participation is not confirming this aggressive extension. Furthermore, price acceleration has turned negative at -1.0781 percentage points alongside a worsening relative volume rate change of -0.0619 across its 120 minutes of tracked history. The only available news is a stale December 28 Benzinga roundup headline from two calendar days prior that does not specifically mention NWCL, leaving the +20% spike unsupported by any fresh catalyst today.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SES",
+      "signal": "hold",
+      "confidence": 0.475,
+      "take_profit_pct": 7.8,
+      "stop_loss_pct": 3.9,
+      "reasoning": "net -0.05 = bull 0.65 - bear 0.70 (buy at >= +0.20). BULL: SES presents a compelling buying opportunity backed by fresh fundamental catalysts and immediate tape confirmation, featuring headlines from 2026-12-29 such as signing an LOI to supply up to 250,000 NDAA-compliant drone battery cells and receiving an initial order for 20,000 cells. Despite a steep 21.05% session pullback to $6.54, the intraday tape shows resilience with 5 consecutive observations spanning 120 minutes, a sharp 10.6958% return since the previous observation, and a zero drawdown from its observed high of $6.545. With relative volume running at 1.50x normal and positive price acceleration of 9.2564 percentage points, momentum is staging a strong recovery off the recent lows. This combination of a concrete commercial supply catalyst and active volume participation justifies an entry with a take profit target of 12.0% and a stop loss set at 6.0%. BEAR: Buying SES today at $6.54 requires catching a falling knife after a sharp 21.05% drop and a -22.02% distance from its 20-day moving average. The previous day's headlines regarding a drone battery supply deal on 2026-12-29 are now fully digested, leaving the stock suffering from pronounced downward pressure despite a 1.50x relative volume bump. With rank deterioration dropping the stock to 6th place and negative score changes, entering now risks riding a severe continuation of the intraday flush rather than a stable rebound.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SKIL",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net -0.35 = bull 0.35 - bear 0.70 (buy at >= +0.20). BULL: Skillsoft (SKIL) shows strong positive momentum today, jumping 17.54% to $5.62 and trading 79.52% above its 20-day moving average. The momentum history shows two consecutive observations with a 7.01% return since first seen at 11:47 ET, an improved rank moving from 14 to 7, and zero drawdown from the observed high of $5.62. While the news report on December 23, 2026, highlighted it as a fast-paced mover that bargain hunters would love, the broader catalyst report contains no fresh same-session news explaining the move. Given the low relative volume of 0.09x and only two observations, this is a tape-driven move carrying considerable uncertainty despite the clean immediate price progression. BEAR: Skillsoft (SKIL) is trading 79.52% above its 20-day moving average on an extreme relative volume deficit of just 0.09x normal, revealing a severe lack of participation supporting the +17.54% day change. The catalyst report shows no fresh news or upcoming earnings for today, with the most relevant company-specific headline being a Yahoo piece from 2026-12-23 (7 calendar days before the session) targeting bargain hunters, making the current upward momentum stale and isolated from fresh fundamental drivers. Furthermore, the volume rate has collapsed to 0.0257 per 30 minutes, indicating that price is heavily stretched into a vacuum while institutional or broad volume is entirely absent.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "NFE",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 5.75,
+      "stop_loss_pct": 2.88,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: New Fortress Energy is backed by fundamental news from 2 calendar days before the session on 2026-12-28, reporting that its FLNG 1 is back online and producing LNG offshore Altamira. Despite a sharp session drop of -21.56% to $5.29, relative volume remains elevated at 1.47x normal, indicating heavy market participation. The tape shows consecutive improvement with 5 consecutive scans, a rank improvement of 2 positions up to rank 8, and an increase in score change by 1.5526. With the stock still sitting +10.62% above its 20-day moving average and significant operational catalysts now in play, the steep pullback presents a high-beta bounce opportunity. BEAR: NFE is exhibiting severe intraday deterioration following the December 28 headlines regarding FLNG 1 resuming LNG output, indicating the catalyst is fully priced in and buyers are now serving as exit liquidity. Despite sitting 10.62% above its 20-day moving average, the stock has plunged 21.56% on the day with a negative return of 6.9191% from its observed high over 120 minutes. Furthermore, momentum has completely broken down with 0 positive observed intervals and a waning relative volume rate of 0.2046 per 30 minutes, confirming that participation is fading rapidly as the price drops.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "CRML",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 5.53,
+      "stop_loss_pct": 3.25,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: Critical Metals Corp. (CRML) presents an active thematic trading opportunity supported by fresh sector-wide catalysts on 2026-12-30, including reports of Thailand seeking Myanmar mine suspensions as China weighs export curbs, building on recent momentum where the stock jumped 17% on rare-earth fears. Despite a down session today of -6.46% and a drawdown of -2.69% from its observed high of $4.018, relative volume remains elevated at 1.84x normal with 5 consecutive observations over 120 minutes. While the tape shows a mixed price development and negative interval returns, the stock remains well above its 20-day moving average by +42.22%, providing a high-beta vehicle to play ongoing critical mineral supply concerns. BEAR: Buying CRML today involves chasing an already extended move sitting 42.22% above its 20-day moving average while the tape shows clear intraday deterioration. Over 120 minutes across 5 consecutive scans, the stock has dropped -2.68% from its observed high with a negative return of -0.76% since the previous scan, accompanied by worsening rank and a slowing relative volume rate of 0.0994. Furthermore, fresh same-session catalysts from 2026-12-30\u2014including headlines about sector losses, Thailand mine suspensions, and a shareholder transcript\u2014sit alongside broader market headwinds like the Alphabet hack and a SPY death cross that threaten to deflate yesterday's 17% rare-earth headline spike.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BB",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net +0.00 = bull 0.70 - bear 0.70 (buy at >= +0.20). BULL: BlackBerry is exhibiting strong tape confirmation today, trading at $14.49 with a significant day change of +11.93% and sitting 25.06% above its 20-day moving average on 1.45x relative volume. The intraday history independently validates this persistent momentum through 5 consecutive scans over 120 minutes, featuring 3 positive observed intervals out of 4, an acceleration in price of +1.7368 percentage points, and a 0.0% drawdown from the observed high of $14.495. Furthermore, retail interest is highlighted by recent Yahoo news from December 29 noting how BlackBerry won back retail in 2026, alongside a Zacks.com featured highlight on December 28. With strong volume participation and steady upward rank improvement, the tape provides solid continuation backing for a short-term long trade. BEAR: Buying BlackBerry (BB) today at $14.49 exposes a buyer to severe exhaustion risks as the stock sits 25.06% above its 20-day moving average on an +11.93% single-day jump. The underlying catalyst consists of retail-oriented momentum pieces, such as Yahoo's December 29 headline 'BlackBerry, Nokia, Rumble\u2013 How Three Forgotten Stocks Won Back Retail In 2026' and Benzinga's December 28 note referencing historical competitive failures, which are already fully public and lack fundamental substance for a multi-day continuation. Although the intraday momentum shows minor progression over 5 observations, the volume participation rate is exceptionally thin at 0.11 per 30 minutes, confirming that this advance lacks broad institutional sponsorship. Entering at these extended levels without fresh earnings or operational catalysts transforms the trade into high-beta retail chasing.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "JUNS",
+      "signal": "hold",
+      "confidence": 0.2,
+      "take_profit_pct": 0.65,
+      "stop_loss_pct": 1.3,
+      "reasoning": "net -0.60 = bull 0.10 - bear 0.70 (buy at >= +0.20). BULL: Nothing in the catalyst report explains or supports this move, with zero earnings, dividends, or direct headlines referencing JUNS in the last 7 days. The technical tape shows severe weakness across all 5 consecutive observations, including a negative return since first seen of -0.7317%, a drawdown of -6.4368% from the observed high, and an anemic relative volume rate of 0.0019 per 30 minutes. Relative volume is running at a negligible 0.04x normal, reflecting a complete lack of participation and leaving no valid evidence to construct a genuine bull case today. Nothing here, low confidence. BEAR: Buying JUNS right now means stepping into a deteriorating, low-liquidity pullback sitting 124.59% above its 20-day moving average with virtually no participation, as shown by a relative volume of just 0.04x normal. The same-session momentum confirms active distribution with 5 consecutive scans showing a drawdown of 6.43% from its observed high, a negative return of -2.63% since the previous interval, and worsening rank degradation from 8 to 11. Furthermore, the catalyst report contains zero company-specific news or earnings releases for JUNS within 14 days, leaving the massive extension completely unanchored by fresh fundamentals. Entering this trade offers poor risk-reward against a backdrop of fading volume and clear intraday rejection from its highs.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "BORR",
+      "signal": "hold",
+      "confidence": 0.35,
+      "take_profit_pct": 2.6,
+      "stop_loss_pct": 1.95,
+      "reasoning": "net -0.30 = bull 0.40 - bear 0.70 (buy at >= +0.20). BULL: BORR is trading at $4.53 with strong heavy volume confirmation, registering a relative volume of 2.23x normal despite a session pullback of 6.00%. The momentum history shows 5 consecutive observations and 120 minutes since first seen, backed by a positive return of 0.3499% since the previous scan and an acceleration of 0.7888 percentage points. The catalyst report contains no specific positive news explaining today's move, but sector context includes a Yahoo headline from 2026-12-23 regarding offshore drilling peer Transocean. This tape-only setup offers a sharp bounce opportunity from an observed high of $4.72. BEAR: BORR is exhibiting clear same-session deterioration, having dropped 6.00% on the day to $4.53 while sustaining a 4.01% drawdown from its observed high of $4.72. The session data confirms fading participation, with the relative volume rate dropping to 0.0565 alongside a rank deterioration from 9 to 12. Furthermore, the absence of any fresh company catalysts leaves the move unsupported by new fundamentals, with the only recent headline concerning Transocean and Valaris being seven calendar days old. Buying today means stepping into a falling intraday sequence where volume and momentum are actively decaying.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "S",
+      "signal": "buy",
+      "confidence": 0.6,
+      "take_profit_pct": 3.75,
+      "stop_loss_pct": 2.25,
+      "reasoning": "net +0.20 = bull 0.70 - bear 0.50 (buy at >= +0.20). BULL: SentinelOne (S) is showing exceptional intraday momentum, surging +12.58% today to $41.18 with a relative volume of 1.14x and sitting at its exact observed high with 0.0% drawdown. The momentum history confirms persistence across 4 consecutive scans over 90 minutes, featuring 3 positive observed intervals and a return since first seen of +1.3041%. Fundamental backdrop headlines from December 25 and 28 highlight potential margin expansion and agentic AI tailwinds driving a 2027 re-rating, supporting a continuation of this strong technical breakout. BEAR: Buying S at $41.18 puts an entry 28.78% above its 20-day moving average on a day when broader technology sentiment is weighed down by negative macroeconomic and sector headlines like Alphabet hacks and Micron slides. While the stock has gained 12.58% today, its same-session momentum shows measurable deterioration with a negative price acceleration of -0.0288 percentage points and a declining relative volume rate change of -0.0586. Furthermore, recent articles note that the stock is still trading below its 2021 IPO price despite a 130% run in 2026, creating overhead resistance and exhaustion risk as the volume pace fades.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "EIGQ",
+      "signal": "hold",
+      "confidence": 0.35,
+      "take_profit_pct": 3.12,
+      "stop_loss_pct": 2.81,
+      "reasoning": "net -0.30 = bull 0.45 - bear 0.75 (buy at >= +0.20). BULL: EigenQ is benefiting from strong recent fundamental momentum following the headline on 2026-12-28 stating that EigenQ completed its business combination with Silicon Valley Acquisition Corp. and commenced trading on Nasdaq. Despite a lower relative volume reading of 0.55x and a pullback from its observed high of $8.02, the stock is still holding a significant day change of +22.64% at $7.67. With 5 consecutive scans showing a return since first seen of 1.5232% over 120 minutes, the newly public entity retains speculative upside as market participants digest the recent business combination news. BEAR: Buying EIGQ today means chasing a de-SPAC transaction headline from 2026-12-28 that is already two days old and losing steam. Volume is unconfirming at 0.55x normal, and the tape shows clear same-session deterioration with rank slipping from 12 to 14, score dropping by 0.7202, and price already drawn down 4.43% from its observed high of $8.02. Despite the +22.64% day change, the stock remains 17.36% below its 20-day moving average, making this a classic late-stage fade on stale merger news.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "AVPT",
+      "signal": "hold",
+      "confidence": 0.35,
+      "take_profit_pct": 3.38,
+      "stop_loss_pct": 2.7,
+      "reasoning": "net -0.30 = bull 0.35 - bear 0.65 (buy at >= +0.20). BULL: AVPT surges +13.03% on the session to $21.95, backed by relative volume of 1.22x normal and an extension sitting 18.54% above its 20-day moving average. Momentum is supported by recent industry tailwinds, including a Yahoo headline from 2026-12-29 highlighting software stocks riding rising demand for AI compliance tools. However, with only a single observation recorded at rank 15 and zero prior interval history, this tape-only breakout lacks multi-period confirmation. The case rests entirely on the immediate continuation of today's strong volume and AI compliance narrative momentum. BEAR: Buying AVPT at $21.95 represents chasing an already extended move, sitting 18.54% above its 20-day moving average on a 13.03% single-day surge with only 1.22x relative volume. The catalyst news is stale, driven by the Yahoo headline from 1 calendar day before the session and SeekingAlpha articles ranging from 2 to 7 days prior discussing AI compliance tools and monetization uncertainties, meaning the narrative driving the price is entirely public and days old. Furthermore, the single-observation intraday history shows no ongoing positive interval confirmation or price acceleration to support piling in at these stretched levels.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ],
+  "execution_report": [
+    {
+      "symbol": "SGLY",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "CSAI",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "CYPH",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "EDHL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "NWCL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "SES",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "SKIL",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "NFE",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "CRML",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "BB",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "JUNS",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "BORR",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "S",
+      "action": "submitted",
+      "order": {
+        "symbol": "S",
+        "qty": 4,
+        "est_cost": 164.64,
+        "entry_ref": 41.16,
+        "take_profit": 42.7,
+        "remaining_take_profit_pct": 3.74,
+        "stop_loss": 40.22,
+        "confidence": 0.6,
+        "client_order_id": "ta-20261230-122156-S",
+        "analysis_price": 41.18,
+        "live_price_change_pct": -0.05
+      },
+      "broker": {
+        "id": "52039c7d-141a-4afa-9b0f-44354f3c50ce",
+        "client_order_id": "ta-20261230-122156-S",
+        "symbol": "S",
+        "qty": "4",
+        "side": "buy",
+        "status": "pending_new",
+        "take_profit": 42.7,
+        "stop_loss": 40.22,
+        "legs": [
+          "80359bfe-43e9-4e06-9df3-1089a757a11a",
+          "c13d7612-1ada-42db-8c04-3cb0b5ee1a58"
+        ]
+      }
+    },
+    {
+      "symbol": "EIGQ",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    },
+    {
+      "symbol": "AVPT",
+      "action": "skipped",
+      "reason": "signal is 'hold'"
+    }
+  ]
+}
