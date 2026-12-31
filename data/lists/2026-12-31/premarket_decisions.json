@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-31T08:51:51-05:00",
+  "decisions": [
+    {
+      "symbol": "CYPH",
+      "signal": "hold",
+      "confidence": 0.175,
+      "take_profit_pct": 1.44,
+      "stop_loss_pct": 0.86,
+      "reasoning": "net -0.65 = bull 0.20 - bear 0.85 (buy at >= +0.20). BULL: CYPH gaps up +6.27% to $21.20 on robust volume of 194,923 shares, representing 4.50x its baseline average. Reviewing the recent news headlines reveals no specific company-specific catalyst or mention of CYPH in the past 7 days, leaving the move entirely dependent on technical flow. Furthermore, the candle agent's structure read flags an exhaustion pattern with a bearish bias and 0.7 conviction, directly conflicting with a sustained continuation thesis. Because there is no specific story tied to the stock and the structural read warns of exhaustion, the bull case lacks fundamental backing. Nothing here, low confidence. BEAR: CYPH's +6.27% pre-market gap to $21.20 is resting on completely stale air, as there are zero company-specific headlines in the provided news block; the only relevant crypto mention is a Yahoo headline from 2026-12-30 about ZEC climbing toward $1000, which has nothing to do with CYPH's actual business fundamentals. With a light pre-market volume of only 194,923 shares, this thin-tape pricing is highly susceptible to an opening-auction reversal when real institutional liquidity hits the tape at 9:30. Furthermore, the candle agent flags an exhaustion structure with a bearish bias and 0.7 conviction, confirming that this gap has stopped building and serves merely as exit liquidity.",
+      "numbers_verified": false,
+      "unverified_numbers": [
+        "bear: cited 100 - no matching value in source data"
+      ]
+    },
+    {
+      "symbol": "DFLI",
+      "signal": "hold",
+      "confidence": 0.525,
+      "take_profit_pct": 5.31,
+      "stop_loss_pct": 2.19,
+      "reasoning": "net +0.05 = bull 0.80 - bear 0.75 (buy at >= +0.20). BULL: DFLI shows a compelling volume footprint supported by a specific, recent legal catalyst, trading at nearly 4.79x its baseline average volume with a pre-market price of $4.50 up 12.50% from yesterday's close. The bullish conviction is reinforced by the December 30, 2026 Yahoo headline, Dragonfly Energy Prevails in Key Court Ruling as Will Prowse's Anti-SLAPP Motion Is Denied, providing fundamental backing for this morning's momentum. Furthermore, the candle agent identifies a continuation pattern with a bullish bias and a 0.7 conviction, confirming that the pre-market price action and structure favor further upside at the open. BEAR: DFLI is facing an immediate exhaustion structure and already priced-in failure mode following the December 30 headline regarding Will Prowse's anti-SLAPP motion being denied. While pre-market volume of nearly 4 million shares is 4.79x the baseline average, the +12.50% gap from $4.00 to $4.50 lacks a fundamental revenue-driving catalyst and relies entirely on legal procedural news that offers no near-term commercial value. With the reaction to the court ruling peaking overnight and the candle structure signaling exhaustion, opening liquidity at 9:30 will likely treat this minor legal win as exit liquidity rather than a durable trend.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "ERO",
+      "signal": "hold",
+      "confidence": 0.225,
+      "take_profit_pct": 1.44,
+      "stop_loss_pct": 0.86,
+      "reasoning": "net -0.55 = bull 0.30 - bear 0.85 (buy at >= +0.20). BULL: ERO gaps up +5.77% to $20.34 on pre-market volume of 68,168 shares, which is 7.42x its baseline average. There are no recent news headlines found for this stock in the last 7 days to explain the move, meaning we must rely entirely on the footprint. The volume expansion is notable, but the candle structure agent reads the pattern as exhaustion with a bearish bias at 0.7 conviction, clashing with the bull requirement for continuation. Since no specific catalyst or headline explains the gap, and the structural read warns of exhaustion, this is a generic gap-and-volume setup lacking a fundamental story. Therefore, confidence is constrained and the case remains weak. BEAR: ERO is gapping up 5.77% to $20.34 on absolutely zero news headlines over the last seven days, exposing this move as a classic news-vacuum gap susceptible to an immediate fade. With only 68,168 shares trading in the pre-market tape, this thin liquidity cannot support the printed price once real institutional volume hits at 9:30 AM. Furthermore, the candle agent classifies this structure directly as an exhaustion pattern with a bearish conviction of 0.7, indicating that the pre-market buyers have already run out of steam. Buying this open treats the high of the pre-market session as a launching pad rather than what it actually is: exit liquidity for early thin-tape participants.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "FCX",
+      "signal": "hold",
+      "confidence": 0.325,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.35 = bull 0.50 - bear 0.85 (buy at >= +0.20). BULL: FCX gaps up 9.53% to $54.80 on massive pre-market volume of 961,282 shares, representing 37.76x its baseline average, driven by the December 31 headline regarding global copper stocks soaring as a U.S. tariff decision lifts metal prices. Although the candle structure reads as an exhaustion gap with a neutral bias, the sheer magnitude of volume backing the move provides institutional sponsorship that can fuel immediate continuation at the open. We can target a modest upside before fading sets in, while keeping a disciplined stop loss to account for opening volatility. BEAR: FCX is printing an exhaustion gap up to $54.80 on heavy pre-market volume of 961,282 shares, but this move runs directly into a macro headwind from the December 31 headline regarding oil prices and treasury yields pressuring Wall Street pre-bell. The candle agent explicitly identifies an exhaustion structure with neutral conviction, signaling that the pre-market gap driven by the U.S. tariff decision on copper stocks has already exhausted its momentum. Buying at the open provides immediate exit liquidity for thin-tape participants as broader market pressures swallow the fleeting tariff enthusiasm.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "HBM",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 2.88,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.20 = bull 0.65 - bear 0.85 (buy at >= +0.20). BULL: HudBay Minerals gaps up +9.46% to $19.79 on overwhelming pre-market volume of 209,826 shares, representing an extraordinary 26.94x surge over its baseline average. This heavy accumulation is directly fueled by the December 31, 2026 headline regarding global copper stocks soaring as a U.S. tariff decision lifts metal prices. Although the candle agent flags an exhaustion pattern with a bearish conviction of 0.7, the massive relative volume and foundational macro catalyst provide strong underlying momentum that can override immediate technical friction at the open. We can target a continuation move as buyers step in to absorb profit-taking following the tariff news. BEAR: Buying HBM at the open ignores an explicitly identified exhaustion structure and a classic gap-fade failure mode. The +9.46% gap relies entirely on the December 31 headline regarding U.S. tariff decisions lifting metal prices, a macro catalyst that is already fully priced in by the pre-market print of $19.79. With the candle agent signaling a bearish exhaustion pattern at conviction 0.7, the pre-market volume of 209,826 shares represents a thin tape that real opening liquidity will use as exit liquidity rather than continuation. Expect the open to mark the high of the day as the macro metal headline fails to provide durable single-stock follow-through.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "IE",
+      "signal": "hold",
+      "confidence": 0.5,
+      "take_profit_pct": 4.89,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net +0.00 = bull 0.85 - bear 0.85 (buy at >= +0.20). BULL: IE is displaying an exceptionally strong pre-market footprint with volume reaching 192,252 shares, which is 16.06x its baseline average, driving a +15.53% gap to $6.10. There are no recent headlines found in the news block for this stock, meaning the move is driven purely by technical accumulation and heavy institutional sponsorship rather than a retail news chase. The candle structure confirms a bullish reversal pattern with a high conviction score of 0.85, indicating that the overnight buying is sustained and building into the open. This heavy, outsized volume signature combined with a clean reversal structure supports immediate continuation at the bell. BEAR: IE is gapping up 15.53% to $6.10 on 192,252 shares of pre-market volume with zero recent news headlines to justify the move. This absolute vacuum of fundamental catalysts means we are looking at a classic gap fade where the 16.06x baseline volume is just thin-tape noise that will instantly dissolve upon first contact with real opening liquidity at 9:30. Buying this open makes you immediate exit liquidity for a move that has no underlying news story to sustain it past the initial morning print.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "JEM",
+      "signal": "hold",
+      "confidence": 0.425,
+      "take_profit_pct": 7.19,
+      "stop_loss_pct": 2.59,
+      "reasoning": "net -0.15 = bull 0.70 - bear 0.85 (buy at >= +0.20). BULL: JEM gaps up 43.45% to $4.82 on massive pre-market volume of 5.01 million shares, representing 3.58x its baseline average. The candle structure confirms a bullish reversal with a conviction score of 0.7, backed by consistent accumulation. Regarding the news, the provided Benzinga headline from 2026-12-28 references sector-adjacent extreme momentum (\"China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume\"), but no specific company-level catalyst headline for JEM itself is present in the feed. Despite the lack of a direct proprietary headline, the heavy sustained volume footprint and strong gap hold provide a solid foundation for continuation at the open. BEAR: JEM is gapping up 43.45% to $4.82 on the back of stale news from December 28 reporting on China SXT Pharmaceuticals and CID Holdco, leaving JEM with a complete lack of any direct, fresh fundamental catalyst for today's session. This makes the move an ordinary gap-fade candidate where the pre-market volume of 5.0 million shares is already exhausted compared to its baseline, indicating that the opening auction will serve as prime exit liquidity for early momentum chasers. Furthermore, the 0.7 conviction reversal structure will fail at first contact with real opening liquidity as the thin-tape pricing collapses.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "NG",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 1.62,
+      "stop_loss_pct": 0.98,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: NG is showing a notable pre-market volume multiple of 9.16x against its baseline average, accompanied by a 1.60% gap to $4.86. Regarding the news backdrop, the recent December 30 headline noting European gas edges lower near 4-month lows contrasts with the earlier Russian LNG tankers race to reach EU ports ahead of the Jan. 1 ban headline from December 26, reflecting persistent holiday-period supply headline flow. However, the candle structure is rated as indecision with a neutral bias and 0.5 conviction, meaning the price action lacks a decisive directional push despite the heightened volume. Therefore, while the volume footprint is heavy, the lack of a clear structural catalyst and neutral candle pattern limits the confidence in a sustained continuation move. BEAR: The 1.60% pre-market gap in NG to $4.86 rests on stale macroeconomic headlines, specifically the December 30 report that European gas edges lower near 4-month lows and the December 26 report on Russian LNG tankers racing EU ports ahead of a Jan 1 ban. With the candle agent reading an indecision pattern and neutral bias at 0.5 conviction, the setup suffers from exhaustion structure and thin-tape pricing on only 68,985 shares. Buying this marginal move at the open ignores the reality that the major catalysts are already priced in as the market approaches the year-end transition.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "RBRK",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 3.25,
+      "stop_loss_pct": 1.62,
+      "reasoning": "net -0.20 = bull 0.50 - bear 0.70 (buy at >= +0.20). BULL: Rubrik is trading at a record high following heavy momentum and multiple recent headlines on December 30, 2026, including the CEO calling for AI speed recovery alongside sector-wide lifts from cybersecurity concerns. Pre-market volume has exploded to 296,726 shares, representing a massive 12.73x multiple over the baseline average. While the candle structure flags a bearish exhaustion pattern, the sheer magnitude of pre-market accumulation and institutional attention leaves room for continuation into the open before any true exhaustion sets in. BEAR: Rubrik is displaying a classic exhaustion structure combined with an already priced-in risk following yesterday's headlines like 'Rubrik stock hits record high' and the CEO's 'AI Speed Recovery' warnings on December 30, 2026. The +3.69% pre-market gap at $170.70 represents trailing momentum from a move that is already overextended into record territory, leaving no fresh catalyst for the 9:30 open. With the candle agent signaling a bearish exhaustion pattern at 0.7 conviction, this thin-tape pre-market markup serves primarily as exit liquidity for early bulls before institutional volume overrules the gap.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "RIO",
+      "signal": "hold",
+      "confidence": 0.375,
+      "take_profit_pct": 2.27,
+      "stop_loss_pct": 0.98,
+      "reasoning": "net -0.25 = bull 0.45 - bear 0.70 (buy at >= +0.20). BULL: Rio Tinto Group (RIO) is showing massive pre-market volume of 385,336 shares, which represents 16.15x its baseline average, pushing the stock up 2.10% to $77.95. This heavy participation ties directly to recent strategic coverage, including the Yahoo headline from 2026-12-30 regarding the India aluminium venture and JPMorgan's mining ratings shake-up. Although the candle structure reads as an exhaustion pattern with a bearish bias, the sheer magnitude of volume provides a real footprint of institutional accumulation. Buying this gap at the open capitalizes on strong sector momentum despite the technical warning flag. BEAR: The +2.10% pre-market gap in RIO to $77.95 looks entirely exhausted, driven by a stale December 30 Yahoo headline discussing an India Aluminium Venture and JPMorgan's 2027 mining ratings that are already priced in. The candle agent explicitly reads this structure as an exhaustion pattern with a bearish bias and 0.7 conviction, signaling that the move is finished before the opening bell. Because the gap has stopped building, the open will act as prime exit liquidity where real opening volume routinely overrules the thin 385K pre-market print and fades the move right back to yesterday's $76.35 close.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "SCCO",
+      "signal": "hold",
+      "confidence": 0.3,
+      "take_profit_pct": 2.01,
+      "stop_loss_pct": 1.15,
+      "reasoning": "net -0.40 = bull 0.45 - bear 0.85 (buy at >= +0.20). BULL: SCCO is gapping up +4.94% to $146.50 on heavy pre-market volume of 101,859 shares, representing a massive 43.94x multiple over its baseline average. No specific headline from the recent December 28-29 news cycle directly explains this exact price spike, though recent coverage highlights positive fundamental factors such as copper pricing trends and investment plans. Despite the candle agent flagging an exhaustion pattern with a bearish bias at conviction 0.7, the sheer volume footprint of nearly 44 times normal indicates genuine institutional interest entering the name. Consequently, this provides a speculative window to capture continuation if the opening bid holds above the pre-market high. BEAR: SCCO is printing a classic gap-fade and exhaustion structure at $146.50, up 4.94% on a thin 101k pre-market volume tape that completely lacks a fresh, high-impact catalyst. The most recent news from December 29th highlights a bigger fall than the market and recycling older dividend/investment narratives, proving the gap is not backed by any new operational revelation and is already fully priced in. With the candle agent explicitly flagging an exhaustion pattern with a bearish bias and 0.7 conviction, this pre-market markup is merely setting up the opening auction for an immediate reversal where early buyers become trapped exit liquidity.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    },
+    {
+      "symbol": "TGB",
+      "signal": "hold",
+      "confidence": 0.4,
+      "take_profit_pct": 3.16,
+      "stop_loss_pct": 1.72,
+      "reasoning": "net -0.20 = bull 0.65 - bear 0.85 (buy at >= +0.20). BULL: TGB exhibits an extraordinary pre-market volume signature with 389,247 shares traded, representing a massive 173.99x multiple over its baseline average, paired with a robust 14.85% gap to $6.65. The candle agent confirms a bullish reversal structure with solid 0.7 conviction, signaling genuine accumulation rather than a fleeting liquidity spike. There are no recent news headlines found in the provided evidence to explain this move, meaning the footprint itself must drive the thesis. Despite the absence of a specific news catalyst, the sheer weight of the pre-market volume and holding price action provide enough mechanical momentum to support continuation at the open. BEAR: TGB is gapping 14.85% to $6.65 without a single headline or fresh catalyst in the last 7 days to justify the repricing, making this a classic headline-free vacuum gap prime for an immediate fade. While pre-market volume reached 389,247 shares, the absence of any fundamental news means this is driven by thin-tape pricing where aggressive pre-market bids will be swiftly overwhelmed by real institutional liquidity at 9:30. Furthermore, with the gap already stalling out at 173.99x baseline volume, the lack of further building indicates the reaction is completely finished and early buyers are acting merely as exit liquidity for pre-market position holders.",
+      "numbers_verified": true,
+      "unverified_numbers": []
+    }
+  ]
+}
